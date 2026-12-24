@@ -1,0 +1,847 @@
+Bond Portal v68 — Character Roster
+821 characters, 613 canonical relationships, 12 pools
+
+== Nintendo (105) ==
+- Akari
+- Amelia
+- Annette
+- Arezu
+- Bea
+- Beruka
+- Blue
+- Brock
+- Candice
+- Carmine
+- Catria
+- Celica
+- Charlotte
+- Cherche
+- Clair
+- Cordelia
+- Cynthia
+- Dawn
+- Delthea
+- Dorothea Arnault
+- Edelgard von Hresvelg
+- Eirika
+- Elesa
+- Emma
+- Ephraim
+- Erika
+- Est
+- Faye (Fire Emblem)
+- Felicia
+- Flannery
+- Flora
+- Griselle
+- Hana
+- Hilda
+- Hilda Valentine Goneril
+- Hinoka
+- Igrene
+- Ingrid Brandl Galatea
+- Irida
+- Jasmine
+- Kagero
+- Kahili
+- L'Arachel
+- Lacey
+- Leaf
+- Leon
+- Leonie
+- Lida
+- Lilith
+- Lillie
+- Linde
+- Lisia
+- Lorelei
+- Lucina
+- Lucy (Pokémon)
+- Lusamine
+- Lute
+- Lyn
+- Lysithea von Ordelia
+- Mai (Pokémon)
+- Malva
+- Marisa
+- Marnie
+- May
+- Melony
+- Misty
+- Mythra
+- Natasha
+- Neimi
+- Nemona
+- Nessa
+- Nina
+- Olivia
+- Olivia (Pokémon)
+- Palina
+- Palla
+- Peonia
+- Perrin
+- Petra
+- Princess Zelda
+- Pyra
+- Rinkah
+- Rosa
+- Roxanne
+- Sabrina
+- Samus Aran
+- Serena (Pokémon)
+- Seth (Fire Emblem)
+- Setsuna
+- Severa
+- Shamir
+- Skyla
+- Sonia
+- Sonya
+- Steven Stone
+- Syrene
+- Tana
+- Tatiana
+- Tharja
+- Ursula
+- Vanessa
+- Viola
+- Wicke
+- Winona
+- Zinnia
+
+== Square Enix (96) ==
+- Adam Jensen
+- Adelle Ein
+- Aerith Gainsborough
+- Agnès Oblige
+- Agrias Oaks
+- Alex Louis Armstrong
+- Angeal Hewley
+- Aranea Highwind
+- Aya (Infinite Undiscovery)
+- Aya Brea
+- Catiua Pavel
+- Cerya Phoraena
+- Cinque Izumi
+- Cissnei
+- Cloud Strife
+- Creysse
+- Crowe Altius
+- Cyrelle
+- Deah
+- Deuce
+- Dominica
+- Edea Lee
+- Elvis Lazlow
+- Faina
+- Fina
+- Fiore Brunelli
+- Garnet Til Alexandros XVII
+- Genesis Rhapsodos
+- Glaciela Wezette
+- Gladiolus Amicitia
+- Gloria
+- H'aanit
+- Helena Leonis
+- Ignis Scientia
+- Iris Amicitia
+- Jade
+- Jessica Albert
+- Jessie Rasberry
+- Kairi
+- Kilphe
+- Kitone
+- Komachi
+- Laguna Loire
+- Lan Fan
+- Learte
+- Lightning
+- Lilyth
+- Lu'cia
+- Luartha
+- Lunafreya Nox Fleuret
+- Macherie Hourne
+- Maes Hughes
+- Magnolia Arch
+- Marle
+- Mei Chang
+- Michelle
+- Miki Sauvester
+- Mont Leonis
+- Naminé
+- Nasha
+- Noctis Lucis Caelum
+- Nyx Ulric
+- Olivier Mira Armstrong
+- Ophilia Clement
+- Paine
+- Primrose Azelhart
+- Prompto Argentum
+- Queen
+- Quistis Trepe
+- Rafale
+- Rayches
+- Reimi Saionji
+- Reynn
+- Rikku
+- Ringabel
+- Rinoa Heartilly
+- Rivelka
+- Riza Hawkeye
+- Roy Mustang
+- Sazh Katzroy
+- Selphie Tilmitt
+- Sephiroth
+- Serah Farron
+- Seraphina
+- Serena
+- Seth
+- Seven
+- Squall Leonhart
+- Tifa Lockhart
+- Tiz Arrior
+- Vincent Valentine
+- Vinera Fennes
+- Winry Rockbell
+- Yew Geneolgia
+- Yuffie Kisaragi
+- Zack Fair
+
+== Koei-Tecmo (70) ==
+- Aya (Samurai Warriors)
+- Ayane
+- Bao Sanniang
+- Benizuki
+- Cai Wenji
+- Cao Cao
+- Chacha
+- Da Ji
+- Daqiao
+- Diaochan
+- Dong Bai
+- Fu Xi
+- Gan Ning
+- Ginchiyo Tachibana
+- Gracia
+- Guan Yinping
+- Guan Yu
+- Hatsuho
+- Hayakawa
+- Horou
+- Ina
+- Kai
+- Kasumi
+- Koshōshō
+- Kunoichi
+- Lianshi
+- Liu Bei
+- Lu Bu
+- Lu Lingqi
+- Mitsuhide Akechi
+- Mitsuki
+- Mitsunari Ishida
+- Momiji
+- Nagi
+- Naotora Ii
+- Nene
+- Nobunaga Oda
+- Nuwa
+- Nō
+- Oichi
+- Oka
+- Rachel
+- Reisalin Stout
+- Ryu Hayabusa
+- Sakon Shima
+- Sena
+- Sima Yi
+- Sun Ce
+- Sun Shangxiang
+- Susano'o
+- Tadakatsu Honda
+- Totooria Helmold
+- Wang Yi
+- Wang Yuanji
+- Xiahou Dun
+- Xiahouji
+- Xiaoqiao
+- Xin Xianying
+- Xingcai
+- Yinglong
+- Yueying
+- Yukimura Sanada
+- Zhang Chunhua
+- Zhang Fei
+- Zhang Liao
+- Zhao Yun
+- Zhenji
+- Zhuge Liang
+- Zhuhe
+- Zhurong
+
+== Sega & Atlus (77) ==
+- Ai Ebihara
+- Airi Ban
+- Alicia Melchiott
+- Amane Kuzuryu
+- Ann Takamaki
+- Catherine
+- Chelsea Enchante
+- Chiara Rocino
+- Chie Satonaka
+- Chihiro Fushimi
+- Chlotilda
+- Claude Wallace
+- Elizabeth
+- Ellie
+- Emilia Percival
+- Feene
+- Fumi Kanno
+- Futaba Sakura
+- Fuuka
+- Fuuka Yamagishi
+- Giselle (Stella Glow)
+- Haru
+- Haru Okumura
+- Hifumi Togo
+- Hilda (Stella Glow)
+- Himeno Akatsuki
+- Hinako Kujou
+- Imca
+- Io Nitta
+- Iori Fuyusaka
+- Isara Gunther
+- Kai Schulen
+- Kasumi Yoshizawa
+- Katherine McBride
+- Klaus Walz
+- Kraz Muehler
+- Largo Potter
+- Lisette
+- Lumia Waber
+- Makoto Niijima
+- Makoto Sako
+- Margaret (Persona)
+- Mari Mochizuki
+- Marie
+- Marie (Stella Glow)
+- Marina Wulfstan
+- Megumi Yakushiji
+- Minerva Victor
+- Mitsuru Kirijo
+- Mordimort
+- Naoto Shirogane
+- Narika
+- Natsuno Minami
+- Nikola Graf
+- Otome Yanagiya
+- Popo
+- Riela Marcellis
+- Riley Miller
+- Rise Kujikawa
+- Rosie
+- Ryoko Shinonome
+- Sadayo Kawakami
+- Sakuya
+- Selvaria Bles
+- Serina (Conception II)
+- Tae Takemi
+- Tomi Kisaragi
+- Torri
+- Ursula Laurent
+- Veronica
+- Welkin Gunther
+- Yoko Tachibana
+- Yukari Takeba
+- Yuki Takamiya
+- Yukiko Amagi
+- Yuko Nishiwaki
+- Yuzu Tanikawa
+
+== Konami (68) ==
+- Akiza Izinski
+- Alexis Rhodes
+- Aoi Zaizen
+- Apollousa, Bow of the Goddess
+- Apple
+- Artemis, the Magistus Moon Maiden
+- Aster Phoenix
+- Aussa the Earth Charmer
+- Blair Flannigan
+- Camille
+- Carly Carmine
+- Celina
+- Chazz Princeton
+- Crow Hogan
+- Dark Magician Girl
+- Diabellstar the Black Witch
+- Diabellze the Original Sinkeeper
+- Doriado
+- Duke Devlin
+- Ecclesia, the Virtuous
+- Eilie
+- Eria the Water Charmer
+- Hiita the Fire Charmer
+- Hugin the Runick Wings
+- I:P Masquerena
+- Iris Swordsoul
+- Ishizu Ishtar
+- Jack Atlas
+- Jaden Yuki
+- Jesse Anderson
+- Joey Wheeler
+- Kasumi (Suikoden)
+- Kinnison
+- Lorelai
+- Lotte
+- Lulu Obsidian
+- Mai Valentine
+- Millie
+- Mina (Suikoden)
+- Minerva, the Exalted Lightsworn
+- Odessa Silverberg
+- Rebecca Hawkins
+- Rina
+- Ruin, Queen of Oblivion
+- S:P Little Knight
+- Serenity Wheeler
+- Seto Kaiba
+- Silent Magician
+- Silvy of the White Forest
+- Sky Striker Ace - Azalea
+- Sky Striker Ace - Raye
+- Sky Striker Ace - Roze
+- Sylvina
+- Tengaar
+- Time Thief Perpetua
+- Tori Meadows
+- Téa Gardner
+- Valeria
+- Vivian Wong
+- Witchcrafter Genni
+- Witchcrafter Haine
+- Witchcrafter Schmietta
+- Wynn the Wind Charmer
+- Yugi Muto
+- Yuki-Onna, the Absolute Zero Mayakashi
+- Yusei Fudo
+- Zane Truesdale
+- Zuzu Boyle
+
+== Nexon / Blue Archive (65) ==
+- Akari Wanibuchi
+- Ako Amau
+- Aru Rikuhachima
+- Asuna Ichinose
+- Atsuko Hakari
+- Ayane Okusora
+- Chiaki Motomiya
+- Chihiro Kagami
+- Chinatsu Hinomiya
+- Eimi Izumimoto
+- Eri Shirao
+- Hanako Urawa
+- Hare Omagari
+- Haruna Kurodate
+- Hasumi Hanekawa
+- Hibiki Nekozuka
+- Hiyori Tsuchinaga
+- Ichika Nakamasa
+- Iori Shiromi
+- Juri Ushimaki
+- Kaho Kuwakami
+- Karin Kakudate
+- Kayoko Onikata
+- Kazusa Kyouyama
+- Kikyou Kiryuu
+- Kirara Yozakura
+- Kirino Nakatsukasa
+- Kotama Otose
+- Kotori Toyomi
+- Mari Iochi
+- Marina Ikekura
+- Mashiro Shizuyama
+- Megu Shimokura
+- Mimori Mizuha
+- Mina Konoe
+- Mine Aomori
+- Misaki Imashino
+- Miyako Tsukiyuki
+- Noa Ushio
+- Nodoka Amami
+- Nonomi Izayoi
+- Pina Asahina
+- Reijo Kirifuji
+- Renge Fuwa
+- Rio Tsukatsuki
+- Rumi Akeshiro
+- Saki Sorai
+- Saori Joumae
+- Sena Himuro
+- Serika Kuromi
+- Serina Sumi
+- Shigure Mayoi
+- Shiroko Sunaookami
+- Shun Sunohara
+- Subaru Kakehashi
+- Sumire Otohana
+- Suzumi Morizuki
+- Toki Asuma
+- Tomoe Sashiro
+- Tsubaki Kasuga
+- Tsukuyo Ono
+- Utaha Shiraishi
+- Wakamo Kosaka
+- Yukari Kadenokouji
+- Yuuka Hayase
+
+== Bandai Namco (40) ==
+- Alisha Diphda
+- Ami Aiba
+- Cassandra Alexandra
+- Cervantes de Leon
+- Chai Xianghua
+- Cheria Barnes
+- Estelle
+- Heishiro Mitsurugi
+- Hildegard von Krone
+- Ines Lorenzen
+- Judith
+- Kilik
+- Kisara
+- Kohaku Hearts
+- Kyoko Kuremi
+- Lailah
+- Leia Rolando
+- Makiko Date
+- Maxi
+- Milla Maxwell
+- Mirei Mikagura
+- Nokia Shiramine
+- Pascal
+- Peridot Harmotome
+- Presa
+- Raphael Sorel
+- Reiko Tawa
+- Rina Shinomiya
+- Rinwell
+- Rita Mordio
+- Rose
+- Seong Mi-na
+- Setsuka
+- Shionne Imeris
+- Siegfried Schtauffen
+- Sophitia Alexandra
+- Talim
+- Tear Grants
+- Velvet Crowe
+- Yuuko Kamishiro
+
+== Japanese Studios (46) ==
+- Alice Elliot
+- Alisa Reinford
+- Aoi Asahina
+- Chiaki Nanami
+- Claire Rieveldt
+- Clorica
+- Dart Feld
+- Dolce
+- Elise Schwarzer
+- Emma Millstein
+- Forte
+- Haschel
+- Ibuki Mioda
+- Jusis Albarea
+- Kaede Akamatsu
+- Karin Koenig
+- Kat (Gravity Rush)
+- Keith Valentine
+- King Albert
+- Koudelka Iasant
+- Kyoko Kirigiri
+- Laura S. Arseid
+- Lavitz Slambert
+- Lucia
+- Lucy
+- Machias Regnitz
+- Maki Harukawa
+- Margaret (Rune Factory)
+- Margarete Zelle
+- Meru
+- Miranda
+- Miu Iruma
+- Noel Vermillion
+- Odette
+- Phi (Zero Escape)
+- Priscilla
+- Raven
+- Rose (Legend of Dragoon)
+- Sayaka Maizono
+- Shana
+- Sonia Nevermind
+- Towa Herschel
+- Violet
+- Xiao Pai
+- Yuri Hyuga
+- Zhuzhen Liu
+
+== Gacha & Mobile (81) ==
+- Acheron
+- Akekuri
+- Amber
+- Amir
+- Amora
+- Angelica
+- Anis
+- Annah
+- Ardelia
+- Asherah
+- Asta
+- Avywenna
+- Bronya Rand
+- Canace
+- Caramel
+- Centi
+- Cheeta
+- Chen Qianyu
+- Chizuru
+- Claire
+- Clarissa
+- Cosette
+- Crow
+- Delta
+- Ein
+- Epindel
+- Estella
+- Faye
+- Fei
+- Frey
+- Groza
+- Harpsy
+- Iris (Stella Sora)
+- Justia
+- Kasimira
+- Koleda
+- Ksenia
+- Lydia
+- Lyn (Star Savior)
+- Marciana
+- Maribell
+- Maxwell
+- Mika
+- Mityl
+- Mosin-Nagant
+- Nagant
+- Naru
+- Nebris
+- Neon
+- Nine
+- Noise
+- Noya
+- Olga
+- Olivier
+- Pela
+- Perlica
+- Qingque
+- Qiongjiu
+- Rapi
+- Rei
+- Renoa
+- Rossweisse
+- Rouge
+- Ruan Mei
+- Rumani
+- Seele
+- Serval Landau
+- Sharkry
+- Shimiao
+- Snowshine
+- Soppo
+- Teresa
+- Tololo
+- Tressa
+- Ullrid
+- Vera
+- Welrod
+- Xaihi
+- Xueyi
+- Yoo Mina
+- Zwei
+
+== Capcom (15) ==
+- Ada Wong
+- Aile
+- Chris Redfield
+- Claire Redfield
+- Dante
+- Jill Valentine
+- Jubei Yagyu
+- Leon S. Kennedy
+- Nero
+- Rebecca Chambers
+- Regina
+- Sherry Birkin
+- Sheva Alomar
+- Trish
+- Vergil
+
+== Western & Indie Games (78) ==
+- Alan Wake
+- Alexios
+- Altair Ibn-La'Ahad
+- Andreja
+- Anna Grimsdottir
+- Arno Dorian
+- Aveline de Grandpre
+- Axton
+- Bayek of Siwa
+- Beatrice "Lilium" Anastasi
+- Booker DeWitt
+- Cait
+- Cal Kestis
+- Captain John Price
+- Captain Martin Walker
+- Captain Scott Mitchell
+- Cirilla Fiona Elen Riannon
+- Connor
+- Dante Alighieri
+- Duke Nukem
+- Edgar
+- Edward Buck
+- Edward Kenway
+- Elise de la Serre
+- Elizabeth Comstock
+- Ezio Auditore
+- Ezio Auditore da Firenze
+- Faith Connors
+- Faridah Malik
+- Francis Pritchard
+- Frank Woods
+- Garrus Vakarian
+- Geralt of Rivia
+- Gustave
+- Hank Anderson
+- Hayden Tenno
+- Isaac Clarke
+- Jack Joyce
+- Jaheira
+- John "Soap" MacTavish
+- Johnny Gat
+- Johnny Silverhand
+- Judy Alvarez
+- Jun-A266
+- Kara
+- Karl Fairburne
+- Kassandra
+- Kassandra
+- Kinzie Kensington
+- Lara Croft
+- Leah
+- Liara T'Soni
+- Lilith (Borderlands)
+- Lune
+- Maelle
+- Master Chief
+- Maya (Borderlands)
+- Megan Reed
+- Michael Thorton
+- Miriam
+- Morrigan
+- Nomad
+- Panam Palmer
+- Piper Wright
+- Roland
+- Sam Fisher
+- Sam Gideon
+- Serana
+- Sgt. Avery Johnson
+- Shadowheart
+- Shaundi
+- Sheogorath
+- Simon "Ghost" Riley
+- Triss Merigold
+- Urdnot Wrex
+- Veronica Dare
+- Vincent (V)
+- Yennefer of Vengerberg
+
+== Anime, Books & Film (80) ==
+- Android 18
+- Arlo Xor'Drel
+- Asuka Langley Soryu
+- Asuka Tachibana
+- Ayase Terada
+- Beryl Gardenant
+- Bulma
+- Carl
+- Chen Chao
+- Chi-Chi
+- Danny Kendrick
+- Discount Dan
+- Dot Barrett
+- Edgin Darvis
+- Faye Valentine
+- Finn Ames
+- Fiona Frost
+- Future Trunks
+- Fuu Kasumi
+- Gen Asagiri
+- Guo Hao
+- Hercule
+- Hina Farrow
+- Hinata Hyuga
+- Homura Momiji
+- Ino Yamanaka
+- Jet Black
+- Jin
+- John Wick
+- Kagome Higurashi
+- Kanami Yuta
+- Kazuma Torisuna
+- Kohaku
+- Krillin
+- Kunihiko Kimishima
+- Lance Crown
+- Lemon Irvine
+- Licht Bach
+- Lin Xiaoyu
+- Lyne Mei
+- Mash Burnedead
+- Master Roshi
+- Meryl Stryfe
+- Mimi Tasogare
+- Mimori Kiryu
+- Minami Hoshino
+- Misato Katsuragi
+- Mugen
+- Naruto Uzumaki
+- Nicholas D. Wolfwood
+- Nikki Hanada
+- Piccolo
+- Rayne Ames
+- Rei Ayanami
+- Rin Tohsaka
+- Ruri
+- Ryuho Ryu
+- Sakura Haruno
+- San
+- Sango
+- Sasuke Uchiha
+- Scheris Adjani
+- Senku Ishigami
+- Son Gohan
+- Son Goku
+- Spike Spiegel
+- Sterling Archer
+- Straight Cougar
+- Sun Rong
+- Tuntian Ha
+- Ukyo Saionji
+- Vash the Stampede
+- Vegeta
+- Videl
+- Wang Ling
+- Wang Zukang
+- Yor Forger
+- Yoshiko Kyuumiya
+- Yuzuriha Ogawa
+- Zhuo Yi

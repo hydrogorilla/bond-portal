@@ -1,0 +1,29 @@
+// Bond Portal v68
+const modifier = (text) => {
+  let out = text || "";
+
+  // 1. Parse any explicit [bond A + B | score | optional label] commands if emitted, then strip them
+  const explicitBondRegex = /\[bond\s+([^|\]]+?)\s*\+\s*([^|\]]+?)\s*\|\s*(-?\d+)\s*(?:\|\s*([^\]]+?))?\]/gi;
+  let match;
+  while ((match = explicitBondRegex.exec(out)) !== null) {
+    const nameA = match[1].trim();
+    const nameB = match[2].trim();
+    const score = parseInt(match[3], 10);
+    const customLabel = (match[4] || "").trim();
+    if (typeof setBondPair === "function") {
+      setBondPair(nameA, nameB, score, customLabel, true, true);
+    }
+  }
+
+  // Strip any bracketed system tags from visible story output
+  out = out.replace(/\[(?:bond|recall)[^\]]*\]/gi, "").replace(/\n{3,}/g, "\n\n").trim();
+
+  // 2. Automatically update bond scores & tier labels (-100 to 250) from this turn's story output
+  if (typeof updateNativeBondsFromOutput === "function" && out.length > 0) {
+    updateNativeBondsFromOutput(out);
+  }
+
+  return { text: out };
+};
+
+modifier(text);

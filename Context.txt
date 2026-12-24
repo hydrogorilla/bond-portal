@@ -1,0 +1,35 @@
+// Bond Portal v68
+const modifier = (text) => {
+  const settings = typeof getPortalSettings === "function"
+    ? getPortalSettings()
+    : { maxMultiPull: 3, ageDisclaimer: true, resetPool: false };
+
+  // Clean out any internal bracket commands so the AI never repeats them
+  let contextText = (text || "").replace(/\[(?:bond|recall)[^\]]*\]/gi, "").trim();
+
+  // Core world & character portrayal guardrails
+  const worldRules = [
+    "[Portal World Rules]",
+    "- Every summoned character is a consenting adult aged 18 or older.",
+    "- Summoned characters arrived via dimensional portal from their home world; they do not know the player or this world unless introduced in-story, while retaining their canonical memories and ties to fellow summoned characters from their world.",
+    "- Strictly honor each summoned character's Story Card Voice & Demeanor, catchphrases, speech habits, and Weapons & Abilities."
+  ];
+
+  if (!settings.ageDisclaimer) {
+    worldRules.splice(1, 1);
+  }
+
+  contextText = `${contextText}\n\n${worldRules.join("\n")}`;
+
+  if (typeof renderMemoryCard === "function") renderMemoryCard();
+  if (typeof buildTimeMemoryNote === "function") contextText = `${contextText}\n\n${buildTimeMemoryNote()}`;
+
+  // Bond rules go LAST, closest to generation, so small-context models weight them most
+  const bondNote = typeof buildBondContextNote === "function" ? buildBondContextNote() : "";
+  if (bondNote) {
+    contextText = `${contextText}\n\n${bondNote}`;
+  }
+  return { text: contextText };
+};
+
+modifier(text);

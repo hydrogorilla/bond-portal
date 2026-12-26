@@ -1,40 +1,20 @@
-// Bond Portal v73
+// Bond Portal v74
 const modifier = (text) => {
-  const settings = typeof getPortalSettings === "function"
-    ? getPortalSettings()
-    : { maxMultiPull: 3, ageDisclaimer: true, resetPool: false };
-
-  // Clean out any internal bracket commands so the AI never repeats them
-  let contextText = (text || "").replace(/\[(?:bond|recall)[^\]]*\]/gi, "").trim();
-
-  // Core world & character portrayal guardrails
-  const worldRules = [
-    "[Portal World Rules]",
-    "- Every summoned character is a consenting adult aged 18 or older.",
-    "- Summoned characters arrived via dimensional portal from their home world; they do not know the player or this world unless introduced in-story, while retaining their canonical memories and ties to fellow summoned characters from their world.",
-    "- Strictly honor each summoned character's Story Card Voice & Demeanor, catchphrases, speech habits, and Weapons & Abilities."
-  ];
-
-  if (!settings.ageDisclaimer) {
-    worldRules.splice(1, 1);
-  }
-
-  contextText = `${contextText}\n\n${worldRules.join("\n")}`;
+  // Strip internal bracket commands and any old pre-v74 injected system
+  // blocks. Nothing is appended: world rules, time/season/weather, cast
+  // identity, and bond/relationship/injury/conversation rules auto-update
+  // on System Story Cards (Portal World Rules, Time & Memory, Cast
+  // Identity, Bonds) instead of appearing in the story.
+  let contextText = typeof stripInjectedBlocks === "function"
+    ? stripInjectedBlocks(text || "")
+    : (text || "").replace(/\[(?:bond|recall)[^\]]*\]/gi, "").trim();
 
   if (typeof migrateBondScaleV72 === "function") migrateBondScaleV72();
   if (typeof ensurePlayerCard === "function") ensurePlayerCard(contextText, "context");
   if (typeof ensureCompanions === "function") ensureCompanions();
-  if (typeof renderMemoryCard === "function") renderMemoryCard();
-  if (typeof buildTimeMemoryNote === "function") contextText = `${contextText}\n\n${buildTimeMemoryNote()}`;
+  if (typeof renderSystemCards === "function") renderSystemCards();
+  else if (typeof renderMemoryCard === "function") renderMemoryCard();
 
-  const castNote = typeof buildCastIdentityNote === "function" ? buildCastIdentityNote() : "";
-  if (castNote) contextText = `${contextText}\n\n${castNote}`;
-
-  // Bond rules go LAST, closest to generation, so small-context models weight them most
-  const bondNote = typeof buildBondContextNote === "function" ? buildBondContextNote() : "";
-  if (bondNote) {
-    contextText = `${contextText}\n\n${bondNote}`;
-  }
   return { text: contextText };
 };
 

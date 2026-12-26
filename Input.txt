@@ -1,4 +1,4 @@
-// Bond Portal v73
+// Bond Portal v74
 const modifier = (text) => {
   const settings = typeof getPortalSettings === "function"
     ? getPortalSettings()
@@ -17,7 +17,7 @@ const modifier = (text) => {
     const ties = seedNativeCanonicalBonds(char.name);
     seedPlayerBond(char.name);
     if (typeof materializeCompanion === "function") materializeCompanion(char.name);
-    renderBondsStoryCard();
+    (typeof renderSystemCards==='function'?renderSystemCards():renderBondsStoryCard());
     return ties;
   };
 
@@ -41,7 +41,7 @@ const modifier = (text) => {
 
   // Natural time/date question (whole input only, so in-character dialogue is untouched)
   if (/^\s*(what(?:'s| is)? (?:the )?(?:time|date|day)(?: is it| today)?|what time is it|what day is it(?: today)?)\s*\??\s*$/i.test(cleanCmd)) {
-    renderMemoryCard(); state.message = '🕰️ ' + formatClock(); return { text: '\u200b' };
+    (typeof renderSystemCards==='function'?renderSystemCards():renderMemoryCard()); state.message = '🕰️ ' + formatClock(); return { text: '\u200b' };
   }
 
   // === 0. TIME & MEMORY ===
@@ -52,9 +52,9 @@ const modifier = (text) => {
     const advMins=adv?((+adv[1]||0)*1440+(+adv[2]||0)*60+(+adv[3]||0)):0;
     const advText=adv?((adv[4]!==undefined?adv[4]:adv[5])||'').trim().replace(/^["']|["']$/g,''):'';
     const set=arg.match(/^day\s+(\d+)(?:\s+(\d{1,2})(?::(\d{2}))?\s*(am|pm)?)?$/i);
-    if(!arg){renderMemoryCard();state.message='🕰️ '+formatClock();}
-    else if(adv&&advMins>0){state.message='🕰️ Time advanced to '+advanceClock(advMins);renderMemoryCard();if(advText)return { text: advText };}
-    else if(set){let h=set[2]?+set[2]:8;if(set[4]&&set[4].toLowerCase()==='pm'&&h<12)h+=12;if(set[4]&&set[4].toLowerCase()==='am'&&h===12)h=0;state.message='🕰️ Time set to '+setClock(+set[1],h,set[3]?+set[3]:0);renderMemoryCard();}
+    if(!arg){(typeof renderSystemCards==='function'?renderSystemCards():renderMemoryCard());state.message='🕰️ '+formatClock();}
+    else if(adv&&advMins>0){state.message='🕰️ Time advanced to '+advanceClock(advMins);(typeof renderSystemCards==='function'?renderSystemCards():renderMemoryCard());if(advText)return { text: advText };}
+    else if(set){let h=set[2]?+set[2]:8;if(set[4]&&set[4].toLowerCase()==='pm'&&h<12)h+=12;if(set[4]&&set[4].toLowerCase()==='am'&&h===12)h=0;state.message='🕰️ Time set to '+setClock(+set[1],h,set[3]?+set[3]:0);(typeof renderSystemCards==='function'?renderSystemCards():renderMemoryCard());}
     else state.message='Usage: !time | !time 3h "the party finally arrives" | !time 30m | !time 2h30m | !time day 3 14:00';
     return { text: '\u200b' };
   }
@@ -84,7 +84,7 @@ const modifier = (text) => {
   if (weatherMatch) { const arg=(weatherMatch[1]||'').trim();
     if(arg&&typeof setWeatherOverride==='function'){const _w=setWeatherOverride(arg);state.message='🌦️ Weather override today: '+(_w.summary||_w.condition||arg);}
     else state.message='🌦️ '+(typeof getWeatherReport==='function'?getWeatherReport():'Weather unavailable.');
-    renderMemoryCard(); return { text: '\u200b' }; }
+    (typeof renderSystemCards==='function'?renderSystemCards():renderMemoryCard()); return { text: '\u200b' }; }
   const injuriesMatch = cleanCmd.match(/^!injuries(?:\s+(.+))?$/i);
   if (injuriesMatch) { state.message='🩹 '+(typeof getInjuriesList==='function'?getInjuriesList((injuriesMatch[1]||'').trim()):'Injury tracking unavailable.'); return { text: '\u200b' }; }
   const injureMatch = cleanCmd.match(/^!injure\s+(.+)$/i);
@@ -177,7 +177,7 @@ const modifier = (text) => {
     const customLabel = labelPart || "";
 
     const updated = setBondPair(nameA, nameB, rawScore, customLabel, true, true);
-    renderBondsStoryCard();
+    (typeof renderSystemCards==='function'?renderSystemCards():renderBondsStoryCard());
 
     const sign = updated.score > 0 ? "+" : "";
     const tier = getBondTierLabel(updated.score);
@@ -197,7 +197,7 @@ const modifier = (text) => {
 
     if (/^all$/i.test(target)) {
       const res = recallAllCharacters();
-      renderBondsStoryCard();
+      (typeof renderSystemCards==='function'?renderSystemCards():renderBondsStoryCard());
       state.message = `🌀 Recalled all ${res.count} summoned character(s), cleared active bonds, and reset the portal pool.`;
       return { text: '\u200b' };
     }
@@ -206,7 +206,7 @@ const modifier = (text) => {
     if (res.status === "tied_companion") {
       state.message = `⚠️ ${res.name} is ${res.anchor}'s tied companion and cannot be recalled separately. Use !recall ${res.anchor} to recall them together.`;
     } else if (res.status === "recalled") {
-      renderBondsStoryCard();
+      (typeof renderSystemCards==='function'?renderSystemCards():renderBondsStoryCard());
       state.message = `🌀 Recalled ${res.name}${res.companion ? ' and tied companion ' + res.companion : ''}: Story Card removed, active bonds cleared, and returned to the portal pool.`;
     } else {
       state.message = `⚠️ Could not find an active Story Card matching "${target}".`;

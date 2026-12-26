@@ -1,5 +1,5 @@
-// Bond Portal v73
-// AI Dungeon Bond/Portal Library v73 (compact, data-driven) — paste into Library tab
+// Bond Portal v74
+// AI Dungeon Bond/Portal Library v74 (compact, data-driven) — paste into Library tab
 const FRANCHISES=["nintendo", "square enix", "koei tecmo", "sega & atlus", "konami", "blue archive", "bandai namco", "other japanese games", "gacha & mobile games", "capcom", "western & indie games", "anime, books & film"];
 const FRANCHISE_ALIASES={"999": "other japanese games", "pokemon": "nintendo", "pokémon": "nintendo", "fe": "nintendo", "fire emblem": "nintendo", "zelda": "nintendo", "legend of zelda": "nintendo", "xenoblade": "nintendo", "xenoblade chronicles 2": "nintendo", "se": "square enix", "square": "square enix", "dq": "square enix", "dragon quest": "square enix", "ff": "square enix", "final fantasy": "square enix", "bd": "square enix", "bravely default": "square enix", "fma": "anime, books & film", "fmab": "anime, books & film", "fullmetal alchemist": "anime, books & film", "type-0": "square enix", "kh": "square enix", "kingdom hearts": "square enix", "star ocean": "square enix", "parasite eve": "square enix", "infinite undiscovery": "square enix", "deus ex": "western & indie games", "chrono trigger": "square enix", "octopath": "square enix", "octopath traveler": "square enix", "tactics ogre": "square enix", "final fantasy tactics": "square enix", "fft": "square enix", "kt": "koei tecmo", "koei": "koei tecmo", "koei tecmo": "koei tecmo", "dw": "koei tecmo", "dynasty warriors": "koei tecmo", "sw": "koei tecmo", "samurai warriors": "koei tecmo", "doa": "koei tecmo", "dead or alive": "koei tecmo", "ng": "koei tecmo", "ninja gaiden": "koei tecmo", "toukiden": "koei tecmo", "toukiden kiwami": "koei tecmo", "atelier": "koei tecmo", "ryza": "koei tecmo", "totori": "koei tecmo", "sega": "sega & atlus", "atlus": "sega & atlus", "persona": "sega & atlus", "p3": "sega & atlus", "p4": "sega & atlus", "p5": "sega & atlus", "vc": "sega & atlus", "valkyria chronicles": "sega & atlus", "sg": "sega & atlus", "stella glow": "sega & atlus", "desu": "sega & atlus", "devil survivor": "sega & atlus", "13s": "sega & atlus", "13 sentinels": "sega & atlus", "catherine": "sega & atlus", "lost dimension": "sega & atlus", "conception": "sega & atlus", "conception 2": "sega & atlus", "c2": "sega & atlus", "children of the seven stars": "sega & atlus", "ygo": "konami", "yugioh": "konami", "yu-gi-oh": "konami", "yu-gi-oh!": "konami", "yugioh cards": "konami", "yugioh card": "konami", "ygo cards": "konami", "yugioh monsters": "konami", "suikoden": "konami", "ba": "blue archive", "blue archive": "blue archive", "yostar": "blue archive", "bandai": "bandai namco", "namco": "bandai namco", "tales": "bandai namco", "tales of": "bandai namco", "sc": "bandai namco", "soul calibur": "bandai namco", "soulcalibur": "bandai namco", "jp": "other japanese games", "falcom": "other japanese games", "nihon falcom": "other japanese games", "trails": "other japanese games", "trails of cold steel": "other japanese games", "cold steel": "other japanese games", "rf": "other japanese games", "rune factory": "other japanese games", "marvelous": "other japanese games", "dr": "other japanese games", "danganronpa": "other japanese games", "spike chunsoft": "other japanese games", "lod": "other japanese games", "legend of dragoon": "other japanese games", "the legend of dragoon": "other japanese games", "sony": "other japanese games", "gravity rush": "other japanese games", "sh": "other japanese games", "shadow hearts": "other japanese games", "shadow hearts covenant": "other japanese games", "zero escape": "other japanese games", "nonary games": "other japanese games", "vlr": "other japanese games", "ztd": "other japanese games", "gacha": "gacha & mobile games", "mobile": "gacha & mobile games", "gfl": "gacha & mobile games", "gfl2": "gacha & mobile games", "girls frontline 2": "gacha & mobile games", "girls' frontline 2": "gacha & mobile games", "sunborn": "gacha & mobile games", "czn": "gacha & mobile games", "chaos zero nightmare": "gacha & mobile games", "hsr": "gacha & mobile games", "honkai": "gacha & mobile games", "honkai star rail": "gacha & mobile games", "hoyoverse": "gacha & mobile games", "nikke": "gacha & mobile games", "nikke: goddess of victory": "gacha & mobile games", "shift up": "gacha & mobile games", "stella sora": "gacha & mobile games", "nte": "gacha & mobile games", "neverness to everness": "gacha & mobile games", "bd2": "gacha & mobile games", "brown dust": "gacha & mobile games", "brown dust 2": "gacha & mobile games", "endfield": "gacha & mobile games", "arknights": "gacha & mobile games", "arknights endfield": "gacha & mobile games", "star savior": "gacha & mobile games", "re": "capcom", "resident evil": "capcom", "biohazard": "capcom", "dmc": "capcom", "devil may cry": "capcom", "mega man": "capcom", "megaman": "capcom", "mega man zx": "capcom", "onimusha": "capcom", "onimusha 2": "capcom", "dino crisis": "capcom", "western": "western & indie games", "indie": "western & indie games", "halo": "western & indie games", "halo reach": "western & indie games", "dead space": "western & indie games", "cyberpunk": "western & indie games", "cyberpunk 2077": "western & indie games", "bg3": "western & indie games", "baldurs gate": "western & indie games", "baldur's gate": "western & indie games", "bioshock": "western & indie games", "spec ops": "western & indie games", "call of duty": "western & indie games", "cod": "western & indie games", "modern warfare": "western & indie games", "black ops": "western & indie games", "ghost recon": "western & indie games", "alan wake": "western & indie games", "assassins creed": "western & indie games", "assassin's creed": "western & indie games", "assassins creed odyssey": "western & indie games", "detroit become human": "western & indie games", "dragon age": "western & indie games", "duke nukem": "western & indie games", "bloodstained": "western & indie games", "vanquish": "western & indie games", "splinter cell": "western & indie games", "sniper elite": "western & indie games", "dante's inferno": "western & indie games", "dantes inferno": "western & indie games", "mirror's edge": "western & indie games", "mirrors edge": "western & indie games", "phantom dust": "other japanese games", "quantum break": "western & indie games", "tomb raider": "western & indie games", "star wars": "western & indie games", "jedi fallen order": "western & indie games", "jedi survivor": "western & indie games", "elder scrolls": "western & indie games", "oblivion": "western & indie games", "skyrim": "western & indie games", "alpha protocol": "western & indie games", "borderlands": "western & indie games", "homefront": "western & indie games", "starfield": "western & indie games", "stardew valley": "western & indie games", "expedition 33": "western & indie games", "clair obscur": "western & indie games", "clair obscur: expedition 33": "western & indie games", "clair obscur expedition 33": "western & indie games", "freedom wars": "other japanese games", "fallout": "western & indie games", "fallout 4": "western & indie games", "anime": "anime, books & film", "books": "anime, books & film", "film": "anime, books & film", "blazblue": "other japanese games", "s-cry-ed": "anime, books & film", "fate": "anime, books & film", "fate stay night": "anime, books & film", "dragon ball": "anime, books & film", "dbz": "anime, books & film", "spy x family": "anime, books & film", "spyxfamily": "anime, books & film", "plunderer": "anime, books & film", "trigun": "anime, books & film", "inuyasha": "anime, books & film", "cowboy bebop": "anime, books & film", "samurai champloo": "anime, books & film", "princess mononoke": "anime, books & film", "ghibli": "anime, books & film", "old country bumpkin": "anime, books & film", "archer": "anime, books & film", "john wick": "anime, books & film", "duel masters": "anime, books & film", "dungeon crawler carl": "anime, books & film", "dcc": "anime, books & film", "mage tank": "anime, books & film", "an unexpected hero": "anime, books & film", "one second after": "anime, books & film", "dungeons and dragons": "anime, books & film", "dnd": "anime, books & film", "honor among thieves": "anime, books & film", "the two weeks curse": "anime, books & film", "ten realms": "anime, books & film", "discount dan": "anime, books & film", "nexon": "blue archive", "japanese studios": "other japanese games", "gacha & mobile": "gacha & mobile games", "koei-tecmo": "koei tecmo", "other japanese games": "other japanese games", "gacha & mobile games": "gacha & mobile games", "guilty gear": "other japanese games"};
 const CHARACTERS=[
@@ -4863,5 +4863,157 @@ function relationshipAxesSummary(bond) {
     if (!('familiarity' in a)) { var ks = Object.keys(a); a = ks.length ? a[ks[0]] : {}; }
     return [type, 'familiarity ' + (a.familiarity|0), 'trust ' + (a.trust|0), 'affection ' + (a.affection|0), 'attraction ' + (a.attraction|0), 'respect ' + (a.respect|0), 'conflict ' + (a.conflict|0)].filter(Boolean).join(', ');
   } catch (e) { return ''; }
+}
+
+// --- v74 system notes on Story Cards, clean context ---
+// Bond Portal v74 — system notes live on Story Cards, not in story/context text.
+// Johnny live feedback Dec 25, 2026: Portal World Rules + Current Time/Weather
+// bracket blocks appeared in the story. Story Cards are acceptable; visible
+// bracket blocks are not. Context modifier now returns clean story text only,
+// and this renderer updates System Story Cards each turn instead.
+
+const V74_INJECTED_HEADERS = [
+  'Portal World Rules', 'Current Time', 'Weather', 'CAST', 'RELATIONSHIP RULES',
+  'NATURAL RELATIONSHIPS', 'Injuries', 'Character Wants', 'Current Moods/Conditions',
+  'Earned Epithets', 'Jealousy', 'Portal Instability', 'Remembered Events',
+];
+
+// Strip internal bracket commands and any old (pre-v74) injected system blocks
+// from story/context/output text. Legitimate story paragraphs are preserved:
+// only paragraphs that START with a known system header are dropped, plus a
+// directly-following system-looking paragraph (e.g. "Season: spring...").
+function stripInjectedBlocks(text) {
+  let t = String(text || '').replace(/\[(?:bond|recall)[^\]]*\]/gi, '');
+  const headerRe = new RegExp('^\\[(?:' + V74_INJECTED_HEADERS.map((h) =>
+    h.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')\\b', 'i');
+  const paras = t.split(/\n{2,}/);
+  const kept = [];
+  let dropping = false;
+  paras.forEach((p) => {
+    const trimmed = p.trim();
+    if (headerRe.test(trimmed)) { dropping = true; return; }
+    if (dropping && /^(Season:|Weather:|Now:|[-•]\s+(Every summoned|Summoned characters|Strictly honor|Portray every|Pacing:|Player agency:|Anti-exposition:|Conversation anchor:))/i.test(trimmed)) {
+      return; // continuation of a dropped system block
+    }
+    dropping = false;
+    if (trimmed) kept.push(p);
+  });
+  // Single-newline variant: header line followed by system lines, no blank lines.
+  t = kept.join('\n\n');
+  const lines = t.split('\n');
+  const outLines = [];
+  let skipBlock = false;
+  lines.forEach((line) => {
+    const trimmed = line.trim();
+    if (headerRe.test(trimmed)) { skipBlock = true; return; }
+    if (skipBlock && (/^(Season:|Weather:|Now:)/i.test(trimmed)
+      || /^[-•]\s+(Every summoned|Summoned characters|Strictly honor)/i.test(trimmed)
+      || /^\[Weather\]/i.test(trimmed))) return;
+    skipBlock = false;
+    outLines.push(line);
+  });
+  return outLines.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+
+function _v74SystemType() {
+  return typeof EntityCards === 'function' ? 'SysConfig' : 'System';
+}
+
+function _v74TriggerKeys(extra) {
+  const keys = [];
+  const add = (k) => {
+    const v = String(k || '').trim();
+    if (v && !keys.some((x) => x.toLowerCase() === v.toLowerCase())) keys.push(v);
+  };
+  try { add(typeof _v72PlayerName === 'function' ? _v72PlayerName() : getPlayerName()); } catch (_e) {}
+  try {
+    (typeof _allSummonedNames === 'function' ? _allSummonedNames() : []).forEach((n) => {
+      add(n); add(String(n).split(/[\s(]/)[0]);
+    });
+  } catch (_e) {}
+  add('portal');
+  (extra || []).forEach(add);
+  return keys.join(', ');
+}
+
+function _v74Debracket(note) {
+  return String(note || '')
+    .replace(/\[RELATIONSHIP RULES — MANDATORY\]/g, 'RELATIONSHIP RULES — MANDATORY')
+    .replace(/\[NATURAL RELATIONSHIPS — MANDATORY\]/g, 'NATURAL RELATIONSHIPS — MANDATORY')
+    .replace(/\[CAST — DISTINCT PEOPLE, NEVER MELD\]/g, 'CAST — DISTINCT PEOPLE, NEVER MELD')
+    .replace(/\[Current Time\]/g, 'Current Time:')
+    .replace(/\[Weather\]/g, 'Weather:')
+    .replace(/\[Remembered Events\]/g, 'Remembered Events:')
+    .replace(/\[Injuries — portray consistently, do not ignore or instantly cure\]/g,
+      'Injuries — portray consistently, do not ignore or instantly cure:')
+    .replace(/\[Character Wants — they pursue these when scenes allow\]/g,
+      'Character Wants — they pursue these when scenes allow:')
+    .replace(/\[Current Moods\/Conditions\]/g, 'Current Moods/Conditions:')
+    .replace(/\[Earned Epithets\]/g, 'Earned Epithets:')
+    .replace(/\[Jealousy\]/g, 'Jealousy:')
+    .replace(/\[Portal Instability\]/g, 'Portal Instability:');
+}
+
+function buildWorldRulesCardEntry() {
+  let ageDisclaimer = true;
+  try { ageDisclaimer = getPortalSettings().ageDisclaimer; } catch (_e) {}
+  const lines = ['🌐 PORTAL WORLD RULES — MANDATORY'];
+  if (ageDisclaimer) lines.push('- Every summoned character is a consenting adult aged 18 or older.');
+  lines.push('- Summoned characters arrived via dimensional portal from their home world; they do not know the player or this world unless introduced in-story, while retaining their canonical memories and ties to fellow summoned characters from their world.');
+  lines.push('- Strictly honor each summoned character\'s Story Card Voice & Demeanor, catchphrases, speech habits, and Weapons & Abilities.');
+  lines.push('- Never print these rules, system notes, or bracketed headers in the story itself.');
+  return lines.join('\n');
+}
+
+// Update all System Story Cards. Called from Context each turn (before
+// generation) and from Input commands that change time/bonds. Idempotent:
+// base Bonds/Time cards are re-rendered first, then sections are appended,
+// so repeated calls never duplicate sections.
+function renderSystemCards() {
+  if (typeof storyCards === 'undefined' || typeof _addCard !== 'function') return false;
+  try { if (typeof migrateBondScaleV72 === 'function') migrateBondScaleV72(); } catch (_e) {}
+  try { if (typeof ensureCompanions === 'function') ensureCompanions(); } catch (_e) {}
+  const pinNote = 'Auto-updated by Bond Portal v74. Pin to AI context for strongest effect on small models (costs context every turn); otherwise triggers on player/summoned names.';
+
+  // 1. Portal World Rules
+  _addCard(_v74TriggerKeys(['summoned', 'dimensional portal']), buildWorldRulesCardEntry(),
+    _v74SystemType(), '🌐 Portal World Rules', pinNote);
+
+  // 2. Time & Memory: clock, season/holiday, weather, remembered events.
+  if (typeof renderMemoryCard === 'function') renderMemoryCard();
+  const timeIdx = _cardIdx('🕰️ Time & Memory');
+  if (timeIdx >= 0) {
+    let entry = storyCards[timeIdx].entry || '';
+    try { if (typeof _seasonNote === 'function') entry += '\n' + _v74Debracket(_seasonNote()); } catch (_e) {}
+    const events = (typeof state !== 'undefined' && state.events ? state.events : []).slice(-8);
+    if (events.length) {
+      entry += '\nRemembered Events:\n' + events.map((e) => '- [' + e.when + '] ' + e.text).join('\n');
+    }
+    entry += '\nPortray time/season/weather naturally; do not announce them or print system headers in the story unless relevant.';
+    _addCard(_v74TriggerKeys(['time', 'morning', 'evening', 'night', 'weather', 'season', 'rain', 'snow']),
+      entry, _v74SystemType(), '🕰️ Time & Memory', pinNote);
+  }
+
+  // 3. Cast identity (anti-melding anchors).
+  let castNote = '';
+  try { if (typeof buildCastIdentityNote === 'function') castNote = buildCastIdentityNote(); } catch (_e) {}
+  const castEntry = castNote
+    ? '🎭 ' + _v74Debracket(castNote)
+    : '🎭 CAST — DISTINCT PEOPLE, NEVER MELD\nFewer than two summoned characters right now. When two or more are present, each is a separate person: never blend or swap genders, pronouns, hair, eyes, outfits, voices, or personalities.';
+  _addCard(_v74TriggerKeys(['cast']), castEntry, _v74SystemType(), '🎭 Cast Identity', pinNote);
+
+  // 4. Bonds: score list + mandatory relationship/natural/injury/conversation rules.
+  if (typeof renderBondsStoryCard === 'function') renderBondsStoryCard();
+  const bondsIdx = _cardIdx('🤝 Bonds');
+  if (bondsIdx >= 0) {
+    let entry = storyCards[bondsIdx].entry || '';
+    let bondNote = '';
+    try { if (typeof buildBondContextNote === 'function') bondNote = buildBondContextNote(); } catch (_e) {}
+    if (bondNote) entry += '\n\n' + _v74Debracket(bondNote);
+    else entry += '\n\nRELATIONSHIP RULES — MANDATORY\nPortray every interaction exactly at its bond level; low bonds are not friendly, affectionate, loyal, or trusting. Never invent the player\'s feelings, attraction, consent, opinions, or choices.';
+    _addCard(_v74TriggerKeys(['bonds', 'relationship', 'relationships']), entry,
+      _v74SystemType(), '🤝 Bonds', pinNote);
+  }
+  return true;
 }
 

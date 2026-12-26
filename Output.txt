@@ -1,4 +1,4 @@
-// Bond Portal v73
+// Bond Portal v74
 const modifier = (text) => {
   let out = text || "";
 
@@ -15,8 +15,9 @@ const modifier = (text) => {
     }
   }
 
-  // Strip any bracketed system tags from visible story output
-  out = out.replace(/\[(?:bond|recall)[^\]]*\]/gi, "").replace(/\n{3,}/g, "\n\n").trim();
+  // Strip bracketed system tags and any old injected system blocks
+  out = typeof stripInjectedBlocks === "function" ? stripInjectedBlocks(out)
+    : out.replace(/\[(?:bond|recall)[^\]]*\]/gi, "").replace(/\n{3,}/g, "\n\n").trim();
 
   // 2. Automatically update bond scores & tier labels (-200 to 500) from this turn's story output
   if (typeof updateNativeBondsFromOutput === "function" && out.length > 0) {

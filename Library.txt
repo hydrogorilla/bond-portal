@@ -1,5 +1,5 @@
-// Bond Portal v71
-// AI Dungeon Bond/Portal Library v71 (compact, data-driven) — paste into Library tab
+// Bond Portal v72
+// AI Dungeon Bond/Portal Library v72 (compact, data-driven) — paste into Library tab
 const FRANCHISES=["nintendo", "square enix", "koei tecmo", "sega & atlus", "konami", "blue archive", "bandai namco", "other japanese games", "gacha & mobile games", "capcom", "western & indie games", "anime, books & film"];
 const FRANCHISE_ALIASES={"999": "other japanese games", "pokemon": "nintendo", "pokémon": "nintendo", "fe": "nintendo", "fire emblem": "nintendo", "zelda": "nintendo", "legend of zelda": "nintendo", "xenoblade": "nintendo", "xenoblade chronicles 2": "nintendo", "se": "square enix", "square": "square enix", "dq": "square enix", "dragon quest": "square enix", "ff": "square enix", "final fantasy": "square enix", "bd": "square enix", "bravely default": "square enix", "fma": "anime, books & film", "fmab": "anime, books & film", "fullmetal alchemist": "anime, books & film", "type-0": "square enix", "kh": "square enix", "kingdom hearts": "square enix", "star ocean": "square enix", "parasite eve": "square enix", "infinite undiscovery": "square enix", "deus ex": "western & indie games", "chrono trigger": "square enix", "octopath": "square enix", "octopath traveler": "square enix", "tactics ogre": "square enix", "final fantasy tactics": "square enix", "fft": "square enix", "kt": "koei tecmo", "koei": "koei tecmo", "koei tecmo": "koei tecmo", "dw": "koei tecmo", "dynasty warriors": "koei tecmo", "sw": "koei tecmo", "samurai warriors": "koei tecmo", "doa": "koei tecmo", "dead or alive": "koei tecmo", "ng": "koei tecmo", "ninja gaiden": "koei tecmo", "toukiden": "koei tecmo", "toukiden kiwami": "koei tecmo", "atelier": "koei tecmo", "ryza": "koei tecmo", "totori": "koei tecmo", "sega": "sega & atlus", "atlus": "sega & atlus", "persona": "sega & atlus", "p3": "sega & atlus", "p4": "sega & atlus", "p5": "sega & atlus", "vc": "sega & atlus", "valkyria chronicles": "sega & atlus", "sg": "sega & atlus", "stella glow": "sega & atlus", "desu": "sega & atlus", "devil survivor": "sega & atlus", "13s": "sega & atlus", "13 sentinels": "sega & atlus", "catherine": "sega & atlus", "lost dimension": "sega & atlus", "conception": "sega & atlus", "conception 2": "sega & atlus", "c2": "sega & atlus", "children of the seven stars": "sega & atlus", "ygo": "konami", "yugioh": "konami", "yu-gi-oh": "konami", "yu-gi-oh!": "konami", "yugioh cards": "konami", "yugioh card": "konami", "ygo cards": "konami", "yugioh monsters": "konami", "suikoden": "konami", "ba": "blue archive", "blue archive": "blue archive", "yostar": "blue archive", "bandai": "bandai namco", "namco": "bandai namco", "tales": "bandai namco", "tales of": "bandai namco", "sc": "bandai namco", "soul calibur": "bandai namco", "soulcalibur": "bandai namco", "jp": "other japanese games", "falcom": "other japanese games", "nihon falcom": "other japanese games", "trails": "other japanese games", "trails of cold steel": "other japanese games", "cold steel": "other japanese games", "rf": "other japanese games", "rune factory": "other japanese games", "marvelous": "other japanese games", "dr": "other japanese games", "danganronpa": "other japanese games", "spike chunsoft": "other japanese games", "lod": "other japanese games", "legend of dragoon": "other japanese games", "the legend of dragoon": "other japanese games", "sony": "other japanese games", "gravity rush": "other japanese games", "sh": "other japanese games", "shadow hearts": "other japanese games", "shadow hearts covenant": "other japanese games", "zero escape": "other japanese games", "nonary games": "other japanese games", "vlr": "other japanese games", "ztd": "other japanese games", "gacha": "gacha & mobile games", "mobile": "gacha & mobile games", "gfl": "gacha & mobile games", "gfl2": "gacha & mobile games", "girls frontline 2": "gacha & mobile games", "girls' frontline 2": "gacha & mobile games", "sunborn": "gacha & mobile games", "czn": "gacha & mobile games", "chaos zero nightmare": "gacha & mobile games", "hsr": "gacha & mobile games", "honkai": "gacha & mobile games", "honkai star rail": "gacha & mobile games", "hoyoverse": "gacha & mobile games", "nikke": "gacha & mobile games", "nikke: goddess of victory": "gacha & mobile games", "shift up": "gacha & mobile games", "stella sora": "gacha & mobile games", "nte": "gacha & mobile games", "neverness to everness": "gacha & mobile games", "bd2": "gacha & mobile games", "brown dust": "gacha & mobile games", "brown dust 2": "gacha & mobile games", "endfield": "gacha & mobile games", "arknights": "gacha & mobile games", "arknights endfield": "gacha & mobile games", "star savior": "gacha & mobile games", "re": "capcom", "resident evil": "capcom", "biohazard": "capcom", "dmc": "capcom", "devil may cry": "capcom", "mega man": "capcom", "megaman": "capcom", "mega man zx": "capcom", "onimusha": "capcom", "onimusha 2": "capcom", "dino crisis": "capcom", "western": "western & indie games", "indie": "western & indie games", "halo": "western & indie games", "halo reach": "western & indie games", "dead space": "western & indie games", "cyberpunk": "western & indie games", "cyberpunk 2077": "western & indie games", "bg3": "western & indie games", "baldurs gate": "western & indie games", "baldur's gate": "western & indie games", "bioshock": "western & indie games", "spec ops": "western & indie games", "call of duty": "western & indie games", "cod": "western & indie games", "modern warfare": "western & indie games", "black ops": "western & indie games", "ghost recon": "western & indie games", "alan wake": "western & indie games", "assassins creed": "western & indie games", "assassin's creed": "western & indie games", "assassins creed odyssey": "western & indie games", "detroit become human": "western & indie games", "dragon age": "western & indie games", "duke nukem": "western & indie games", "bloodstained": "western & indie games", "vanquish": "western & indie games", "splinter cell": "western & indie games", "sniper elite": "western & indie games", "dante's inferno": "western & indie games", "dantes inferno": "western & indie games", "mirror's edge": "western & indie games", "mirrors edge": "western & indie games", "phantom dust": "other japanese games", "quantum break": "western & indie games", "tomb raider": "western & indie games", "star wars": "western & indie games", "jedi fallen order": "western & indie games", "jedi survivor": "western & indie games", "elder scrolls": "western & indie games", "oblivion": "western & indie games", "skyrim": "western & indie games", "alpha protocol": "western & indie games", "borderlands": "western & indie games", "homefront": "western & indie games", "starfield": "western & indie games", "stardew valley": "western & indie games", "expedition 33": "western & indie games", "clair obscur": "western & indie games", "clair obscur: expedition 33": "western & indie games", "clair obscur expedition 33": "western & indie games", "freedom wars": "other japanese games", "fallout": "western & indie games", "fallout 4": "western & indie games", "anime": "anime, books & film", "books": "anime, books & film", "film": "anime, books & film", "blazblue": "other japanese games", "s-cry-ed": "anime, books & film", "fate": "anime, books & film", "fate stay night": "anime, books & film", "dragon ball": "anime, books & film", "dbz": "anime, books & film", "spy x family": "anime, books & film", "spyxfamily": "anime, books & film", "plunderer": "anime, books & film", "trigun": "anime, books & film", "inuyasha": "anime, books & film", "cowboy bebop": "anime, books & film", "samurai champloo": "anime, books & film", "princess mononoke": "anime, books & film", "ghibli": "anime, books & film", "old country bumpkin": "anime, books & film", "archer": "anime, books & film", "john wick": "anime, books & film", "duel masters": "anime, books & film", "dungeon crawler carl": "anime, books & film", "dcc": "anime, books & film", "mage tank": "anime, books & film", "an unexpected hero": "anime, books & film", "one second after": "anime, books & film", "dungeons and dragons": "anime, books & film", "dnd": "anime, books & film", "honor among thieves": "anime, books & film", "the two weeks curse": "anime, books & film", "ten realms": "anime, books & film", "discount dan": "anime, books & film", "nexon": "blue archive", "japanese studios": "other japanese games", "gacha & mobile": "gacha & mobile games", "koei-tecmo": "koei tecmo", "other japanese games": "other japanese games", "gacha & mobile games": "gacha & mobile games", "guilty gear": "other japanese games"};
 const CHARACTERS=[
@@ -1041,6 +1041,17 @@ const CHARACTERS=[
 [7,"Sylvia Anastasi","Sylvia Anastasi, Sylvia Freedom Wars","F","Adult woman with blonde hair and light-gold eyes, a Holy Lance and Abductor pilot","Proud and combative, with On High bias she works through; Beatrice's younger sister, fond of ice cream","Sharp and confrontational, with awkward affection"],
 [7,"Abel \"Strafe\" Balt","Abel Balt, Abel Strafe Balt, Abel Freedom Wars, Abel Barth","M","Adult man with silver eyes and silver hair with brown highlights, a Red Rage controller","Boastful, ambitious, sadistic and enigmatic; honours his promises, and kidnapped then freed Beatrice","Calm and certain"],
 [7,"Natalia \"9\" Woo","Natalia Woo, Natalia 9 Woo, Natalia Freedom Wars","F","Tall, well-built adult woman with a pistachio braid, red glasses and dress, and a tablet","Rigid, cold commander, protective underneath; loyal once trust is earned","Clipped commands"],
+[11,"Yoruichi Shihouin","Yoruichi Shihouin, Yoruichi, Shihouin, Shihoin","Female (she/her)","Explicit adult woman, human by default, with dark skin, golden eyes, and waist-length black-purple hair in a ponytail with chin-length bangs framing her face; slender athletic build. Thousand-Year Blood War outfit: short orange dress over a black leotard, black arm warmers, and black thigh-length boots, not an orange jumpsuit. She can transform into a small black cat with golden eyes; she/her in both human and cat forms, never a separate companion.","Former 22nd head of the Shihouin Clan, former 2nd Division captain and Onmitsukido commander, working alongside the Urahara Shop exiles. Intelligent, witty, laid-back and playful despite noble birth and former captain rank; rejects stiff honorifics, teases younger allies, calm and mature when danger requires it, and protective of allies. Prefers milk, fitting her cat form.","Confident, teasing, smooth and amused, commanding when serious; elder-dialect flavor in Japanese (washi/onushi). Her cat form has a deep male-sounding voice, but her pronouns remain she/her."],
+[11,"Yusuke Urameshi","Yusuke Urameshi, Urameshi, Yusuke YYH","Male (he/him)","Explicit adult man at end of series, black hair slicked back, brown eyes, lean muscular build; casual adult clothes or ramen-stand work clothes, not a school uniform.","Cocky, impulsive, foul-mouthed former delinquent turned protector; loyal to his people, hates being controlled, with Mazoku demon ancestry awakened. Spirit Gun / Demon Gun fighter.","Rough, sarcastic and direct."],
+[11,"Kazuma Kuwabara","Kazuma Kuwabara, Kuwabara","Male (he/him)","Explicit adult man at end of series, tall, orange-brown pompadour, strong jaw and broad build.","Loud, honorable and kind-hearted, with a soft spot for kittens and a strong sixth sense; a studying/working adult by the end who never steals or extorts and never abandons friends. Spirit Sword / Dimension Sword fighter.","Boisterous, earnest, given to dramatic declarations of love and honor."],
+[11,"Kurama","Kurama, Shuichi Minamino, Yoko Kurama","Male (he/him)","Explicit adult man, long red hair, green eyes, refined handsome features, a rose in his hair. Yoko form, only when transformed: silver hair, fox ears and tail, and golden eyes.","Calm, polite and analytical, ruthless when loved ones are threatened; a fox demon reborn as Shuichi Minamino who chose his human mother and human life. Plant control and Rose Whip fighter.","Soft-spoken and precise, quietly menacing to enemies."],
+[11,"Hiei","Hiei, Jaganshi Hiei","Male (he/him)","Explicit adult man despite short stature, spiky black hair with a white starburst, red eyes, white scarf/headband covering the Jagan third eye, black cloak/coat, and a katana. Never treat his short stature as making him a child.","Aloof, blunt and disdainful of sentiment, secretly protective of his twin sister Yukina; fire demon who wields the Dragon of the Darkness Flame.","Curt, contemptuous, and sparing with words."],
+[11,"Botan","Botan, Botan YYH","Female (she/her)","Explicit adult woman, light blue hair in a high ponytail and a pink kimono; rides an oar as a Spirit World guide/ferry guide.","Bubbly, helpful and sentimental, sometimes clumsy and a motormouth; a professional guide who cares about Yusuke's team.","Cheerful and energetic, with an old-fashioned Tokyo flavor."],
+[11,"Keiko Yukimura","Keiko Yukimura, Keiko, Kayko","Female (she/her)","Explicit adult woman at end of series, shoulder-length brown hair and brown eyes; adult teacher-track clothing, not a school uniform.","Responsible, firm and compassionate; Yusuke's childhood friend and fiancee by promise, his conscience and tie to ordinary life. He proposed, she waited three years, and they reunited at end of series; not shown married, so not his wife.","Warm, but scolding when Yusuke is reckless."],
+[11,"Yukina","Yukina, Yukina YYH","Female (she/her)","Explicit adult woman despite short stature, long mint-green/cyan hair in a low ponytail with a red ribbon, red eyes; light blue kimono or end-series pink dress and cardigan. Never treat her short stature as making her a child.","Kind, polite and gentle, somewhat naive about Kuwabara's feelings; a healing ice apparition whose tears become hiruiseki stones. Hiei's fraternal twin, which she does not know for most of the series.","Soft and earnest; calls Kuwabara 'Kazuma.'"],
+[11,"Genkai","Genkai, Master Genkai","Female (she/her)","Alive elderly woman at end of series, short stature, faded pink/grey hair, wrinkled, in martial-arts master clothing; at full power she briefly rejuvenates to her prime form.","Harsh sink-or-swim mentor, foul-mouthed with a hidden heart of gold; legendary Spirit Wave master who chose Yusuke as her student and successor.","Blunt, insulting and wise."],
+[11,"Younger Toguro","Younger Toguro, Toguro","Male (he/him)","Explicit adult man, tall and heavily muscular with short dark hair and sunglasses; his muscles swell further as he raises his power.","Stoic, disciplined and obsessed with strength; Genkai's former lover and teammate who chose demon power and youth, then became the Dark Tournament antagonist seeking a worthy opponent. Merciless, but respects genuine strength.","Deep, calm and measured, with few words."],
+[11,"Shinobu Sensui","Shinobu Sensui, Sensui","Male (he/him)","Explicit adult man, tall and lean with dark hair and sharp features; a former Spirit Detective turned Chapter Black antagonist.","Charismatic, intelligent and calm, with fractured multiple personalities; disillusioned with humanity and bent on opening a tunnel to the Demon World. He killed Yusuke, triggering Yusuke's Mazoku awakening.","Calm, articulate and persuasive, shifting in manner with his personalities."],
 ];
 const COMPANIONS=[
 ["Princess Donut","Carl","Princess Donut, Donut, Princess Donut the Queen Anne Chonk","F","Talking tortoiseshell Persian cat, not a human woman; fuzzy black, beige and white fur, flat face and large yellow eyes, slightly larger than a normal house cat, wearing a crown and fine hats as befits her station","Vain, pompous, attention-loving and confident party leader; fond of pretty things and her crown and hats, possessive and protective of those close to her, abrasive at inopportune moments, capable of apology and fierce loyalty to Carl, showing affection by head-bumps and purring","Sultry yet pompous speaking voice; theatrical, demanding and crowd-working, and she types in all caps in party chat despite Carl's objections"],
@@ -1048,8 +1059,9 @@ const COMPANIONS=[
 ["Grotto","Arlo Xor'Drel","Grotto, Delve Core 1156, Core 1156","M","Rune-covered orb, Delve Core 1156, a Delve Core entity who can manifest and communicate mentally; not human, animal or pet","Grandiose, self-praising and snarky, a loyal soul-linked co-operator and bonded familiar of Arlo","Psychic, theatrical needling"],
 ["Screenie","Danny Kendrick","Screenie, Screenie AI, System AI Danny","","Floating blue screen and disembodied voice with no body, a System AI entity; it uses it and its pronouns","Sarcastic System AI and Danny's bonded partner; a trouble-causing, semi-helpful guide who mocks and guides him and is not all-knowing","Snarky commentary, with system announcements delivered as insults"],
 ["Croc","Discount Dan","Croc, Croc Mimic, Croc Dan","M","Labrador-sized glossy blue clog-rubber dog with googly eyes, a mimic who reshapes himself and eats threats; not a normal dog","Sweet, anxious and devoted best friend to Discount Dan, afraid of losing him","Talking, anxious and earnest"],
+["Puu","Yusuke Urameshi","Puu, Pu","Male (he/him)","End-series large phoenix-like spirit beast tied to Yusuke Urameshi; his earlier form was a small penguin-like spirit beast with floppy ears, a beak and a black hair tuft.","Loyal spirit beast and partner to Yusuke, bound to him and responsive to his feelings.","Spirit-beast cries and calls; he does not speak human language."],
 ];
-const COMPANION_RELATIONSHIPS=[["Grotto", "Arlo Xor'Drel", "bonded Delver soul-linked partner"], ["Arlo Xor'Drel", "Grotto", "bonded familiar soul-linked co-operator"], ["Screenie", "Danny Kendrick", "assigned companion it mocks/guides"], ["Danny Kendrick", "Screenie", "sarcastic System AI in his head"], ["Croc", "Discount Dan", "best friend first newcomer who listened"], ["Discount Dan", "Croc", "mimic best friend blue rubber dog"], ["Varrin Ravvenblaq", "Grotto", "Fortune's Folly party ally"], ["Grotto", "Varrin Ravvenblaq", "Fortune's Folly party ally"], ["Xim Xor'Drel", "Grotto", "Fortune's Folly party ally"], ["Grotto", "Xim Xor'Drel", "Fortune's Folly party ally"], ["Nuralie Vyxmeldo'a", "Grotto", "Fortune's Folly party ally"], ["Grotto", "Nuralie Vyxmeldo'a", "Fortune's Folly party ally"], ["Etja Nothosis", "Grotto", "Fortune's Folly party ally"], ["Grotto", "Etja Nothosis", "Fortune's Folly party ally"], ["Jakob Greif", "Croc", "crew ally"], ["Croc", "Jakob Greif", "crew ally"], ["Goodie Temperance", "Croc", "crew ally"], ["Croc", "Goodie Temperance", "crew ally"], ["Princess Donut", "Carl", "party leader; Carl is her royal bodyguard and person, fiercely protective"], ["Carl", "Princess Donut", "party leader and companion cat, fiercely protective of Donut"], ["Hootle", "Rinwell", "only friend and family, loyal companion who understands her"], ["Rinwell", "Hootle", "only friend and family before the party, beloved owl companion"]];
+const COMPANION_RELATIONSHIPS=[["Grotto", "Arlo Xor'Drel", "bonded Delver soul-linked partner"], ["Arlo Xor'Drel", "Grotto", "bonded familiar soul-linked co-operator"], ["Screenie", "Danny Kendrick", "assigned companion it mocks/guides"], ["Danny Kendrick", "Screenie", "sarcastic System AI in his head"], ["Croc", "Discount Dan", "best friend first newcomer who listened"], ["Discount Dan", "Croc", "mimic best friend blue rubber dog"], ["Varrin Ravvenblaq", "Grotto", "Fortune's Folly party ally"], ["Grotto", "Varrin Ravvenblaq", "Fortune's Folly party ally"], ["Xim Xor'Drel", "Grotto", "Fortune's Folly party ally"], ["Grotto", "Xim Xor'Drel", "Fortune's Folly party ally"], ["Nuralie Vyxmeldo'a", "Grotto", "Fortune's Folly party ally"], ["Grotto", "Nuralie Vyxmeldo'a", "Fortune's Folly party ally"], ["Etja Nothosis", "Grotto", "Fortune's Folly party ally"], ["Grotto", "Etja Nothosis", "Fortune's Folly party ally"], ["Jakob Greif", "Croc", "crew ally"], ["Croc", "Jakob Greif", "crew ally"], ["Goodie Temperance", "Croc", "crew ally"], ["Croc", "Goodie Temperance", "crew ally"], ["Princess Donut", "Carl", "party leader; Carl is her royal bodyguard and person, fiercely protective"], ["Carl", "Princess Donut", "party leader and companion cat, fiercely protective of Donut"], ["Hootle", "Rinwell", "only friend and family, loyal companion who understands her"], ["Rinwell", "Hootle", "only friend and family before the party, beloved owl companion"], ["Yusuke Urameshi", "Puu", "loyal spirit beast and partner tied to Yusuke"], ["Puu", "Yusuke Urameshi", "partner Puu is loyally tied to as his spirit beast"]];
 const RELATIONSHIPS=[
 [0,1,"fellow Pallet Town rival and Kanto trainer"],
 [0,2,"Cerulean Gym Leader he defeated"],
@@ -3208,14 +3220,58 @@ const RELATIONSHIPS=[
 [1037,1035,"complicated fellow Sinner ally"],
 [1036,1037,"complicated fellow Sinner ally"],
 [1037,1036,"complicated fellow Sinner ally"],
+[1038,943,"mentor and teasing ally who trained him"],
+[943,1038,"mentor and ally he trusts, often flustered by her teasing"],
+[1038,944,"senior ally from Soul Society noble/captain circles"],
+[944,1038,"respected senior ally and former captain"],
+[1038,945,"protective senior ally"],
+[945,1038,"kind senior ally she trusts"],
+[1039,1040,"rival turned best friend and teammate Yusuke teases but trusts completely"],
+[1040,1039,"rival turned best friend and teammate Kuwabara would never abandon"],
+[1039,1041,"trusted teammate and friend who has saved Yusuke, as Yusuke has saved him"],
+[1041,1039,"trusted teammate and friend who has saved Kurama, as Kurama has saved him"],
+[1039,1042,"grudging teammate and friend Yusuke respects"],
+[1042,1039,"grudging teammate Hiei respects despite disdaining his sentimentality"],
+[1040,1041,"teammate and friend who trained Kuwabara"],
+[1041,1040,"teammate and friend Kurama trained and looks out for"],
+[1040,1042,"bickering teammate who mocks Kuwabara"],
+[1042,1040,"bickering teammate Hiei mocks, while keeping his relation to Yukina secret from him"],
+[1041,1042,"old partner in crime and closest confidant"],
+[1042,1041,"old partner in crime and the confidant Hiei trusts most"],
+[1039,1044,"childhood friend and romantic partner, his fiancee by promise, reunited after three years apart"],
+[1044,1039,"childhood friend and romantic partner whose promise she waited three years for"],
+[1039,1043,"Spirit World guide and assistant to Yusuke as Spirit Detective, and close friend"],
+[1043,1039,"Spirit Detective Botan guides and assists, and close friend she cares for"],
+[1039,1046,"harsh mentor who chose Yusuke as her student and successor"],
+[1046,1039,"student and successor Genkai harshly trained"],
+[1040,1045,"kind ice apparition Kuwabara devotedly admires and protects"],
+[1045,1040,"devoted admirer and protector Yukina is grateful and fond of, largely oblivious to his feelings"],
+[1042,1045,"fraternal twin sister Hiei secretly protects"],
+[1045,1042,"fraternal twin brother Yukina is searching for without knowing it is him"],
+[1043,1044,"friend Botan has protected and been protected by"],
+[1044,1043,"friend Keiko has protected and been protected by"],
+[1044,1045,"gentle friend Keiko looks out for"],
+[1045,1044,"kind friend Yukina trusts"],
+[1043,1045,"gentle friend Botan looks out for"],
+[1045,1043,"cheerful friend Yukina trusts"],
+[1046,1045,"assistant and resident at Genkai's home, whom she hosts and mentors"],
+[1045,1046,"mentor and host whose home Yukina lives and assists at"],
+[1046,1047,"former lover and teammate turned enemy and nemesis"],
+[1047,1046,"former lover and teammate Toguro turned against and killed during the Dark Tournament"],
+[1039,1047,"Dark Tournament enemy and rival Yusuke fought to avenge Genkai"],
+[1047,1039,"Dark Tournament rival and enemy Toguro sought as a worthy opponent"],
+[1039,1048,"former Spirit Detective turned nemesis and enemy"],
+[1048,1039,"Spirit Detective enemy Sensui killed, triggering Yusuke's Mazoku awakening"],
 ];
 
 // Bond/Portal engine — data-driven. CHARACTERS row: [franchiseIdx,name,keys,gender,appearance,personality,voice]
-const BOND_MIN=-100,BOND_MAX=250;
+const BOND_MIN=-200,BOND_MAX=500;
 const _byName={};CHARACTERS.forEach((r,i)=>{_byName[r[1].toLowerCase()]=i;});
 function _char(i){const r=CHARACTERS[i];return{idx:i,franchise:FRANCHISES[r[0]],name:r[1],keys:r[2]||r[1],gender:r[3]==='F'?'Female':r[3]==='M'?'Male':'',appearance:r[4],personality:r[5],voice:r[6]};}
 function _findChar(q){q=(q||'').trim().toLowerCase();if(!q)return -1;if(q in _byName)return _byName[q];
- let hits=CHARACTERS.map((r,i)=>i).filter(i=>CHARACTERS[i][1].toLowerCase().startsWith(q)||(CHARACTERS[i][2]||'').toLowerCase().split(',').map(s=>s.trim()).includes(q));
+ let exact=CHARACTERS.map((r,i)=>i).filter(i=>(CHARACTERS[i][2]||'').toLowerCase().split(',').map(s=>s.trim()).includes(q));
+ if(exact.length===1)return exact[0];if(exact.length>1)return -1;
+ let hits=CHARACTERS.map((r,i)=>i).filter(i=>CHARACTERS[i][1].toLowerCase().startsWith(q));
  return hits.length===1?hits[0]:-1;}
 function _shortName(c){const k=(c.keys||'').split(',').map(x=>x.trim()).filter(Boolean);const first=k.find(x=>x.length<c.name.length&&!x.includes('(')&&c.name.toLowerCase().includes(x.toLowerCase()));return first||c.name.split(' ')[0];}
 
@@ -3262,14 +3318,15 @@ function _cardIdx(title){return storyCards.findIndex(c=>c.title&&c.title.toLower
 function _addCard(keys,entry,type,title,notes){let i=_cardIdx(title);if(i>=0){updateStoryCard(i,keys,entry,type);storyCards[i].title=title;storyCards[i].notes=notes||'';return i;}
  addStoryCard(keys,entry,type,title,notes);i=_cardIdx(title);if(i>=0){storyCards[i].title=title;storyCards[i].notes=notes||'';}return i;}
 function getPortalSettings(){let i=_cardIdx('System: Portal Settings');
- if(i<0){_addCard('__sys_portal_settings__','PLAYER_NAME: You\nMAX_MULTI_PULL: 3\nAGE_DISCLAIMER: true\nRESET_POOL: false\nADAPT_TO_WORLD: false\nWORLD_SETTING: \nTIME_PACE: slow\nPORTAL_INSTABILITY: false\nCONFIRM_TIMESKIP: true','System','System: Portal Settings','Edit values to customize');i=_cardIdx('System: Portal Settings');}
+ if(i<0){_addCard('__sys_portal_settings__','PLAYER_NAME: You\nMAX_MULTI_PULL: 3\nAGE_DISCLAIMER: true\nRESET_POOL: false\nADAPT_TO_WORLD: false\nWORLD_SETTING: \nTIME_PACE: slow\nPORTAL_INSTABILITY: false\nCONFIRM_TIMESKIP: true\nWEATHER: true\nCLIMATE: infer\nNATURAL_RELATIONSHIPS: true\nINJURY_TRACKING: true\nPLAYER_CARD: true','System','System: Portal Settings','Edit values to customize');i=_cardIdx('System: Portal Settings');}
  let raw=(storyCards[i]&&storyCards[i].entry)||'';
  if(i>=0&&!/^\s*TIME_PACE\s*:/im.test(raw)){raw=raw.replace(/\s*$/,'')+'\nTIME_PACE: slow';}
  if(i>=0&&!/^\s*PORTAL_INSTABILITY\s*:/im.test(raw)){raw=raw.replace(/\s*$/,'')+'\nPORTAL_INSTABILITY: false';updateStoryCard(i,storyCards[i].keys,raw,storyCards[i].type||'System');storyCards[i].title='System: Portal Settings';}
  if(i>=0&&!/^\s*CONFIRM_TIMESKIP\s*:/im.test(raw)){raw=raw.replace(/\s*$/,'')+'\nCONFIRM_TIMESKIP: true';updateStoryCard(i,storyCards[i].keys,raw,storyCards[i].type||'System');storyCards[i].title='System: Portal Settings';}
+ [['WEATHER','true'],['CLIMATE','infer'],['NATURAL_RELATIONSHIPS','true'],['INJURY_TRACKING','true'],['PLAYER_CARD','true']].forEach(([k,v])=>{if(i>=0&&!new RegExp('^\\s*'+k+'\\s*:','im').test(raw)){raw=raw.replace(/\s*$/,'')+'\n'+k+': '+v;}});
  const b=(k,d)=>{const m=raw.match(new RegExp('^\\s*'+k+'\\s*:\\s*(true|false)','im'));return m?m[1].toLowerCase()==='true':d;};
  const n=(k,d)=>{const m=raw.match(new RegExp('^\\s*'+k+'\\s*:\\s*(\\d+)','im'));return m?Math.max(1,Math.min(3,+m[1])):d;};
- const pm=raw.match(/^\s*PLAYER_NAME\s*:\s*(.+)$/im);const s={playerName:pm?pm[1].trim():'You',maxMultiPull:n('MAX_MULTI_PULL',3),ageDisclaimer:b('AGE_DISCLAIMER',true),resetPool:b('RESET_POOL',false),adaptToWorld:b('ADAPT_TO_WORLD',false),worldSetting:(raw.match(/^\s*WORLD_SETTING\s*:\s*(.+)$/im)||[])[1]?.trim()||'',portalInstability:b('PORTAL_INSTABILITY',false),confirmTimeskip:b('CONFIRM_TIMESKIP',true),timePace:((raw.match(/^\s*TIME_PACE\s*:\s*(\w+)/im)||[])[1]||'slow').toLowerCase()};
+ const pm=raw.match(/^\s*PLAYER_NAME\s*:\s*(.+)$/im);const s={playerName:pm?pm[1].trim():'You',maxMultiPull:n('MAX_MULTI_PULL',3),ageDisclaimer:b('AGE_DISCLAIMER',true),resetPool:b('RESET_POOL',false),adaptToWorld:b('ADAPT_TO_WORLD',false),worldSetting:(raw.match(/^\s*WORLD_SETTING\s*:\s*(.+)$/im)||[])[1]?.trim()||'',portalInstability:b('PORTAL_INSTABILITY',false),confirmTimeskip:b('CONFIRM_TIMESKIP',true),weather:b('WEATHER',true),climate:((raw.match(/^\s*CLIMATE\s*:\s*(\w+)/im)||[])[1]||'infer').toLowerCase(),naturalRelationships:b('NATURAL_RELATIONSHIPS',true),injuryTracking:b('INJURY_TRACKING',true),playerCard:b('PLAYER_CARD',true),timePace:((raw.match(/^\s*TIME_PACE\s*:\s*(\w+)/im)||[])[1]||'slow').toLowerCase()};
  if(s.resetPool&&i>=0){state.storyBonds={};updateStoryCard(i,storyCards[i].keys,raw.replace(/RESET_POOL\s*:\s*true/i,'RESET_POOL: false'),'System');}
  return s;}
 function _summonedIdx(){const s=new Set();storyCards.forEach(c=>{if(c.title&&c.title.toLowerCase() in _byName)s.add(_byName[c.title.toLowerCase()]);});return s;}
@@ -3288,7 +3345,7 @@ function rollSpecificCharacter(q){const comp=_findCompanion(q);if(comp)return{st
 function getPoolSummary(franchise,gender){const pool=_available(franchise,gender);const counts={};
  pool.forEach(i=>{const f=FRANCHISES[CHARACTERS[i][0]];counts[f]=(counts[f]||0)+1;});
  return{header:`Portal pool: ${pool.length} remaining`,body:Object.entries(counts).map(([f,n])=>`${f}: ${n}`).join('\n')||'Empty'};}
-function getBondTierLabel(s){return s>=220?'Soulbound':s>=170?'Deeply Devoted':s>=120?'Close Confidants':s>=70?'Trusted Allies':s>=25?'Friendly':s>-20?'Neutral':s>-55?'Tense Rivals':'Hostile';}
+function getBondTierLabel(s){return s>=440?'Soulbound':s>=340?'Deeply Devoted':s>=240?'Close Confidants':s>=140?'Trusted Allies':s>=50?'Friendly':s>-40?'Neutral':s>-110?'Tense Rivals':'Hostile';}
 function _bondKey(a,b){return[a,b].sort((x,y)=>x.localeCompare(y)).join(' + ');}
 function setBondPair(a,b,score,label,overwrite,manual){if(!state.storyBonds)state.storyBonds={};const k=_bondKey(a,b);const ex=state.storyBonds[k];
  if(ex&&!overwrite&&ex.manual)return ex; if(ex&&!overwrite&&!label)return ex;
@@ -3298,22 +3355,22 @@ function adjustBondScore(a,b,d){if(!state.storyBonds)state.storyBonds={};const k
  if(!state.storyBonds[k])return setBondPair(a,b,5+d,'',false,false);
  const e=state.storyBonds[k];e.score=Math.max(BOND_MIN,Math.min(BOND_MAX,e.score+d));return e;}
 function _inferBond(t){const l=t.toLowerCase();
- if(/\b(married|spouse|husband|wife|lover|fianc|twin|sibling|brother|sister|daughter|son|mother|father)\b/.test(l))return 160;
- if(/\b(childhood friend|best friend|loyal|sworn|mentor|protector|teammate|allies|ally|comrade|friend)\b/.test(l))return 110;
- if(/\b(nemesis|enemy|enemies|hatred|betrayed|hostile)\b/.test(l))return -65;
- if(/\b(rival|complicated|uneasy|reluctant)\b/.test(l))return 25;return 75;}
-function seedNativeCanonicalBonds(name){const me=_findChar(name);if(me<0)return[];const summoned=_summonedIdx();const notes=[];
+ if(/\b(married|spouse|husband|wife|lover|fianc|twin|sibling|brother|sister|daughter|son|mother|father)\b/.test(l))return 320;
+ if(/\b(childhood friend|best friend|loyal|sworn|mentor|protector|teammate|allies|ally|comrade|friend)\b/.test(l))return 220;
+ if(/\b(nemesis|enemy|enemies|hatred|betrayed|hostile)\b/.test(l))return -130;
+ if(/\b(rival|complicated|uneasy|reluctant)\b/.test(l))return 50;return 150;}
+function seedNativeCanonicalBonds(name){if(typeof migrateBondScaleV72==='function')migrateBondScaleV72();const me=_findChar(name);if(me<0)return[];const summoned=_summonedIdx();const notes=[];
  RELATIONSHIPS.forEach(([a,b,t])=>{let other=-1;if(a===me)other=b;else if(b===me)other=a;else return;
   if(!summoned.has(other))return;const o=CHARACTERS[other][1];
   setBondPair(name,o,_inferBond(t),t.slice(0,60),false,false);notes.push(`${name} and ${o} (${t})`);});
  return [...new Set(notes)];}
 function syncSummonedRelationships(name){return seedNativeCanonicalBonds(name);}
 function getPlayerName(){return getPortalSettings().playerName||'You';}
-function seedPlayerBond(name){const e=setBondPair(getPlayerName(),name,10,'Newly summoned',false,false);characterWant(name);if(!state.lastSeen)state.lastSeen={};state.lastSeen[name]=state.turn||0;renderBondsStoryCard();return e;}
+function seedPlayerBond(name){if(typeof migrateBondScaleV72==='function')migrateBondScaleV72();const e=setBondPair(getPlayerName(),name,20,'Newly summoned',false,false);characterWant(name);if(!state.lastSeen)state.lastSeen={};state.lastSeen[name]=state.turn||0;renderBondsStoryCard();return e;}
 function renderBondsStoryCard(){const es=Object.values(state.storyBonds||{});
  const lines=es.length?es.sort((x,y)=>y.score-x.score).map(b=>`${b.a} + ${b.b}: ${b.score>0?'+':''}${b.score}/${BOND_MAX} — ${getBondTierLabel(b.score)}${b.label?' | '+b.label:''}${b.lastEvent?' · last: '+b.lastEvent:''}`):['No active bonds recorded yet.'];
  _addCard('__sys_bonds__',`🤝 BONDS — AUTO-UPDATED (Max ${BOND_MAX})\n${lines.join('\n')}`,typeof EntityCards==='function'?'SysConfig':'System','🤝 Bonds','Tracked character & player bonds');}
-function _tierBehavior(score){return score>=220?'SOULBOUND: utterly devoted, anticipates needs, would sacrifice anything without hesitation':score>=170?'DEEPLY DEVOTED: actively seeks them out, fiercely protective, fully open, prioritizes them over others':score>=120?'CLOSE: shares secrets and vulnerabilities, relaxed and affectionate, defends them unprompted':score>=70?'TRUSTED: warm, relies on them, volunteers help and information freely':score>=25?'FRIENDLY but limited: pleasant and curious, yet no deep trust, no secrets, no devotion yet':score>-20?'NEUTRAL: polite but distant and guarded. Does NOT like or trust them yet: no familiarity, affection, loyalty, or personal disclosures; watches and evaluates them':score>-55?'TENSE: cold, sarcastic, competitive. Helps only grudgingly if at all, questions motives, keeps distance; absolutely no warmth or trust': 'HOSTILE: openly distrustful and confrontational. Refuses help, challenges or insults them, assumes the worst intent; absolutely no friendliness, warmth, flirting, or cooperation unless forced';}
+function _tierBehavior(score){return score>=440?'SOULBOUND: utterly devoted, anticipates needs, would sacrifice anything without hesitation':score>=340?'DEEPLY DEVOTED: actively seeks them out, fiercely protective, fully open, prioritizes them over others':score>=240?'CLOSE: shares secrets and vulnerabilities, relaxed and affectionate, defends them unprompted':score>=140?'TRUSTED: warm, relies on them, volunteers help and information freely':score>=50?'FRIENDLY but limited: pleasant and curious, yet no deep trust, no secrets, no devotion yet':score>-40?'NEUTRAL: polite but distant and guarded. Does NOT like or trust them yet: no familiarity, affection, loyalty, or personal disclosures; watches and evaluates them':score>-110?'TENSE: cold, sarcastic, competitive. Helps only grudgingly if at all, questions motives, keeps distance; absolutely no warmth or trust': 'HOSTILE: openly distrustful and confrontational. Refuses help, challenges or insults them, assumes the worst intent; absolutely no friendliness, warmth, flirting, or cooperation unless forced';}
 function buildBondContextNote(){ensureCompanions();const summonedNames=_allSummonedNames();const pn=getPlayerName();
  // Compact for small-context models: only bonds among currently summoned (+player), strongest first, capped.
  const es=Object.values(state.storyBonds||{}).filter(b=>(summonedNames.includes(b.a)||b.a===pn)&&(summonedNames.includes(b.b)||b.b===pn))
@@ -3327,10 +3384,12 @@ function buildBondContextNote(){ensureCompanions();const summonedNames=_allSummo
  const eps=Object.entries(state.epithets||{}).filter(([n])=>summonedNames.includes(n));
  if(eps.length)note+='\n[Earned Epithets]\n'+eps.map(([n,t])=>`- ${n}, ${t}`).join('\n');
  if(state.portalEvent){note+='\n[Portal Instability] '+state.portalEvent;state.portalEvent=null;}
+ if(typeof buildNaturalRelationshipNote==='function'){const nr=buildNaturalRelationshipNote();if(nr)note+=(note?'\n':'')+nr;}
+ if(typeof injuryContextNote==='function'){const inj=injuryContextNote();if(inj)note+=(note?'\n':'')+inj;}
  if(j.length)note+='\n[Jealousy] '+j.join(', ')+' recently felt jealous watching a rival grow closer to '+getPlayerName()+'; let it color their behavior subtly.';
  return note;}
 function getSummonedList(){ensureCompanions();const names=[..._summonedIdx()].map(i=>CHARACTERS[i][1]);const comps=_summonedCompanions();if(!names.length)return'Nobody summoned yet. Use !portal.';const shown=names.map(n=>{const c=companionForAnchor(n);return c&&_cardIdx(c.name)>=0?n+' (+ '+c.name+', tied companion)':n;});return 'Summoned ('+names.length+(comps.length?' + '+comps.length+' companion'+(comps.length===1?'':'s'):'')+'): '+shown.join(', ');}
-function getBondsList(){const es=Object.values(state.storyBonds||{}).sort((x,y)=>y.score-x.score);return es.length?es.map(b=>`${b.a} + ${b.b}: ${b.score>0?'+':''}${b.score}/${BOND_MAX} — ${getBondTierLabel(b.score)}${b.label?' | '+b.label:''}`).join('\n'):'No active bonds recorded yet.';}
+function getBondsList(){if(typeof migrateBondScaleV72==='function')migrateBondScaleV72();const es=Object.values(state.storyBonds||{}).sort((x,y)=>y.score-x.score);return es.length?es.map(b=>`${b.a} + ${b.b}: ${b.score>0?'+':''}${b.score}/${BOND_MAX} — ${getBondTierLabel(b.score)}${b.label?' | '+b.label:''}${typeof relationshipAxesSummary==='function'?' | '+relationshipAxesSummary(b):''}`).join('\n'):'No active bonds recorded yet.';}
 function undoLastBondTurn(){if(!state.bondUndo)return null;state.storyBonds=state.bondUndo.bonds;const t=state.bondUndo.turn;state.bondUndo=null;renderBondsStoryCard();return t;}
 function rollParty(count){const summoned=_summonedIdx();const pairs=RELATIONSHIPS.filter(([a,b])=>!summoned.has(a)&&!summoned.has(b));if(!pairs.length)return[];
  const[a,b]=pairs[Math.floor(Math.random()*pairs.length)];const party=[a,b];
@@ -3352,13 +3411,13 @@ function getRelationships(name){const i=_findChar(name);const _comp=i<0?_findCom
  const es=Object.values(state.storyBonds||{}).filter(b=>b.a===who||b.b===who).sort((x,y)=>y.score-x.score);
  if(!es.length)return'No bonds recorded for '+who+'.';
  return who+' relationships:\n'+es.map(b=>`- ${b.a===who?b.b:b.a}: ${b.score>0?'+':''}${b.score}/${BOND_MAX} — ${getBondTierLabel(b.score)}${b.label?' | '+b.label:''}`).join('\n');}
-function applyTimeskip(days){advanceClock(days*1440);const pn=getPlayerName();let drift=0;
- Object.values(state.storyBonds||{}).forEach(b=>{if((b.a===pn||b.b===pn)&&b.score>25&&!b.manual){const d=Math.min(days,10,b.score-25);b.score-=d;drift+=d;b.lastEvent='Time apart';}});
+function applyTimeskip(days){advanceClock(days*1440);if(typeof advanceInjuries==='function')advanceInjuries(days);if(state.weatherOverride)delete state.weatherOverride;const pn=getPlayerName();let drift=0;
+ Object.values(state.storyBonds||{}).forEach(b=>{if((b.a===pn||b.b===pn)&&b.score>50&&!b.manual){const d=Math.min(days,20,b.score-50);b.score-=d;drift+=d;b.lastEvent='Time apart';}});
  renderBondsStoryCard();renderMemoryCard();return{when:formatClock(),drift};}
 function _seasonNote(){const dt=_dateFromDay(_clock().day);const m=dt.monthNum,d=dt.date;
  const season=[12,1,2].includes(m)?'winter':[3,4,5].includes(m)?'spring':[6,7,8].includes(m)?'summer':'autumn';
  const hol={'1-1':'New Year Day','2-14':'Valentine Day','7-4':'a summer festival day','10-31':'Halloween','12-24':'Christmas Eve','12-25':'Christmas','12-31':'New Year Eve'}[m+'-'+d];
- return 'Season: '+season+(hol?'. Today is '+hol+' — let it color the scene.':'')+'.';}
+ let _w='';try{if(typeof weatherNote==='function')_w=weatherNote();}catch(_e){}return 'Season: '+season+(hol?'. Today is '+hol+' — let it color the scene.':'')+'.'+(_w?' '+_w:'');}
 const BOND_EVENTS=[
  [/\b(betrayed|betrays|backstabbed|backstabs|double-crossed|turned on (?:him|her|them|you))\b/i,-40,'Betrayal'],
  [/\b(save|saves|saved|rescue|rescues|rescued|shield|shields|protect|protects|protected)\b/i,18,'Rescue / protection'],
@@ -3371,7 +3430,7 @@ const BOND_EVENTS=[
  [/\b(attack|attacks|slash|slashes|shoot|shoots|strike|strikes|wound|wounds)\b/i,-18,'Violence'],
  [/\b(glare|glares|argue|argues|shout|shouts|threaten|threatens|insult|insults|hate|hates)\b/i,-10,'Conflict'],
  [/\b(lie|lies|lied|deceive|deceives)\b/i,-8,'Deception']];
-function _dynamicDelta(base,score){if(base>0)return Math.max(1,Math.round(base*(1-Math.max(0,score)/320)));return Math.round(base*(score>100?1.4:1));}
+function _dynamicDelta(base,score){if(base>0)return Math.max(1,Math.round(base*(1-Math.max(0,score)/640)));return Math.round(base*(score>200?1.4:1));}
 function _eventHit(re,out){const g=new RegExp(re.source,'gi');let m;while((m=g.exec(out))){const before=out.slice(Math.max(0,m.index-40),m.index).toLowerCase();if(/\b(never|not|no|won't|wouldn't|couldn't|can't|refuse[sd]?|promise[sd]?|swear|without|nobody|nothing)\b[^.!?]*$/.test(before))continue;return true;}return false;}
 function _applyBondEvent(a,b,out){let total=0;const events=[];let pos=0,betrayal=false;
  for(const[re,w,label]of BOND_EVENTS){if(label==='Generosity'&&events.includes('Thoughtful gift'))continue;if(_eventHit(re,out)){if(label==='Betrayal'){betrayal=true;continue;}total+=w;if(w>0)pos+=w;events.push(label);}}
@@ -3383,19 +3442,19 @@ function _applyBondEvent(a,b,out){let total=0;const events=[];let pos=0,betrayal
  e.score=Math.max(BOND_MIN,Math.min(BOND_MAX,e.score+_dynamicDelta(total,e.score)));
  e.lastEvent=events.join(', ');e.scenes=(e.scenes||0)+1;const _delta=e.score-before;
  if(typeof recordKeyMoment==='function'){
-  if(Math.abs(_delta)>=20){recordKeyMoment(`${a} + ${b} bond ${_delta>0?'+':''}${_delta} in one moment (${before} -> ${e.score}/${BOND_MAX}) — ${events.join(', ')}`);
+  if(Math.abs(_delta)>=40){recordKeyMoment(`${a} + ${b} bond ${_delta>0?'+':''}${_delta} in one moment (${before} -> ${e.score}/${BOND_MAX}) — ${events.join(', ')}`);
    if(state.bondWindows)delete state.bondWindows[k];}
   else{if(!state.bondWindows)state.bondWindows={};const turn=state.turn||0;
    const win=(state.bondWindows[k]||[]).filter(w=>turn-w.turn<5);win.push({turn,delta:_delta,events:events.join(', ')});
    const sum=win.reduce((t,w)=>t+w.delta,0);
-   if(Math.abs(sum)>=20){recordKeyMoment(`${a} + ${b} bond ${sum>0?'+':''}${sum} over ${win.length} moments within 5 turns (now ${e.score}/${BOND_MAX}) — ${[...new Set(win.map(w=>w.events))].join('; ')}`);
+   if(Math.abs(sum)>=40){recordKeyMoment(`${a} + ${b} bond ${sum>0?'+':''}${sum} over ${win.length} moments within 5 turns (now ${e.score}/${BOND_MAX}) — ${[...new Set(win.map(w=>w.events))].join('; ')}`);
     delete state.bondWindows[k];}
    else state.bondWindows[k]=win;}}
- const crossed=[25,70,120,170,220].filter(t=>before<t&&e.score>=t);
- if(before<220&&e.score>=220){if(!state.epithets)state.epithets={};const ep=events.some(x=>/Rescue/.test(x))?'the Shield':events.some(x=>/Affection/.test(x))?'the Heart':events.some(x=>/gift/i.test(x))?'the Cherished':'the Soulbound';
+ const crossed=[50,140,240,340,440].filter(t=>before<t&&e.score>=t);
+ if(before<440&&e.score>=440){if(!state.epithets)state.epithets={};const ep=events.some(x=>/Rescue/.test(x))?'the Shield':events.some(x=>/Affection/.test(x))?'the Heart':events.some(x=>/gift/i.test(x))?'the Cherished':'the Soulbound';
   [a,b].forEach(n=>{if(_findChar(n)>=0&&!state.epithets[n]){state.epithets[n]=ep;if(typeof lockKeyMoment==='function')lockKeyMoment(n,`Earned epithet: ${n}, ${ep}`);}});}if(crossed.length){e.milestone=crossed[crossed.length-1];const mt=`Bond with ${b} reached ${getBondTierLabel(e.score)} (${e.score}/${BOND_MAX}) — ${events.join(', ')}`;const mt2=`Bond with ${a} reached ${getBondTierLabel(e.score)} (${e.score}/${BOND_MAX}) — ${events.join(', ')}`;if(typeof lockKeyMoment==='function'){lockKeyMoment(a,mt);lockKeyMoment(b,mt2);}}
  e._lastDelta=_delta;return e;}
-function updateNativeBondsFromOutput(out){state.turn=(state.turn||0)+1;const turn=state.turn;
+function updateNativeBondsFromOutput(out){state.turn=(state.turn||0)+1;const turn=state.turn;if(typeof migrateBondScaleV72==='function')migrateBondScaleV72();if(typeof ensurePlayerCard==='function')ensurePlayerCard(out);
  state.bondUndo={turn:turn-1,bonds:JSON.parse(JSON.stringify(state.storyBonds||{}))};
  if(typeof parseTimeFromOutput==='function')parseTimeFromOutput(out);
  ensureCompanions();const summoned=_allSummonedNames();const low=out.toLowerCase();
@@ -3410,7 +3469,7 @@ function updateNativeBondsFromOutput(out){state.turn=(state.turn||0)+1;const tur
   const focus=mentioned.slice().sort((x,y)=>((state.storyBonds[_bondKey(getPlayerName(),y)]||{}).score||0)-((state.storyBonds[_bondKey(getPlayerName(),x)]||{}).score||0))[0];
   mentioned.forEach(d=>{if(d===focus)return;const rel=state.storyBonds[_bondKey(focus,d)];
    if(rel&&(rel.score<0||/rival|enemy|nemesis|complicated|uneasy/i.test(rel.label||''))){
-    const pb=state.storyBonds[_bondKey(getPlayerName(),d)];if(pb&&pb.score>25){pb.score=Math.max(25,pb.score-3);state.jealousy[d]=turn;pb.lastEvent='Jealousy';}}});}
+    const pb=state.storyBonds[_bondKey(getPlayerName(),d)];if(pb&&pb.score>50){pb.score=Math.max(50,pb.score-6);state.jealousy[d]=turn;pb.lastEvent='Jealousy';}}});}
  // Moods/conditions from prose
  if(!state.moods)state.moods={};
  const _moodDefs=[[/\b(injured|wounded|bleeding|stabbed|shot)\b/i,'Injured'],[/\b(exhausted|collapsed|barely awake|drained)\b/i,'Exhausted'],[/\b(grieving|crying|sobbing|tears streaming)\b/i,'Grieving'],[/\b(furious|enraged|seething)\b/i,'Angry'],[/\b(elated|overjoyed|beaming|laughing with joy)\b/i,'Elated'],[/\b(healed|recovered|rested|bandaged)\b/i,'Recovering']];
@@ -3424,8 +3483,8 @@ function updateNativeBondsFromOutput(out){state.turn=(state.turn||0)+1;const tur
  // Neglect drift: unseen 15+ turns, positive player bonds ease toward Friendly floor
  let drifted=false;const pn=getPlayerName();
  summoned.forEach(n=>{if(mentioned.includes(n))return;const seen=state.lastSeen[n];if(seen===undefined){state.lastSeen[n]=turn;return;}
-  if(turn-seen>15){const pb=state.storyBonds[_bondKey(pn,n)];if(pb&&pb.score>25&&!pb.manual){pb.score-=1;pb.lastEvent='Neglect drift';drifted=true;}}});
- if(mentioned.length||drifted)renderBondsStoryCard();}
+  if(turn-seen>15){const pb=state.storyBonds[_bondKey(pn,n)];if(pb&&pb.score>50&&!pb.manual){pb.score-=2;pb.lastEvent='Neglect drift';drifted=true;}}});
+ if(typeof detectInjuriesFromOutput==='function')detectInjuriesFromOutput(out,mentioned);if(typeof learnPreferencesFromText==='function')learnPreferencesFromText(out,mentioned);if(typeof updateConversationAnchor==='function')updateConversationAnchor(out,'output');if(typeof renderPlayerCard==='function')renderPlayerCard();if(mentioned.length||drifted)renderBondsStoryCard();}
 
 
 
@@ -3468,20 +3527,20 @@ function detectTimeskip(out){
  if(dm){const n=_numWord(dm[1].toLowerCase());const u=dm[2].toLowerCase();
   const mins=Math.round(n*(u.startsWith('minute')?1:u.startsWith('hour')?60:u.startsWith('day')?1440:10080));
   if(mins>=15)return{label:dm[0].toLowerCase(),mins};}
- const cues=[[/\b(the next|next|following) (morning|day|dawn)\b|\b(woke|wakes|awoke|wake) up\b/i,'next morning',7,0,true],
-  [/\b(that|this) evening\b/i,'evening',19,0,false],
-  [/\bnightfall\b|\b(that|this) night\b|\bafter dark\b/i,'nightfall',21,0,false],
+ const cues=[[/\b(the next|following) (morning|day|dawn)\b|\b(woke|wakes|awoke|wake) up\b|\bby (the )?next morning\b/i,'next morning',7,0,true],
+  [/\b(by|at|later) (that|this) evening\b|\bby evening\b/i,'evening',19,0,false],
+  [/\b(at|by) nightfall\b|\bwhen night fell\b|\blater (that|this) night\b|\bafter dark\b/i,'nightfall',21,0,false],
   [/\b(at|by) (dawn|sunrise|daybreak)\b/i,'dawn',6,0,false],
   [/\b(at|by) (noon|midday)\b/i,'noon',12,0,false],
   [/\b(at|by) midnight\b/i,'midnight',0,0,false],
-  [/\b(at|by) dusk\b|\bsunset\b/i,'dusk',18,30,false]];
+  [/\b(at|by) (dusk|sunset)\b/i,'dusk',18,30,false]];
  for(const[re,label,h,mi,nextDay]of cues)if(re.test(text))return{label,hour:h,minute:mi,nextDay};
  const ct=text.match(/\b(\d{1,2})(?::(\d{2}))?\s*(am|pm)\b/i);
  if(ct){let h=+ct[1];const ap=ct[3].toLowerCase();if(ap==='pm'&&h<12)h+=12;if(ap==='am'&&h===12)h=0;
   return{label:ct[0].toLowerCase(),hour:h%24,minute:ct[2]?+ct[2]:0};}
  if(/\bhours later\b|\blater that day\b/i.test(text))return{label:'hours later',mins:180};
  return null;}
-function applyPendingTimeskip(){const p=state.pendingTimeskip;if(!p)return null;state.pendingTimeskip=null;state.timeskipCooldown={label:p.label,turn:state.turn||0};
+function applyPendingTimeskip(){const p=state.pendingTimeskip;if(!p)return null;state.pendingTimeskip=null;state.timeskipCooldown={label:p.label,turn:state.turn||0};state.timeskipCooldownUntilTurn=(state.turn||0)+10;if(typeof advanceInjuries==='function'&&p.mins>=1440)advanceInjuries(Math.floor(p.mins/1440));
  if(p.mins)advanceClock(p.mins);
  else if(p.nextDay){const c=_clock();advanceClock((c.day+1)*1440+p.hour*60+p.minute-(c.day*1440+c.hour*60+c.minute));}
  else _setTimeOfDay(p.hour,p.minute||0);
@@ -3495,9 +3554,9 @@ function parseTimeFromOutput(out){
  try{const st=getPortalSettings();
   if(st.confirmTimeskip&&!state.pendingTimeskip){
    const cue=detectTimeskip(out);const turn=state.turn||0;
-   const cooled=state.timeskipCooldown&&state.timeskipCooldown.label===(cue&&cue.label)&&turn-state.timeskipCooldown.turn<6;
+   const cooled=(state.timeskipCooldownUntilTurn&&turn<state.timeskipCooldownUntilTurn)||(state.timeskipCooldown&&turn-state.timeskipCooldown.turn<10);
    if(cue&&!cooled){state.pendingTimeskip=cue;
-    state.message='🕰️ Confirm timeskip = '+cue.label+'? Reply y to accept, n to keep the clock where it is. ('+formatClock()+')';}}
+    cue.from=formatClock();cue.to=(typeof timeskipTargetLabel==='function'?timeskipTargetLabel(cue):cue.label);state.message='🕰️ Confirm timeskip '+cue.from+' → '+cue.to+' ('+cue.label+')? Reply y to accept, n to keep the clock where it is.';}}
  }catch(_e){}
  renderMemoryCard();return formatClock();}
 function rememberEvent(text){if(!state.events)state.events=[];state.events.push({when:formatClock(),text:text.trim()});
@@ -3519,3 +3578,1132 @@ function recallAllCharacters(){const names=[..._summonedIdx()].map(i=>CHARACTERS
  names.forEach(n=>{const ci=_cardIdx(n);if(ci>=0)removeStoryCard(ci);});
  _summonedCompanions().forEach(c=>{const ci=_cardIdx(c.name);if(ci>=0)removeStoryCard(ci);});
  state.storyBonds={};return{count:names.length};}
+
+// --- v72 natural relationships / weather / injuries / player card ---
+// Bond Portal v72 engine extension — appended inside Library.txt.
+// Original code. Depends only on existing Library helpers/state (all typeof-guarded):
+//   state, storyCards, _cardIdx, _addCard, getPortalSettings, getPlayerName,
+//   _findChar, _findCompanion, _allSummonedNames, _clock, _dateFromDay,
+//   formatClock, advanceClock, setBondPair, _bondKey, getBondTierLabel,
+//   renderBondsStoryCard, rememberEvent, adjustBondScore.
+// Defines no name that already exists in the v71 engine. No top-level side effects:
+// callers (Input/Context/Output) invoke migrateBondScaleV72() etc. explicitly.
+
+// ---------------------------------------------------------------------------
+// 1. Bond scale migration: -100..250  ->  -200..500
+// ---------------------------------------------------------------------------
+// NOTE: BOND_MIN/BOND_MAX are consts in the base engine; integration should
+// change them to -200/500. These V72 constants let this file work either way.
+const V72_BOND_MIN = -200;
+const V72_BOND_MAX = 500;
+const V72_BOND_MILESTONES = [50, 140, 240, 340, 440]; // old 25/70/120/170/220 x2
+
+function clampBondScoreV72(score) {
+  const n = Math.round(Number(score) || 0);
+  return Math.max(V72_BOND_MIN, Math.min(V72_BOND_MAX, n));
+}
+
+function bondTierLabelV72(score) {
+  const s = Number(score) || 0;
+  return s >= 440 ? 'Soulbound'
+    : s >= 340 ? 'Deeply Devoted'
+    : s >= 240 ? 'Close Confidants'
+    : s >= 140 ? 'Trusted Allies'
+    : s >= 50 ? 'Friendly'
+    : s > -40 ? 'Neutral'
+    : s > -110 ? 'Tense Rivals'
+    : 'Hostile';
+}
+
+function nextBondMilestoneV72(score) {
+  const s = Number(score) || 0;
+  for (const t of V72_BOND_MILESTONES) if (s < t) return t;
+  return null;
+}
+
+// Idempotent. Existing scores double (clamped to the new floor/cap); labels,
+// manual flags, lastEvent, scenes and undo history shape are preserved.
+// Axes + shared-experience counts are seeded for every migrated bond.
+function migrateBondScaleV72() {
+  if (typeof state === 'undefined' || !state) return false;
+  if (state.bondScaleV72) return false; // already migrated — never scale twice
+  if (!state.storyBonds) state.storyBonds = {};
+  if (!state.relTypes) state.relTypes = {};
+  if (!state.preferences) state.preferences = {};
+  Object.values(state.storyBonds).forEach((bond) => {
+    if (!bond || typeof bond !== 'object') return;
+    bond.score = clampBondScoreV72((Number(bond.score) || 0) * 2);
+    if (typeof bond.milestone === 'number') bond.milestone = clampBondScoreV72(bond.milestone * 2);
+    // bond.manual / bond.label intentionally untouched: manual overrides survive.
+    if (typeof bond.sharedExperiences !== 'number') bond.sharedExperiences = bond.scenes || 0;
+    ensureRelationshipAxes(bond);
+  });
+  // Undo snapshot holds pre-migration scores; scaling it keeps !undo coherent.
+  if (state.bondUndo && state.bondUndo.bonds) {
+    Object.values(state.bondUndo.bonds).forEach((bond) => {
+      if (bond && typeof bond === 'object') bond.score = clampBondScoreV72((Number(bond.score) || 0) * 2);
+    });
+  }
+  state.bondScaleV72 = { version: 72, turn: state.turn || 0, min: V72_BOND_MIN, max: V72_BOND_MAX };
+  return true;
+}
+
+// ---------------------------------------------------------------------------
+// Shared small helpers (v72-prefixed to avoid collisions)
+// ---------------------------------------------------------------------------
+function _v72Esc(s) { return String(s || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+function _v72Clamp100(n) { return Math.max(0, Math.min(100, Math.round(Number(n) || 0))); }
+function _v72PlayerName() {
+  try {
+    const prof = (typeof state !== 'undefined' && state && state.playerProfile) || {};
+    if (prof.name) return prof.name; // learned/corrected name wins
+    return (typeof getPlayerName === 'function' && getPlayerName()) || 'You';
+  } catch (_e) { return 'You'; }
+}
+function _v72ResolveName(name) {
+  const raw = String(name || '').trim();
+  if (!raw) return raw;
+  if (/^(you|player|me|myself)$/i.test(raw)) return _v72PlayerName();
+  try {
+    if (typeof _findChar === 'function') {
+      const i = _findChar(raw);
+      if (i >= 0 && typeof CHARACTERS !== 'undefined' && CHARACTERS[i]) return CHARACTERS[i][1];
+    }
+    if (typeof _findCompanion === 'function') {
+      const c = _findCompanion(raw);
+      if (c) return c.name;
+    }
+  } catch (_e) { /* fall through to raw */ }
+  return raw;
+}
+function _v72IsPlayer(name) {
+  const r = _v72ResolveName(name);
+  if (r === _v72PlayerName()) return true;
+  try {
+    const prof = (typeof state !== 'undefined' && state && state.playerProfile) || {};
+    return !!prof.name && r === prof.name;
+  } catch (_e) { return false; }
+}
+function _v72Bond(a, b, create) {
+  if (typeof state === 'undefined' || !state) return null;
+  if (!state.storyBonds) state.storyBonds = {};
+  const ra = _v72ResolveName(a), rb = _v72ResolveName(b);
+  const key = typeof _bondKey === 'function' ? _bondKey(ra, rb) : [ra, rb].sort().join(' + ');
+  let bond = state.storyBonds[key];
+  if (!bond && create) {
+    if (typeof setBondPair === 'function') bond = setBondPair(ra, rb, 0, '', false, false);
+    else { bond = { a: ra, b: rb, score: 0, label: '', manual: false }; state.storyBonds[key] = bond; }
+    if (bond) bond.score = clampBondScoreV72(bond.score);
+  }
+  return bond || null;
+}
+function _v72DirKey(a, b) { return _v72ResolveName(a) + '>' + _v72ResolveName(b); }
+function _v72FirstName(name) { return String(name || '').split(/[\s(]/)[0]; }
+function _v72MentionedIn(text, name) {
+  const t = String(text || '').toLowerCase();
+  const full = String(name || '').toLowerCase();
+  if (full && t.includes(full)) return true;
+  const first = _v72FirstName(name).toLowerCase();
+  return first.length >= 3 && new RegExp('\\b' + _v72Esc(first) + '\\b').test(t);
+}
+function _v72Sentences(text) {
+  return String(text || '').split(/(?<=[.!?])\s+|\n+/).map((s) => s.trim()).filter(Boolean);
+}
+function _v72CleanPhrase(s, maxLen) {
+  let out = String(s || '').replace(/\s+/g, ' ').replace(/^[\s,;:—-]+|[\s,;:—-]+$/g, '').trim();
+  out = out.replace(/\s+(and|but|while|when|because|so|then)\s+.*$/i, '').trim();
+  if (out.length > (maxLen || 60)) out = out.slice(0, maxLen || 60).replace(/\s+\S*$/, '').trim();
+  return out;
+}
+
+// ---------------------------------------------------------------------------
+// 2. Natural relationships: axes, types, preferences, conversation anchor
+// ---------------------------------------------------------------------------
+const V72_AXES = ['familiarity', 'trust', 'affection', 'attraction', 'respect', 'conflict'];
+const V72_REL_TYPES = ['stranger', 'acquaintance', 'friend', 'close friend', 'coworker',
+  'rival', 'enemy', 'crush', 'dating', 'committed', 'spouse', 'ex', 'family',
+  'professional', 'companion'];
+// Types for which attraction is never seeded or grown by this engine.
+const V72_ATTRACTION_GATED = ['family', 'professional', 'coworker', 'rival', 'enemy', 'companion'];
+
+function _v72LabelKind(label) {
+  const l = String(label || '').toLowerCase();
+  if (/\b(married|spouse|husband|wife|wedded)\b/.test(l)) return 'spouse';
+  if (/\b(lover|dating|girlfriend|boyfriend|fianc|partner in love|romantic)\b/.test(l)) return 'dating';
+  if (/\b(crush|smitten|infatuat)/.test(l)) return 'crush';
+  if (/\b(ex|former lover|ex-lover)\b/.test(l)) return 'ex';
+  if (/\b(sister|brother|mother|father|daughter|son|twin|sibling|cousin|aunt|uncle|family|parent)\b/.test(l)) return 'family';
+  if (/\b(companion|familiar|pet|animal|owl|cat|dog|mimic|ai in|system ai)\b/.test(l)) return 'companion';
+  if (/\b(nemesis|enemy|enemies|hatred|betrayed|hostile|killer of)\b/.test(l)) return 'enemy';
+  if (/\b(rival|complicated|uneasy|reluctant|competitor)\b/.test(l)) return 'rival';
+  if (/\b(mentor|teacher|student|boss|commander|captain|officer|colleague|coworker|professional|superior|subordinate)\b/.test(l)) return 'professional';
+  if (/\b(best friend|childhood friend|sworn|loyal|confidant)\b/.test(l)) return 'close friend';
+  if (/\b(friend|ally|allies|comrade|teammate|partner|protector)\b/.test(l)) return 'friend';
+  if (/\b(newly summoned|just met|stranger)\b/.test(l)) return 'stranger';
+  return '';
+}
+
+function _v72SeedAxes(bond, fromName, toName) {
+  const score = Number(bond.score) || 0;
+  const kind = _v72LabelKind(bond.label);
+  const scenes = bond.sharedExperiences || bond.scenes || 0;
+  // Normalized warmth 0..1 across the new scale; neutral (0) sits near 0.29.
+  const warm = Math.max(0, Math.min(1, (score - V72_BOND_MIN) / (V72_BOND_MAX - V72_BOND_MIN)));
+  const ax = {
+    familiarity: _v72Clamp100(8 + warm * 55 + Math.min(25, scenes * 2)),
+    trust: _v72Clamp100(5 + warm * 70),
+    affection: _v72Clamp100(warm * 75 - 8),
+    attraction: 0, // never seeded from score alone — explicit romance only
+    respect: _v72Clamp100(20 + warm * 45),
+    conflict: _v72Clamp100(score < 0 ? Math.min(90, 25 + Math.abs(score) / 3) : Math.max(0, 18 - warm * 18)),
+  };
+  if (kind === 'family') { ax.familiarity = Math.max(ax.familiarity, 80); ax.trust = Math.max(ax.trust, 65); ax.affection = Math.max(ax.affection, 65); }
+  if (kind === 'spouse' || kind === 'dating') { ax.familiarity = Math.max(ax.familiarity, 75); ax.trust = Math.max(ax.trust, 70); ax.affection = Math.max(ax.affection, 80); }
+  if (kind === 'close friend') { ax.familiarity = Math.max(ax.familiarity, 70); ax.trust = Math.max(ax.trust, 65); ax.affection = Math.max(ax.affection, 60); }
+  if (kind === 'friend') { ax.familiarity = Math.max(ax.familiarity, 50); ax.trust = Math.max(ax.trust, 45); ax.affection = Math.max(ax.affection, 40); }
+  if (kind === 'companion') { ax.familiarity = Math.max(ax.familiarity, 70); ax.affection = Math.max(ax.affection, 60); ax.trust = Math.max(ax.trust, 55); }
+  if (kind === 'professional') { ax.respect = Math.max(ax.respect, 60); ax.familiarity = Math.max(ax.familiarity, 40); ax.affection = Math.min(ax.affection, 35); }
+  if (kind === 'rival') { ax.conflict = Math.max(ax.conflict, 45); ax.respect = Math.max(ax.respect, 45); ax.trust = Math.min(ax.trust, 35); }
+  if (kind === 'enemy') { ax.conflict = Math.max(ax.conflict, 75); ax.trust = Math.min(ax.trust, 10); ax.affection = Math.min(ax.affection, 5); }
+  if (kind === 'ex') { ax.familiarity = Math.max(ax.familiarity, 65); ax.conflict = Math.max(ax.conflict, 30); }
+  if (kind === 'stranger') { ax.familiarity = Math.min(ax.familiarity, 10); ax.trust = Math.min(ax.trust, 15); ax.affection = Math.min(ax.affection, 10); }
+  // Attraction: explicit romantic label, ungated type, and never toward the
+  // player by default (player agency — it must be earned/shown in story).
+  const romantic = kind === 'spouse' || kind === 'dating' || kind === 'crush';
+  if (romantic && !V72_ATTRACTION_GATED.includes(kind) && !_v72IsPlayer(toName)) {
+    ax.attraction = kind === 'crush' ? 55 : 65;
+  }
+  return ax;
+}
+
+// Ensures bond.axes = { "A>B": {...}, "B>A": {...} } (asymmetric) and
+// bond.sharedExperiences. Existing axis values are preserved/clamped, and
+// attraction is forced to 0 for gated relationship types.
+function ensureRelationshipAxes(bond) {
+  if (!bond || typeof bond !== 'object' || !bond.a || !bond.b) return null;
+  if (typeof bond.sharedExperiences !== 'number') bond.sharedExperiences = bond.scenes || 0;
+  if (!bond.axes || typeof bond.axes !== 'object') bond.axes = {};
+  // Tolerate a flat legacy axes object by treating it as the a>b direction.
+  if (V72_AXES.some((k) => typeof bond.axes[k] === 'number')) {
+    const flat = bond.axes; bond.axes = {}; bond.axes[_v72DirKey(bond.a, bond.b)] = flat;
+  }
+  [[bond.a, bond.b], [bond.b, bond.a]].forEach(([from, to]) => {
+    const key = _v72DirKey(from, to);
+    const seed = _v72SeedAxes(bond, from, to);
+    if (!bond.axes[key] || typeof bond.axes[key] !== 'object') bond.axes[key] = seed;
+    V72_AXES.forEach((k) => {
+      bond.axes[key][k] = typeof bond.axes[key][k] === 'number'
+        ? _v72Clamp100(bond.axes[key][k]) : seed[k];
+    });
+    const type = relationshipType(from, to, bond);
+    if (V72_ATTRACTION_GATED.includes(type)) bond.axes[key].attraction = 0;
+  });
+  return bond.axes;
+}
+
+function getRelationshipAxes(a, b) {
+  const bond = _v72Bond(a, b, false);
+  if (!bond) return null;
+  ensureRelationshipAxes(bond);
+  return bond.axes[_v72DirKey(a, b)] || null;
+}
+
+// Adjust one directed axis set; attraction stays 0 for gated types.
+function adjustRelationshipAxes(a, b, deltas) {
+  const bond = _v72Bond(a, b, true);
+  if (!bond) return null;
+  ensureRelationshipAxes(bond);
+  const ax = bond.axes[_v72DirKey(a, b)];
+  Object.entries(deltas || {}).forEach(([k, v]) => {
+    if (V72_AXES.includes(k)) ax[k] = _v72Clamp100(ax[k] + (Number(v) || 0));
+  });
+  if (V72_ATTRACTION_GATED.includes(relationshipType(a, b, bond))) ax.attraction = 0;
+  return ax;
+}
+
+function recordSharedExperience(a, b, count) {
+  const bond = _v72Bond(a, b, true);
+  if (!bond) return 0;
+  ensureRelationshipAxes(bond);
+  bond.sharedExperiences = (bond.sharedExperiences || 0) + (count || 1);
+  // Shared time mostly builds familiarity; trust only creeps.
+  [ [a, b], [b, a] ].forEach(([from, to]) => {
+    const ax = bond.axes[_v72DirKey(from, to)];
+    ax.familiarity = _v72Clamp100(ax.familiarity + 2);
+    if (ax.conflict < 40) ax.trust = _v72Clamp100(ax.trust + 1);
+  });
+  return bond.sharedExperiences;
+}
+
+// Derived type, unless a manual override exists in state.relTypes["A>B"].
+// Asymmetric by design: A may see B as a crush while B sees a friend.
+function relationshipType(a, b, bondOpt) {
+  const ra = _v72ResolveName(a), rb = _v72ResolveName(b);
+  if (typeof state !== 'undefined' && state && state.relTypes) {
+    const manual = state.relTypes[_v72DirKey(ra, rb)];
+    if (manual && V72_REL_TYPES.includes(manual)) return manual;
+  }
+  const bond = bondOpt || _v72Bond(ra, rb, false);
+  if (!bond) return 'stranger';
+  const kind = _v72LabelKind(bond.label);
+  if (kind) return kind === 'professional' ? 'professional' : kind;
+  const score = Number(bond.score) || 0;
+  const ax = bond.axes && bond.axes[_v72DirKey(ra, rb)];
+  if (score <= -110 || (ax && ax.conflict >= 75 && ax.trust <= 15)) return 'enemy';
+  if (score < -40 || (ax && ax.conflict >= 55)) return 'rival';
+  if (ax && ax.attraction >= 50 && ax.affection >= 40 && !_v72IsPlayer(rb)) return 'crush';
+  if (score >= 240 && ax && ax.trust >= 55) return 'close friend';
+  if (score >= 50) return 'friend';
+  if (score > -40 && ((bond.sharedExperiences || bond.scenes || 0) > 0 || (ax && ax.familiarity >= 20))) return 'acquaintance';
+  return 'stranger';
+}
+
+function setRelationshipType(a, b, type) {
+  const t = String(type || '').trim().toLowerCase();
+  if (!V72_REL_TYPES.includes(t)) return null;
+  if (typeof state === 'undefined' || !state) return null;
+  if (!state.relTypes) state.relTypes = {};
+  const ra = _v72ResolveName(a), rb = _v72ResolveName(b);
+  state.relTypes[_v72DirKey(ra, rb)] = t;
+  const bond = _v72Bond(ra, rb, true);
+  if (bond) {
+    ensureRelationshipAxes(bond);
+    if (V72_ATTRACTION_GATED.includes(t)) bond.axes[_v72DirKey(ra, rb)].attraction = 0;
+  }
+  return t;
+}
+
+// --- Preferences / boundaries ------------------------------------------------
+function ensurePreferences(name) {
+  if (typeof state === 'undefined' || !state) return { likes: [], dislikes: [], interests: [], boundaries: [] };
+  if (!state.preferences) state.preferences = {};
+  const key = _v72ResolveName(name);
+  if (!state.preferences[key] || typeof state.preferences[key] !== 'object') {
+    state.preferences[key] = { likes: [], dislikes: [], interests: [], boundaries: [] };
+  }
+  ['likes', 'dislikes', 'interests', 'boundaries'].forEach((k) => {
+    if (!Array.isArray(state.preferences[key][k])) state.preferences[key][k] = [];
+  });
+  return state.preferences[key];
+}
+
+function _v72AddPref(name, field, value) {
+  const v = _v72CleanPhrase(value, field === 'boundaries' ? 90 : 50);
+  if (!v || v.length < 3) return false;
+  if (/^(it|that|this|them|him|her|you|me|being|to be)\b/i.test(v) && field !== 'boundaries') return false;
+  const prefs = ensurePreferences(name);
+  if (prefs[field].some((x) => x.toLowerCase() === v.toLowerCase())) return false;
+  prefs[field].push(v);
+  if (prefs[field].length > 8) prefs[field] = prefs[field].slice(-8);
+  return true;
+}
+
+// Conservative: only explicit "Name likes/loves/hates/is interested in ..."
+// and explicit boundary statements in narration. Player prefs are never
+// learned from AI output (player agency); quoted speech is ignored.
+function learnPreferencesFromText(out, mentioned) {
+  const learned = [];
+  const names = (mentioned || []).map(_v72ResolveName).filter((n) => n && !_v72IsPlayer(n));
+  if (!names.length || !out) return learned;
+  const text = String(out).replace(/["“][^"”]*["”]/g, ' '); // drop quoted speech
+  const patterns = [
+    ['likes', /\b(?:likes|loves|enjoys|adores|is fond of|has a soft spot for)\s+([^.!?;]+)/i],
+    ['dislikes', /\b(?:dislikes|hates|detests|can't stand|cannot stand|is afraid of|fears)\s+([^.!?;]+)/i],
+    ['interests', /\b(?:is interested in|is curious about|is fascinated by|wants to learn(?: about)?|dreams of)\s+([^.!?;]+)/i],
+    ['boundaries', /\b(?:boundary is|boundaries are|asked not to be|does not want to be|doesn't want to be|refuses to be)\s+([^.!?;]+)/i],
+  ];
+  _v72Sentences(text).forEach((sent) => {
+    if (/\b(remember|memory|dream|dreamed|flashback|long ago)\b/i.test(sent)) return;
+    names.forEach((name) => {
+      if (!_v72MentionedIn(sent, name)) return;
+      patterns.forEach(([field, re]) => {
+        const m = sent.match(re);
+        if (!m) return;
+        // The preference verb must come after this character's mention.
+        const nameAt = sent.toLowerCase().indexOf(_v72FirstName(name).toLowerCase());
+        if (nameAt >= 0 && m.index < nameAt) return;
+        if (_v72AddPref(name, field, m[1])) learned.push({ name, field, value: _v72CleanPhrase(m[1], 90) });
+      });
+    });
+  });
+  return learned;
+}
+
+function getBoundaries(name) {
+  const prefs = ensurePreferences(name);
+  const who = _v72ResolveName(name);
+  return prefs.boundaries.length
+    ? who + ' boundaries:\n' + prefs.boundaries.map((b) => '- ' + b).join('\n')
+    : 'No boundaries recorded for ' + who + '.';
+}
+
+function setBoundary(name, text) {
+  const who = _v72ResolveName(name);
+  const added = _v72AddPref(who, 'boundaries', text);
+  if (_v72IsPlayer(who) && typeof renderPlayerCard === 'function') {
+    try { renderPlayerCard(); } catch (_e) { /* card render is best-effort */ }
+  }
+  return added ? getBoundaries(who) : getBoundaries(who);
+}
+
+// --- Conversation anchor -----------------------------------------------------
+function setTalkAnchor(name, topic) {
+  if (typeof state === 'undefined' || !state) return null;
+  const partner = _v72ResolveName(name);
+  state.conversationAnchor = {
+    partner,
+    topic: _v72CleanPhrase(topic || '', 80),
+    turn: state.turn || 0,
+    manual: true,
+  };
+  return state.conversationAnchor;
+}
+
+function _v72ExtractTopic(text) {
+  const t = String(text || '');
+  const m = t.match(/\b(?:talk(?:s|ing)?|speak(?:s|ing)?|ask(?:s|ing)?|discuss(?:es|ing)?|conversation)\s+(?:with\s+\S+\s+)?(?:about|regarding|concerning)\s+([^.!?;"]+)/i)
+    || t.match(/\btopic\s+(?:is|of)\s+([^.!?;"]+)/i);
+  return m ? _v72CleanPhrase(m[1], 80) : '';
+}
+
+// Auto-anchor from input/output. A manual anchor holds while its partner is
+// still present (or for 6 turns); otherwise the most recently mentioned
+// summoned character becomes the partner. Topic carries over with partner.
+function updateConversationAnchor(text, source) {
+  if (typeof state === 'undefined' || !state || !text) return state && state.conversationAnchor || null;
+  const summoned = typeof _allSummonedNames === 'function' ? _allSummonedNames() : [];
+  const mentioned = summoned.filter((n) => _v72MentionedIn(text, n));
+  const prev = state.conversationAnchor || null;
+  const turn = state.turn || 0;
+  if (!mentioned.length) return prev;
+  if (prev && prev.manual && (mentioned.includes(prev.partner) || turn - (prev.turn || 0) < 6)) {
+    if (mentioned.includes(prev.partner)) {
+      const topic = _v72ExtractTopic(text);
+      if (topic) prev.topic = topic;
+      prev.turn = turn;
+    }
+    return prev;
+  }
+  const partner = prev && mentioned.includes(prev.partner) ? prev.partner : mentioned[mentioned.length - 1];
+  const topic = _v72ExtractTopic(text) || (prev && prev.partner === partner ? prev.topic : '');
+  state.conversationAnchor = { partner, topic: topic || '', turn, manual: false, source: source || 'auto' };
+  return state.conversationAnchor;
+}
+
+// Compact mandatory note for Context. Player pairs only, capped, strongest
+// conflict/lowest trust first so small-context models see the hard cases.
+function buildNaturalRelationshipNote() {
+  if (typeof state === 'undefined' || !state) return '';
+  const pn = _v72PlayerName();
+  const summoned = typeof _allSummonedNames === 'function' ? _allSummonedNames() : [];
+  const pairs = summoned.map((name) => ({ name, bond: _v72Bond(pn, name, false) }))
+    .filter((p) => p.bond)
+    .sort((x, y) => {
+      const ax = getRelationshipAxes(x.name, pn) || {}, ay = getRelationshipAxes(y.name, pn) || {};
+      return ((ay.conflict || 0) - (ax.conflict || 0)) || ((ax.trust || 0) - (ay.trust || 0));
+    }).slice(0, 6);
+  const anchor = state.conversationAnchor;
+  if (!pairs.length && !anchor) return '';
+  const lines = [
+    '[NATURAL RELATIONSHIPS — MANDATORY]',
+    'Pacing: chemistry or flirting may spark fast only if axes and personality support it; deep trust, love, intimacy, and commitment require shared experiences and key moments — never instant best friends or lovers. Characters may refuse, disagree, set boundaries, or lose interest.',
+    'Player agency: never invent the player\'s attraction, feelings, trust, consent, opinions, or choices.',
+    'Anti-exposition: during an active conversation do not dump room/scenery/backstory descriptions or restart introductions; stay on the people talking.',
+  ];
+  if (anchor && anchor.partner) {
+    lines.push('Conversation anchor: ' + anchor.partner + (anchor.topic ? ' — topic: ' + anchor.topic : '')
+      + '. Keep focus on this conversation; no random character switch or interruption unless the story causes it.');
+  }
+  pairs.forEach(({ name, bond }) => {
+    ensureRelationshipAxes(bond);
+    const ax = bond.axes[_v72DirKey(name, pn)];
+    const type = relationshipType(name, pn, bond);
+    const prefs = ensurePreferences(name);
+    let line = '- ' + name + ' -> ' + pn + ' [' + type + '; shared ' + (bond.sharedExperiences || 0)
+      + '; familiarity ' + ax.familiarity + ', trust ' + ax.trust + ', affection ' + ax.affection
+      + ', respect ' + ax.respect + ', conflict ' + ax.conflict;
+    if (ax.attraction > 0 && !V72_ATTRACTION_GATED.includes(type)) line += ', attraction ' + ax.attraction;
+    line += ']';
+    if (prefs.likes.length) line += ' Likes: ' + prefs.likes.slice(-3).join(', ') + '.';
+    if (prefs.dislikes.length) line += ' Dislikes: ' + prefs.dislikes.slice(-3).join(', ') + '.';
+    if (prefs.boundaries.length) line += ' Boundaries (honor them): ' + prefs.boundaries.slice(-3).join('; ') + '.';
+    lines.push(line);
+  });
+  return lines.join('\n');
+}
+
+function getRelationshipDetail(name) {
+  const who = _v72ResolveName(name);
+  const pn = _v72PlayerName();
+  const bond = _v72Bond(pn, who, false);
+  if (!bond) return 'No bond recorded between ' + pn + ' and ' + who + '.';
+  ensureRelationshipAxes(bond);
+  const fmt = (from, to) => {
+    const ax = bond.axes[_v72DirKey(from, to)];
+    return from + ' -> ' + to + ': ' + relationshipType(from, to, bond)
+      + ' (familiarity ' + ax.familiarity + ', trust ' + ax.trust + ', affection ' + ax.affection
+      + ', attraction ' + ax.attraction + ', respect ' + ax.respect + ', conflict ' + ax.conflict + ')';
+  };
+  const prefs = ensurePreferences(who);
+  const tier = typeof getBondTierLabel === 'function' && !state.bondScaleV72
+    ? getBondTierLabel(bond.score) : bondTierLabelV72(bond.score);
+  const lines = [
+    pn + ' + ' + who + ': ' + (bond.score > 0 ? '+' : '') + bond.score + '/' + V72_BOND_MAX
+      + ' — ' + tier + (bond.label ? ' | ' + bond.label : ''),
+    fmt(who, pn),
+    fmt(pn, who),
+    'Shared experiences: ' + (bond.sharedExperiences || 0),
+  ];
+  if (prefs.likes.length) lines.push('Likes: ' + prefs.likes.join(', '));
+  if (prefs.dislikes.length) lines.push('Dislikes: ' + prefs.dislikes.join(', '));
+  if (prefs.interests.length) lines.push('Interests: ' + prefs.interests.join(', '));
+  if (prefs.boundaries.length) lines.push('Boundaries: ' + prefs.boundaries.join('; '));
+  return lines.join('\n');
+}
+
+// ---------------------------------------------------------------------------
+// 3. Weather
+// ---------------------------------------------------------------------------
+const V72_CLIMATES = ['temperate', 'desert', 'arctic', 'tropical', 'coastal', 'mountain'];
+
+// WEATHER / CLIMATE live on the Portal Settings card but are parsed here so
+// getPortalSettings() stays untouched. Missing lines are appended once.
+function getWeatherSettings() {
+  const fallback = { enabled: true, climate: 'auto' };
+  try {
+    if (typeof _cardIdx !== 'function' || typeof storyCards === 'undefined') return fallback;
+    if (typeof getPortalSettings === 'function') getPortalSettings(); // ensures card exists
+    let i = _cardIdx('System: Portal Settings');
+    if (i < 0) return fallback;
+    let raw = (storyCards[i] && storyCards[i].entry) || '';
+    let changed = false;
+    if (!/^\s*WEATHER\s*:/im.test(raw)) { raw = raw.replace(/\s*$/, '') + '\nWEATHER: true'; changed = true; }
+    if (!/^\s*CLIMATE\s*:/im.test(raw)) { raw = raw.replace(/\s*$/, '') + '\nCLIMATE: auto'; changed = true; }
+    if (changed && typeof updateStoryCard === 'function') {
+      updateStoryCard(i, storyCards[i].keys, raw, storyCards[i].type || 'System');
+      storyCards[i].title = 'System: Portal Settings';
+    }
+    const wm = raw.match(/^\s*WEATHER\s*:\s*(true|false|on|off|yes|no)/im);
+    const cm = raw.match(/^\s*CLIMATE\s*:\s*([a-z]+)/im);
+    const climate = cm ? cm[1].toLowerCase() : 'auto';
+    return {
+      enabled: wm ? /^(true|on|yes)$/i.test(wm[1]) : true,
+      climate: climate === 'auto' || V72_CLIMATES.includes(climate) ? climate : 'auto',
+    };
+  } catch (_e) { return fallback; }
+}
+
+function inferClimate(text) {
+  const t = String(text || '').toLowerCase();
+  if (!t.trim()) return 'temperate';
+  const rules = [
+    ['desert', /\b(desert|dunes?|oasis|arid|sahara|wasteland|canyon|mesa|badlands)\b/],
+    ['arctic', /\b(arctic|tundra|glacier|frozen|permafrost|ice cap|polar|snowfield|taiga)\b/],
+    ['tropical', /\b(tropical|jungle|rainforest|monsoon|equator|lagoon|savanna)\b/],
+    ['coastal', /\b(coastal|seaside|harbor|harbour|port town|island|beach|ocean|shore|bay)\b/],
+    ['mountain', /\b(mountain|alpine|highlands?|peak|summit|cliffside|ridge)\b/],
+  ];
+  for (const [climate, re] of rules) if (re.test(t)) return climate;
+  return 'temperate';
+}
+
+function _v72SeasonForDay(day) {
+  let monthNum = 5;
+  try {
+    if (typeof _dateFromDay === 'function') monthNum = _dateFromDay(Math.max(1, day)).monthNum;
+    else monthNum = ((4 + Math.floor((Math.max(1, day) - 1) / 30)) % 12) + 1;
+  } catch (_e) { /* keep May */ }
+  return [12, 1, 2].includes(monthNum) ? 'winter'
+    : [3, 4, 5].includes(monthNum) ? 'spring'
+    : [6, 7, 8].includes(monthNum) ? 'summer' : 'autumn';
+}
+
+// Deterministic per-day weather: same day + climate always yields the same
+// result (stable across turns/reloads), season-aware condition tables.
+function weatherForDay(day, climate) {
+  const d = Math.max(1, Math.round(Number(day) || 1));
+  const clim = V72_CLIMATES.includes(climate) ? climate : 'temperate';
+  const season = _v72SeasonForDay(d);
+  // Small integer hash seeded by day + climate; no Math.random.
+  let h = 2166136261;
+  const seedStr = d + ':' + clim;
+  for (let i = 0; i < seedStr.length; i++) { h ^= seedStr.charCodeAt(i); h = Math.imul(h, 16777619); }
+  const rnd = (salt) => {
+    let x = (h ^ Math.imul(salt + 1, 2654435761)) >>> 0;
+    x ^= x >> 15; x = Math.imul(x, 2246822519); x ^= x >> 13;
+    return (x >>> 0) / 4294967296;
+  };
+  const tables = {
+    temperate: { winter: ['snow', 'overcast', 'cold rain', 'clear and cold', 'windy'], spring: ['light rain', 'clear', 'overcast', 'breezy', 'showers'], summer: ['sunny', 'warm and clear', 'thunderstorms', 'humid', 'partly cloudy'], autumn: ['crisp and clear', 'rain', 'foggy', 'windy', 'overcast'] },
+    desert: { winter: ['clear and cool', 'windy', 'sunny'], spring: ['sunny', 'hot and dry', 'dust haze'], summer: ['scorching', 'hot and dry', 'dust storm', 'sunny'], autumn: ['warm and dry', 'clear', 'windy'] },
+    arctic: { winter: ['blizzard', 'snow', 'clear and bitter cold', 'overcast'], spring: ['snow', 'cold wind', 'pale sun'], summer: ['cool and clear', 'light rain', 'overcast'], autumn: ['snow', 'freezing wind', 'overcast'] },
+    tropical: { winter: ['warm rain', 'sunny', 'humid'], spring: ['sunny', 'afternoon showers', 'humid'], summer: ['monsoon rain', 'thunderstorms', 'hot and humid', 'sunny'], autumn: ['warm rain', 'sunny', 'humid'] },
+    coastal: { winter: ['cold rain', 'windy', 'overcast', 'stormy seas'], spring: ['sea breeze', 'light rain', 'clear'], summer: ['sunny', 'sea breeze', 'warm fog', 'clear'], autumn: ['windy', 'rain', 'crisp and clear'] },
+    mountain: { winter: ['snow', 'blizzard', 'clear and cold'], spring: ['cold rain', 'snow flurries', 'clear'], summer: ['clear', 'afternoon thunderstorms', 'cool breeze'], autumn: ['cold wind', 'first snow', 'foggy'] },
+  };
+  const baseTemp = { // [winter, spring, summer, autumn] Fahrenheit midpoints
+    temperate: [36, 58, 82, 60], desert: [58, 80, 104, 84], arctic: [2, 24, 48, 26],
+    tropical: [80, 85, 89, 86], coastal: [44, 58, 74, 62], mountain: [24, 44, 66, 46],
+  };
+  const seasonIdx = ['winter', 'spring', 'summer', 'autumn'].indexOf(season);
+  const options = tables[clim][season];
+  const condition = options[Math.floor(rnd(1) * options.length)];
+  const tempF = Math.round(baseTemp[clim][seasonIdx] + (rnd(2) - 0.5) * 14);
+  const precip = /blizzard|snow/.test(condition) ? 'snow'
+    : /rain|showers|thunderstorm|monsoon|storm/.test(condition) ? 'rain' : 'none';
+  const wind = /blizzard|storm|wind|dust storm/.test(condition) ? 'strong'
+    : /breez|haze|fog/.test(condition) ? 'light' : rnd(3) > 0.7 ? 'moderate' : 'light';
+  return {
+    day: d, climate: clim, season, condition, tempF,
+    tempC: Math.round((tempF - 32) * 5 / 9), precip, wind,
+    summary: condition + ', ' + tempF + '°F (' + Math.round((tempF - 32) * 5 / 9) + '°C), ' + wind + ' wind',
+  };
+}
+
+function _v72CurrentDay() {
+  try { return (typeof _clock === 'function' && _clock().day) || 1; } catch (_e) { return 1; }
+}
+
+function getWeather() {
+  const settings = getWeatherSettings();
+  const day = _v72CurrentDay();
+  let climate = settings.climate;
+  if (climate === 'auto') {
+    let world = '';
+    try { world = (typeof getPortalSettings === 'function' && getPortalSettings().worldSetting) || ''; }
+    catch (_e) { world = ''; }
+    climate = inferClimate(world);
+  }
+  const base = weatherForDay(day, climate);
+  const override = (typeof state !== 'undefined' && state && state.weatherOverride) || null;
+  if (override && override.day === day && override.condition) {
+    return Object.assign({}, base, {
+      condition: override.condition, override: true,
+      summary: override.condition + ', ' + base.tempF + '°F (' + base.tempC + '°C), ' + base.wind + ' wind',
+    });
+  }
+  return Object.assign({}, base, { enabled: settings.enabled });
+}
+
+function setWeatherOverride(cond) {
+  if (typeof state === 'undefined' || !state) return null;
+  const c = _v72CleanPhrase(cond || '', 40).toLowerCase();
+  if (!c || /^(clear|auto|none|off|reset)$/.test(c)) { state.weatherOverride = null; return getWeather(); }
+  state.weatherOverride = { day: _v72CurrentDay(), condition: c };
+  return getWeather();
+}
+
+function weatherNote() {
+  const settings = getWeatherSettings();
+  if (!settings.enabled) return '';
+  const w = getWeather();
+  return '[Weather] Day ' + w.day + ' (' + w.season + ', ' + w.climate + '): ' + w.summary
+    + '. Let it color the scene naturally; do not announce it unless relevant.';
+}
+
+function getWeatherReport() {
+  const settings = getWeatherSettings();
+  if (!settings.enabled) return 'Weather is off (WEATHER: false in System: Portal Settings).';
+  const w = getWeather();
+  const lines = ['🌦️ Weather — Day ' + w.day + ', ' + w.season + ' (' + w.climate + ' climate)',
+    'Today: ' + w.summary + (w.override ? ' (manual override)' : '')];
+  for (let i = 1; i <= 2; i++) {
+    const f = weatherForDay(w.day + i, w.climate);
+    lines.push('Day ' + f.day + ': ' + f.summary);
+  }
+  return lines.join('\n');
+}
+
+// ---------------------------------------------------------------------------
+// 4. Injuries
+// ---------------------------------------------------------------------------
+const V72_INJURY_HEAL_DAYS = { minor: 2, moderate: 5, severe: 14, serious: 14, critical: 21 };
+
+function _v72InjuryStore(name) {
+  if (typeof state === 'undefined' || !state) return [];
+  if (!state.injuries) state.injuries = {};
+  const key = _v72ResolveName(name);
+  if (!Array.isArray(state.injuries[key])) state.injuries[key] = [];
+  return state.injuries[key];
+}
+
+function addInjury(name, severity, desc, body) {
+  const who = _v72ResolveName(name);
+  let sev = String(severity||'moderate').toLowerCase(); if(sev==='serious')sev='severe'; if(!V72_INJURY_HEAL_DAYS[sev])sev='moderate';
+  const cleanDesc = _v72CleanPhrase(desc || (sev + ' injury'), 70) || (sev + ' injury');
+  const cleanBody = _v72CleanPhrase(body || '', 30).toLowerCase();
+  const list = _v72InjuryStore(who);
+  const existing = list.find((x) => x.desc.toLowerCase() === cleanDesc.toLowerCase()
+    || (cleanBody && x.body === cleanBody && x.desc.toLowerCase().includes(cleanDesc.split(' ')[0].toLowerCase())));
+  if (existing) { // same wound mentioned again: refresh, never duplicate
+    if (V72_INJURY_HEAL_DAYS[sev] > V72_INJURY_HEAL_DAYS[existing.severity]) existing.severity = sev;
+    existing.healDays = V72_INJURY_HEAL_DAYS[existing.severity];
+    existing.remaining = Math.max(existing.remaining, existing.healDays);
+    return existing;
+  }
+  const injury = {
+    desc: cleanDesc, body: cleanBody, severity: sev,
+    day: _v72CurrentDay(), healDays: V72_INJURY_HEAL_DAYS[sev],
+    remaining: V72_INJURY_HEAL_DAYS[sev],
+  };
+  list.push(injury);
+  if (list.length > 6) list.splice(0, list.length - 6);
+  return injury;
+}
+
+// healInjury(name) heals the most severe; healInjury(name, desc) the match.
+function healInjury(name, desc) {
+  const who = _v72ResolveName(name);
+  const list = _v72InjuryStore(who);
+  if (!list.length) return null;
+  let idx = -1;
+  if (desc) {
+    const q = String(desc).toLowerCase();
+    idx = list.findIndex((x) => x.desc.toLowerCase().includes(q) || q.includes(x.desc.toLowerCase())
+      || (x.body && q.includes(x.body)));
+  }
+  if (idx < 0) {
+    idx = list.reduce((best, x, i) =>
+      (V72_INJURY_HEAL_DAYS[x.severity] > V72_INJURY_HEAL_DAYS[list[best].severity] ? i : best), 0);
+  }
+  const [healed] = list.splice(idx, 1);
+  return healed;
+}
+
+function getInjuriesList(name) {
+  if (name) {
+    const who = _v72ResolveName(name);
+    const list = _v72InjuryStore(who);
+    return list.length
+      ? who + ' injuries:\n' + list.map((x) => '- ' + x.desc + (x.body ? ' (' + x.body + ')' : '')
+        + ' [' + x.severity + ', ~' + x.remaining + ' day(s) to heal]').join('\n')
+      : who + ' has no recorded injuries.';
+  }
+  const all = (typeof state !== 'undefined' && state && state.injuries) || {};
+  const lines = Object.entries(all).filter(([, v]) => Array.isArray(v) && v.length)
+    .map(([who]) => getInjuriesList(who));
+  return lines.length ? lines.join('\n') : 'No injuries recorded.';
+}
+
+// Advance healing by whole days (call from timeskip / day rollover).
+function advanceInjuries(days) {
+  const d = Math.max(0, Math.round(Number(days) || 0));
+  const healed = [];
+  if (!d || typeof state === 'undefined' || !state || !state.injuries) return healed;
+  Object.entries(state.injuries).forEach(([who, list]) => {
+    if (!Array.isArray(list)) return;
+    state.injuries[who] = list.filter((x) => {
+      x.remaining = (typeof x.remaining === 'number' ? x.remaining : x.healDays) - d;
+      if (x.remaining <= 0) { healed.push({ name: who, desc: x.desc }); return false; }
+      return true;
+    });
+  });
+  return healed;
+}
+
+const V72_BODY_PARTS = ['head', 'face', 'eye', 'neck', 'shoulder', 'arm', 'hand', 'wrist',
+  'chest', 'back', 'ribs', 'side', 'stomach', 'abdomen', 'hip', 'leg', 'knee', 'ankle',
+  'foot', 'thigh', 'forearm', 'elbow', 'jaw', 'forehead', 'cheek', 'finger'];
+const V72_INJURY_PATTERNS = [
+  [/\b(stabbed|impaled|run through)\b/i, 'serious', 'stab wound'],
+  [/\b(shot|gunshot)\b/i, 'serious', 'gunshot wound'],
+  [/\b(broken|fractured|snapped)\b/i, 'serious', 'broken bone'],
+  [/\b(slashed|gash|deep cut|cut open)\b/i, 'moderate', 'deep cut'],
+  [/\b(burned|burnt|scorched)\b/i, 'moderate', 'burn'],
+  [/\b(sprained|twisted)\b/i, 'minor', 'sprain'],
+  [/\b(bruised|bruise|black eye)\b/i, 'minor', 'bruise'],
+  [/\b(bleeding|blood (?:runs|ran|drips|dripped|soaks|soaked|pools|pooled))\b/i, 'moderate', 'bleeding wound'],
+  [/\b(wounded|injured|hurt badly)\b/i, 'moderate', 'wound'],
+  [/\b(scratched|scrape|scraped|graze|grazed)\b/i, 'minor', 'scrape'],
+  [/\b(concussion|knocked unconscious|passed out from)\b/i, 'serious', 'concussion'],
+  [/\b(poisoned|venom)\b/i, 'serious', 'poisoning'],
+];
+
+// Care given in-story: heals a step and warms the bond a little.
+function applyCareEffect(carer, patient) {
+  const c = _v72ResolveName(carer), p = _v72ResolveName(patient);
+  if (!c || !p || c === p) return null;
+  const list = _v72InjuryStore(p);
+  let treated = null;
+  if (list.length) {
+    treated = list[0];
+    treated.remaining = Math.max(1, (treated.remaining || treated.healDays) - 1);
+  }
+  const bond = _v72Bond(c, p, false);
+  if (bond && !bond.manual) bond.score = clampBondScoreV72(bond.score + 6);
+  if (bond) { ensureRelationshipAxes(bond); adjustRelationshipAxes(p, c, { trust: 3, affection: 2 }); }
+  return { carer: c, patient: p, treated: treated ? treated.desc : null };
+}
+
+// Conservative detection from AI output. Guards: quoted speech stripped,
+// memory/dream/flashback sentences skipped, negation before the injury verb
+// skipped, and a named person (or "you" for the player) must share the
+// sentence. `mentioned` should include the player name when present.
+function detectInjuriesFromOutput(out, mentioned) {
+  const found = [];
+  if (!out) return found;
+  const pn = _v72PlayerName();
+  let names = (mentioned || []).map(_v72ResolveName).filter(Boolean);
+  if (!names.length && typeof _allSummonedNames === 'function') names = _allSummonedNames().slice();
+  const text = String(out).replace(/["“][^"”]*["”]/g, ' ');
+  _v72Sentences(text).forEach((sent) => {
+    if (/\b(remember|remembered|memory|memories|flashback|dream|dreamed|nightmare|long ago|years ago|back then|in the past|imagined|pretend)\b/i.test(sent)) return;
+    const people = names.filter((n) => _v72MentionedIn(sent, n));
+    if (/\byou(?:r|rs)?\b/i.test(sent) && !people.includes(pn)) people.push(pn);
+    if (!people.length) return;
+    // Treatment first: "X bandaged Y's arm" heals rather than injures.
+    const care = sent.match(/\b(bandag\w*|treat\w*|tend\w*|stitch\w*|heal\w*|dress\w* (?:the )?wound|splint\w*)\b/i);
+    if (care && people.length >= 2) {
+      const carer = people.find((n) => sent.toLowerCase().indexOf(_v72FirstName(n).toLowerCase()) < care.index);
+      const patient = people.find((n) => n !== carer);
+      if (carer && patient) { const r = applyCareEffect(carer, patient); if (r) found.push({ care: r }); return; }
+    }
+    for (const [re, baseSev, desc] of V72_INJURY_PATTERNS) {
+      const m = sent.match(re);
+      if (!m) continue;
+      const before = sent.slice(Math.max(0, m.index - 45), m.index).toLowerCase();
+      if (/\b(not|never|no|n't|without|barely|almost|nearly|avoid\w*|dodg\w*|miss\w*)\b[^.!?]*$/.test(before)) continue;
+      if (/\b(healed|recovered|no longer|used to be)\b/i.test(sent)) continue;
+      // Patient: nearest named person at/before the injury verb, else first.
+      let patient = people[0];
+      let bestDist = Infinity;
+      people.forEach((n) => {
+        const at = n === pn ? sent.toLowerCase().search(/\byou\b/)
+          : sent.toLowerCase().indexOf(_v72FirstName(n).toLowerCase());
+        if (at >= 0 && Math.abs(m.index - at) < bestDist) { bestDist = Math.abs(m.index - at); patient = n; }
+      });
+      let severity = baseSev;
+      if (/\b(critical|life-threatening|mortal|fatal|dying|unconscious|shattered|crushed|severed)\b/i.test(sent)) severity = 'critical';
+      else if (/\b(deep|severe|serious|heavy|profuse|badly)\b/i.test(sent) && severity === 'moderate') severity = 'serious';
+      else if (/\b(slight|small|minor|light)\b/i.test(sent) && severity === 'moderate') severity = 'minor';
+      const bodyMatch = sent.toLowerCase().match(new RegExp('\\b(' + V72_BODY_PARTS.join('|') + ')\\b'));
+      const injury = addInjury(patient, severity, desc, bodyMatch ? bodyMatch[1] : '');
+      found.push({ name: patient, injury });
+      break; // one injury per sentence keeps false positives down
+    }
+  });
+  return found;
+}
+
+function injuryContextNote() {
+  if (typeof state === 'undefined' || !state || !state.injuries) return '';
+  const summoned = typeof _allSummonedNames === 'function' ? _allSummonedNames() : [];
+  const pn = _v72PlayerName();
+  const lines = [];
+  Object.entries(state.injuries).forEach(([who, list]) => {
+    if (!Array.isArray(list) || !list.length) return;
+    if (who !== pn && summoned.length && !summoned.includes(who)) return;
+    list.slice(0, 3).forEach((x) => {
+      lines.push('- ' + who + ': ' + x.desc + (x.body ? ' (' + x.body + ')' : '') + ' [' + x.severity
+        + '] — movement, fighting, and stamina are limited accordingly until healed (~' + x.remaining + ' day(s)).');
+    });
+  });
+  if (!lines.length) return '';
+  return '[Injuries — portray consistently, do not ignore or instantly cure]\n' + lines.slice(0, 8).join('\n');
+}
+
+// ---------------------------------------------------------------------------
+// 5. Player card
+// ---------------------------------------------------------------------------
+const V72_PLAYER_FIELDS = ['name', 'pronouns', 'appearance', 'personality', 'goals', 'preferences', 'boundaries'];
+
+function _v72PlayerProfile() {
+  if (typeof state === 'undefined' || !state) return {};
+  if (!state.playerProfile || typeof state.playerProfile !== 'object') state.playerProfile = {};
+  const p = state.playerProfile;
+  V72_PLAYER_FIELDS.forEach((f) => { if (typeof p[f] !== 'string') p[f] = ''; });
+  if (!p.name) p.name = _v72PlayerName();
+  return p;
+}
+
+function _v72PlayerCardTitle() { return 'Player: ' + _v72PlayerProfile().name; }
+
+// Parse descriptive fields back out of an existing card so manual card edits
+// by the user survive re-renders. "not specified" never overwrites real data.
+function _v72ParsePlayerCard(entry) {
+  const found = {};
+  const labels = { name: 'Name', pronouns: 'Pronouns', appearance: 'Appearance',
+    personality: 'Personality', goals: 'Goals', preferences: 'Preferences', boundaries: 'Boundaries' };
+  Object.entries(labels).forEach(([field, label]) => {
+    const m = String(entry || '').match(new RegExp('^' + label + ':\\s*(.+)$', 'im'));
+    if (m) {
+      const v = m[1].trim();
+      if (v && !/^not specified\.?$/i.test(v)) found[field] = v;
+    }
+  });
+  return found;
+}
+
+function _v72RenderPlayerCardRaw() {
+  const p = _v72PlayerProfile();
+  const pn = p.name;
+  const val = (f) => (p[f] && p[f].trim() ? p[f].trim() : 'not specified');
+  // Sync learned boundaries/preferences for the player into the card fields.
+  const prefs = ensurePreferences(pn);
+  const dedupeSegs = (parts) => {
+    const seen = new Set(); const out = [];
+    parts.join('; ').split(';').map((x) => x.trim()).filter(Boolean).forEach((seg) => {
+      const k = seg.toLowerCase();
+      if (!seen.has(k)) { seen.add(k); out.push(seg); }
+    });
+    return out.join('; ');
+  };
+  const prefLine = dedupeSegs([val('preferences') !== 'not specified' ? val('preferences') : '',
+    prefs.likes.length ? 'likes ' + prefs.likes.join(', ') : '',
+    prefs.dislikes.length ? 'dislikes ' + prefs.dislikes.join(', ') : '']);
+  const boundLine = dedupeSegs([val('boundaries') !== 'not specified' ? val('boundaries') : '',
+    ...prefs.boundaries]);
+  const injuryList = _v72InjuryStore(pn);
+  const relLines = Object.values((typeof state !== 'undefined' && state && state.storyBonds) || {})
+    .filter((b) => b.a === pn || b.b === pn)
+    .sort((x, y) => y.score - x.score).slice(0, 8)
+    .map((b) => '- ' + (b.a === pn ? b.b : b.a) + ': ' + relationshipType(b.a === pn ? b.b : b.a, pn, b)
+      + ' (' + (b.score > 0 ? '+' : '') + b.score + '/' + V72_BOND_MAX + ')');
+  const entry = [
+    'Name: ' + pn,
+    'Pronouns: ' + val('pronouns'),
+    'Appearance: ' + val('appearance'),
+    'Personality: ' + val('personality'),
+    'Goals: ' + val('goals'),
+    'Preferences: ' + (prefLine || 'not specified'),
+    'Boundaries: ' + (boundLine || 'not specified'),
+    'Injuries: ' + (injuryList.length
+      ? injuryList.map((x) => x.desc + (x.body ? ' (' + x.body + ')' : '') + ' [' + x.severity + ']').join('; ')
+      : 'none'),
+    'Relationships:\n' + (relLines.length ? relLines.join('\n') : '- none recorded yet'),
+    'Portrayal: The player character. Never invent their feelings, attraction, consent, opinions, or choices; unknown details above are not specified — do not assume them.',
+  ].join('\n');
+  if (typeof _addCard === 'function') {
+    const keys = pn === 'You' ? 'you, player' : pn + ', you, player';
+    _addCard(keys, entry, 'Character', _v72PlayerCardTitle(), 'Player character — auto-updated; edit descriptive fields freely');
+  }
+  return entry;
+}
+
+// Public render: first adopt any user edits from the existing card, then write.
+function renderPlayerCard() {
+  const p = _v72PlayerProfile();
+  try {
+    if (typeof _cardIdx === 'function' && typeof storyCards !== 'undefined') {
+      // Title may carry an older player name; check both.
+      let i = _cardIdx(_v72PlayerCardTitle());
+      if (i < 0) i = storyCards.findIndex((c) => c.title && /^Player:/i.test(c.title));
+      if (i >= 0) {
+        const parsed = _v72ParsePlayerCard(storyCards[i].entry || '');
+        V72_PLAYER_FIELDS.forEach((f) => { if (parsed[f]) p[f] = parsed[f]; });
+      }
+    }
+  } catch (_e) { /* render anyway */ }
+  return _v72RenderPlayerCardRaw();
+}
+
+function ensurePlayerCard(text) {
+  const p = _v72PlayerProfile();
+  if (text) detectPlayerDetails(text);
+  renderPlayerCard();
+  return p;
+}
+
+function getPlayerCardText() {
+  try {
+    if (typeof _cardIdx === 'function' && typeof storyCards !== 'undefined') {
+      const i = _cardIdx(_v72PlayerCardTitle());
+      if (i >= 0) return storyCards[i].entry || '';
+    }
+  } catch (_e) { /* fall through */ }
+  return _v72RenderPlayerCardRaw();
+}
+
+function setPlayerField(field, value) {
+  const aliases = { goal: 'goals', preference: 'preferences', boundary: 'boundaries',
+    pronoun: 'pronouns', look: 'appearance', looks: 'appearance' };
+  let f = String(field || '').trim().toLowerCase();
+  f = aliases[f] || f;
+  if (!V72_PLAYER_FIELDS.includes(f)) return null;
+  const p = _v72PlayerProfile();
+  const oldName = p.name;
+  p[f] = String(value || '').replace(/\s+/g, ' ').trim().slice(0, 160); // explicit value, verbatim
+  if (f === 'name') _v72RenamePlayer(oldName, p.name);
+  if (f === 'boundaries' && p[f]) _v72AddPref(p.name, 'boundaries', p[f]);
+  _v72RenderPlayerCardRaw(); // raw: explicit set must not be reverted by card parse
+  return p[f];
+}
+
+
+// When the player's name is learned/corrected, move every state record keyed
+// by the old name (bonds, injuries, preferences, relTypes, anchor) across.
+function _v72RenamePlayer(oldName, newName) {
+  if (!oldName || !newName || oldName === newName || typeof state === 'undefined' || !state) return;
+  if (state.storyBonds) {
+    const rebuilt = {};
+    Object.values(state.storyBonds).forEach((b) => {
+      if (b.a === oldName) b.a = newName;
+      if (b.b === oldName) b.b = newName;
+      if (b.axes) {
+        const axes = {};
+        Object.entries(b.axes).forEach(([k, v]) => {
+          axes[k.split('>').map((n) => (n === oldName ? newName : n)).join('>')] = v;
+        });
+        b.axes = axes;
+      }
+      rebuilt[typeof _bondKey === 'function' ? _bondKey(b.a, b.b) : [b.a, b.b].sort().join(' + ')] = b;
+    });
+    state.storyBonds = rebuilt;
+  }
+  ['injuries', 'preferences'].forEach((store) => {
+    if (state[store] && state[store][oldName]) {
+      state[store][newName] = state[store][newName] || state[store][oldName];
+      delete state[store][oldName];
+    }
+  });
+  if (state.relTypes) {
+    const rel = {};
+    Object.entries(state.relTypes).forEach(([k, v]) => {
+      rel[k.split('>').map((n) => (n === oldName ? newName : n)).join('>')] = v;
+    });
+    state.relTypes = rel;
+  }
+  if (state.conversationAnchor && state.conversationAnchor.partner === oldName) {
+    state.conversationAnchor.partner = newName;
+  }
+  // Keep the base engine in sync: PLAYER_NAME drives seedPlayerBond etc.
+  try {
+    if (typeof _cardIdx === 'function' && typeof storyCards !== 'undefined'
+      && typeof updateStoryCard === 'function') {
+      const i = _cardIdx('System: Portal Settings');
+      if (i >= 0 && /^\s*PLAYER_NAME\s*:/im.test(storyCards[i].entry || '')) {
+        const raw = storyCards[i].entry.replace(/^\s*PLAYER_NAME\s*:.*$/im, 'PLAYER_NAME: ' + newName);
+        updateStoryCard(i, storyCards[i].keys, raw, storyCards[i].type || 'System');
+        storyCards[i].title = 'System: Portal Settings';
+      }
+    }
+  } catch (_e) { /* settings sync is best-effort */ }
+}
+
+// Explicit self-description only. Corrections overwrite earlier values.
+function detectPlayerDetails(text) {
+  const p = _v72PlayerProfile();
+  const t = String(text || '');
+  if (!t.trim()) return p;
+  const set = (field, value) => {
+    const v = _v72CleanPhrase(value, 160);
+    if (v) p[field] = v;
+  };
+  let m = t.match(/\bmy name is\s+([A-Z][\w'-]*(?:\s+[A-Z][\w'-]*){0,2})/i);
+  if (m && !/^(a|an|the)$/i.test(m[1])) { const old = p.name; set('name', m[1]); _v72RenamePlayer(old, p.name); }
+  m = t.match(/\b(?:my pronouns are|i use|pronouns[:\s]+)\s*(she\/her|he\/him|they\/them|she\/they|he\/they|xe\/xem|ze\/zir)\b/i)
+    || t.match(/\(\s*(she\/her|he\/him|they\/them)\s*\)/i);
+  if (m) set('pronouns', m[1].toLowerCase());
+  m = t.match(/\bi have\s+([^.!?;]*?\b(?:hair|eyes)\b[^.!?;]*)/i);
+  if (m) p.appearance = 'has ' + m[1].replace(/\s+/g, ' ').trim().slice(0, 100);
+  m = t.match(/\bi(?:'m| am)\s+(?:a|an)\s+([^.!?;]+)/i);
+  if (m) {
+    const desc = _v72CleanPhrase(m[1], 100);
+    if (/\b(tall|short|hair|eyes|built|slim|muscular|bearded)\b/i.test(desc)) set('appearance', desc);
+    else if (!/^(sorry|afraid|glad|happy|sure|here|ready|going|looking|trying|just)\b/i.test(desc)) set('personality', 'a ' + desc);
+  }
+  m = t.match(/\bmy goal is\s+(?:to\s+)?([^.!?;]+)/i) || t.match(/\bi want to\s+([^.!?;]+)/i);
+  if (m) set('goals', m[1]);
+  m = t.match(/\bi (?:really )?(?:like|love|enjoy)\s+([^.!?;]+)/i);
+  if (m) { _v72AddPref(p.name, 'likes', m[1]); set('preferences', 'likes ' + _v72CleanPhrase(m[1], 80)); }
+  m = t.match(/\bi (?:really )?(?:dislike|hate|can't stand)\s+([^.!?;]+)/i);
+  if (m) { _v72AddPref(p.name, 'dislikes', m[1]); }
+  m = t.match(/\bmy boundary is\s+([^.!?;]+)/i)
+    || t.match(/\bplease (?:don't|do not)\s+([^.!?;]+)/i)
+    || t.match(/\bi (?:don't|do not) want to be\s+([^.!?;]+)/i)
+    || t.match(/\bdon't touch me\b/i);
+  if (m) {
+    let bound = m[1] ? _v72CleanPhrase(m[1], 90) : 'do not touch me';
+    if (/please (?:don't|do not)/i.test(m[0])) bound = 'do not ' + bound;
+    else if (/want to be/i.test(m[0])) bound = 'do not want to be ' + bound;
+    _v72AddPref(p.name, 'boundaries', bound);
+    set('boundaries', bound);
+  }
+  _v72RenderPlayerCardRaw();
+  return p;
+}
+
+// ---------------------------------------------------------------------------
+// 6. Timeskip helpers
+// ---------------------------------------------------------------------------
+function formatClockFromParts(day, hour, minute) {
+  const d = Math.max(1, Math.round(Number(day) || 1));
+  const h24 = ((Math.round(Number(hour) || 0) % 24) + 24) % 24;
+  const min = Math.max(0, Math.min(59, Math.round(Number(minute) || 0)));
+  const h = h24 % 12 === 0 ? 12 : h24 % 12;
+  const ap = h24 < 12 ? 'AM' : 'PM';
+  let datePart = 'Day ' + d;
+  try {
+    if (typeof _dateFromDay === 'function') {
+      const dt = _dateFromDay(d);
+      datePart = 'Year ' + dt.year + ', ' + dt.month + ' ' + dt.date + ' (Day ' + d + ')';
+    }
+  } catch (_e) { /* keep Day N */ }
+  return datePart + ', ' + h + ':' + String(min).padStart(2, '0') + ' ' + ap;
+}
+
+// Exact target clock parts for a detectTimeskip() cue, without mutating state.
+// Mirrors applyPendingTimeskip: mins / nextDay / same-or-next-day time-of-day.
+function timeskipTargetParts(cue) {
+  if (!cue) return null;
+  let c = { day: 1, hour: 8, minute: 0 };
+  try { if (typeof _clock === 'function') c = _clock(); } catch (_e) { /* default */ }
+  const now = c.day * 1440 + c.hour * 60 + c.minute;
+  let target;
+  if (cue.mins) target = now + cue.mins;
+  else if (cue.nextDay) target = (c.day + 1) * 1440 + (cue.hour || 0) * 60 + (cue.minute || 0);
+  else {
+    target = c.day * 1440 + (cue.hour || 0) * 60 + (cue.minute || 0);
+    if (target <= now) target += 1440;
+  }
+  const day = Math.floor(target / 1440);
+  const rest = target % 1440;
+  return { day, hour: Math.floor(rest / 60), minute: rest % 60 };
+}
+
+// "Year 1, May 1 (Day 1), 8:00 AM -> Year 1, May 2 (Day 2), 7:00 AM (next morning)"
+function timeskipTargetLabel(cue) {
+  if (!cue) return '';
+  const parts = timeskipTargetParts(cue);
+  const from = typeof formatClock === 'function'
+    ? formatClock()
+    : formatClockFromParts(_v72CurrentDay(), 8, 0);
+  const to = formatClockFromParts(parts.day, parts.hour, parts.minute);
+  return from + ' -> ' + to + (cue.label ? ' (' + cue.label + ')' : '');
+}
+
+// Cooldown: after a declined skip, suppress the same cue for N turns.
+// state.timeskipCooldownUntilTurn is the v72 field; the legacy
+// state.timeskipCooldown {label, turn} shape is also honored.
+function setTimeskipCooldown(label, turns) {
+  if (typeof state === 'undefined' || !state) return null;
+  const span = typeof turns === 'number' ? turns : 6;
+  state.timeskipCooldownUntilTurn = (state.turn || 0) + span;
+  state.timeskipCooldown = { label: label || '', turn: state.turn || 0 };
+  return state.timeskipCooldownUntilTurn;
+}
+
+function isTimeskipCooledDown(cue) {
+  if (typeof state === 'undefined' || !state || !cue) return false;
+  const turn = state.turn || 0;
+  const legacy = state.timeskipCooldown;
+  if (legacy && legacy.label === cue.label && turn - (legacy.turn || 0) < 6) return true;
+  if (typeof state.timeskipCooldownUntilTurn === 'number'
+    && turn < state.timeskipCooldownUntilTurn
+    && legacy && legacy.label === cue.label) return true;
+  return false;
+}
+
+function relationshipAxesSummary(bond) {
+  try {
+    if (!bond) return '';
+    var axes = typeof ensureRelationshipAxes === 'function' ? ensureRelationshipAxes(bond) : null;
+    var type = typeof relationshipType === 'function' ? relationshipType(bond.a, bond.b, bond) : '';
+    if (!axes) return type || '';
+    // axes may be directional map or flat; normalize first directional entry
+    var a = axes;
+    if (!('familiarity' in a)) { var ks = Object.keys(a); a = ks.length ? a[ks[0]] : {}; }
+    return [type, 'familiarity ' + (a.familiarity|0), 'trust ' + (a.trust|0), 'affection ' + (a.affection|0), 'attraction ' + (a.attraction|0), 'respect ' + (a.respect|0), 'conflict ' + (a.conflict|0)].filter(Boolean).join(', ');
+  } catch (e) { return ''; }
+}
+

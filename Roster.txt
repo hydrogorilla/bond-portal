@@ -1,5 +1,5 @@
-Bond Portal v71 — Character Roster
-1038 characters, 2179 canonical relationships, 12 pools, 5 tied companions (listed under anchors, not counted)
+Bond Portal v72 — Character Roster
+1049 characters, 2223 canonical relationships, 12 pools, 6 tied companions (listed under anchors, not counted)
 
 == Nintendo (117) ==
 - Akari
@@ -938,7 +938,7 @@ Bond Portal v71 — Character Roster
 - Zagreus
 - Zangetsu
 
-== Anime, Books & Film (123) ==
+== Anime, Books & Film (134) ==
 - Alex Louis Armstrong
 - Allucia Citrus
 - Alphonse Elric
@@ -949,6 +949,7 @@ Bond Portal v71 — Character Roster
 - Asuka Tachibana
 - Ayase Terada
 - Beryl Gardenant
+- Botan
 - Bowery King
 - Bulma
 - Carl (+ Princess Donut, tied companion)
@@ -973,10 +974,12 @@ Bond Portal v71 — Character Roster
 - Fuu Kasumi
 - Garvis
 - Gen Asagiri
+- Genkai
 - Genos
 - Goodie Temperance
 - Guo Hao
 - Hercule
+- Hiei
 - Hina Farrow
 - Hinata Hyuga
 - Holga Kilgore
@@ -990,10 +993,13 @@ Bond Portal v71 — Character Roster
 - Kagome Higurashi
 - Kakashi Hatake
 - Kanami Yuta
+- Kazuma Kuwabara
 - Kazuma Torisuna
+- Keiko Yukimura
 - Kohaku
 - Krillin
 - Kunihiko Kimishima
+- Kurama
 - Lady Eboshi
 - Lan Fan
 - Lana Kane
@@ -1038,6 +1044,7 @@ Bond Portal v71 — Character Roster
 - Sasuke Uchiha
 - Scheris Adjani
 - Senku Ishigami
+- Shinobu Sensui
 - Shobu Kirifuda
 - Simon Aumar
 - Son Gohan
@@ -1059,6 +1066,10 @@ Bond Portal v71 — Character Roster
 - Winston Scott
 - Xim Xor'Drel
 - Yor Forger
+- Yoruichi Shihouin
 - Yoshiko Kyuumiya
+- Younger Toguro
+- Yukina
+- Yusuke Urameshi (+ Puu, tied companion)
 - Yuzuriha Ogawa
 - Zhuo Yi

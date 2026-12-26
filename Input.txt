@@ -1,4 +1,4 @@
-// Bond Portal v71
+// Bond Portal v72
 const modifier = (text) => {
   const settings = typeof getPortalSettings === "function"
     ? getPortalSettings()
@@ -23,17 +23,19 @@ const modifier = (text) => {
 
 
   if (typeof ensureCompanions === 'function') ensureCompanions();
+  if (typeof migrateBondScaleV72 === 'function') migrateBondScaleV72();
+  if (typeof ensurePlayerCard === 'function') ensurePlayerCard(raw);
 
   // === Confirm-timeskip prompt reply (y/n) ===
   if (state.pendingTimeskip) {
     if (/^(y|yes)$/i.test(cleanCmd)) { const label=applyPendingTimeskip();
       state.message='🕰️ Timeskip confirmed: '+label+'. Now '+formatClock()+'.';
       return { text: 'Time passes to '+label+'. Continue the scene from there.' }; }
-    if (/^(n|no)$/i.test(cleanCmd)) { state.timeskipCooldown={label:state.pendingTimeskip.label,turn:state.turn||0};
+    if (/^(n|no)$/i.test(cleanCmd)) { state.timeskipCooldown={label:state.pendingTimeskip.label,turn:state.turn||0};state.timeskipCooldownUntilTurn=(state.turn||0)+10;
       state.pendingTimeskip=null; state.message='🕰️ Timeskip declined. Clock stays at '+formatClock()+'.';
       return { text: '\u200b' }; }
     // Any other input = decline silently and process normally
-    state.timeskipCooldown={label:state.pendingTimeskip.label,turn:state.turn||0};
+    state.timeskipCooldown={label:state.pendingTimeskip.label,turn:state.turn||0};state.timeskipCooldownUntilTurn=(state.turn||0)+10;
     state.pendingTimeskip=null;
   }
 
@@ -65,6 +67,43 @@ const modifier = (text) => {
   if (momentMatch) { const nm=momentMatch[1].trim(); const ok=lockKeyMoment(nm,momentMatch[2].trim());
     state.message=ok?`🔒 Key moment locked into ${nm}'s card.`:`⚠️ No summoned character card named "${nm}".`;
     if(ok)rememberEvent(`${nm}: ${momentMatch[2].trim()}`);
+    return { text: '\u200b' }; }
+
+
+  // === v72: natural relationships / weather / injuries / player ===
+  const relationshipMatch = cleanCmd.match(/^!relationship(?:\s+(.+))?$/i);
+  if (relationshipMatch) { state.message='🤝 '+(typeof getRelationshipDetail==='function'?getRelationshipDetail((relationshipMatch[1]||'').trim()):'Natural relationships unavailable.'); return { text: '\u200b' }; }
+  const talkMatch = cleanCmd.match(/^!talk(?:\s+(.+))?$/i);
+  if (talkMatch) { const arg=(talkMatch[1]||'').trim(); const parts=arg.split(/\s*:\s*/); const _ta=typeof setTalkAnchor==='function'?setTalkAnchor(parts[0]||'',parts.slice(1).join(': ')):null; state.message='💬 '+(_ta?('Conversation anchored to '+_ta.partner+(_ta.topic?(' — '+_ta.topic):'')):'Conversation anchor unavailable.'); return { text: '\u200b' }; }
+  const boundariesMatch = cleanCmd.match(/^!boundaries(?:\s+(.+))?$/i);
+  if (boundariesMatch) { const arg=(boundariesMatch[1]||'').trim(); const parts=arg.split(/\s*:\s*/);
+    if(parts.length>1&&typeof setBoundary==='function')state.message='🧭 '+setBoundary(parts[0],parts.slice(1).join(': '));
+    else state.message='🧭 '+(typeof getBoundaries==='function'?getBoundaries(arg):'Boundaries unavailable.');
+    return { text: '\u200b' }; }
+  const weatherMatch = cleanCmd.match(/^!weather(?:\s+(.+))?$/i);
+  if (weatherMatch) { const arg=(weatherMatch[1]||'').trim();
+    if(arg&&typeof setWeatherOverride==='function'){const _w=setWeatherOverride(arg);state.message='🌦️ Weather override today: '+(_w.summary||_w.condition||arg);}
+    else state.message='🌦️ '+(typeof getWeatherReport==='function'?getWeatherReport():'Weather unavailable.');
+    renderMemoryCard(); return { text: '\u200b' }; }
+  const injuriesMatch = cleanCmd.match(/^!injuries(?:\s+(.+))?$/i);
+  if (injuriesMatch) { state.message='🩹 '+(typeof getInjuriesList==='function'?getInjuriesList((injuriesMatch[1]||'').trim()):'Injury tracking unavailable.'); return { text: '\u200b' }; }
+  const injureMatch = cleanCmd.match(/^!injure\s+(.+)$/i);
+  if (injureMatch) { const parts=injureMatch[1].split('|').map(x=>x.trim());
+    // !injure Name | severity | description  OR  !injure Name severity description
+    let nm=parts[0],sev=parts[1]||'moderate',desc=parts.slice(2).join(' | ');
+    if(parts.length===1){const m=parts[0].match(/^(.+?)\s+(minor|moderate|severe|critical)\s+(.+)$/i);if(m){nm=m[1];sev=m[2];desc=m[3];}}
+    const _inj=typeof addInjury==='function'?addInjury(nm,sev,desc||'injury'):null; state.message='🩹 '+(_inj?('Injury recorded: '+nm+' — '+_inj.desc+' ['+_inj.severity+', ~'+_inj.remaining+' day(s) to heal]'):'Injury tracking unavailable.');
+    if(typeof renderPlayerCard==='function')renderPlayerCard(); return { text: '\u200b' }; }
+  const healMatch = cleanCmd.match(/^!heal(?:\s+(.+))?$/i);
+  if (healMatch) { const arg=(healMatch[1]||'').trim(); const parts=arg.split('|').map(x=>x.trim());
+    const _healed=typeof healInjury==='function'?healInjury(parts[0]||'',parts.slice(1).join(' | ')):null; state.message='🩹 '+(_healed?('Healed: '+(parts[0]||'')+' — '+_healed.desc):'No matching injury to heal.');
+    if(typeof renderPlayerCard==='function')renderPlayerCard(); return { text: '\u200b' }; }
+  const playerMatch = cleanCmd.match(/^!player(?:\s+(.+))?$/i);
+  if (playerMatch) { const arg=(playerMatch[1]||'').trim();
+    if(!arg){ if(typeof ensurePlayerCard==='function')ensurePlayerCard(''); state.message='🧍 '+(typeof getPlayerCardText==='function'?getPlayerCardText():'Player card unavailable.'); }
+    else { const m=arg.match(/^(name|pronouns|appearance|personality|goals|preferences|boundaries)\s*:\s*(.+)$/i);
+      if(m&&typeof setPlayerField==='function')state.message='🧍 '+setPlayerField(m[1],m[2]);
+      else state.message='Usage: !player | !player name: X | !player pronouns: she/her | !player appearance: ... | !player personality: ... | !player goals: ...'; }
     return { text: '\u200b' }; }
 
   if (/^!companions$/i.test(cleanCmd)) { state.message='🐾 Tied companions:\n'+getCompanionsList(); return { text: '\u200b' }; }
@@ -128,7 +167,7 @@ const modifier = (text) => {
     const pairSplit = (pairPart || "").split(/\s*\+\s*/);
 
     if (pairSplit.length !== 2 || !pairSplit[0] || !pairSplit[1] || !scorePart || isNaN(Number(scorePart))) {
-      state.message = "Usage: !bond Name A + Name B | score (-100 to 250) | optional custom label";
+      state.message = "Usage: !bond Name A + Name B | score (-200 to 500) | optional custom label";
       return { text: '\u200b' };
     }
 

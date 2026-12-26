@@ -1,4 +1,4 @@
-// Bond Portal v72
+// Bond Portal v73
 const modifier = (text) => {
   const settings = typeof getPortalSettings === "function"
     ? getPortalSettings()
@@ -24,7 +24,7 @@ const modifier = (text) => {
 
   if (typeof ensureCompanions === 'function') ensureCompanions();
   if (typeof migrateBondScaleV72 === 'function') migrateBondScaleV72();
-  if (typeof ensurePlayerCard === 'function') ensurePlayerCard(raw);
+  if (typeof ensurePlayerCard === 'function') ensurePlayerCard(raw, 'input');
 
   // === Confirm-timeskip prompt reply (y/n) ===
   if (state.pendingTimeskip) {
@@ -100,7 +100,7 @@ const modifier = (text) => {
     if(typeof renderPlayerCard==='function')renderPlayerCard(); return { text: '\u200b' }; }
   const playerMatch = cleanCmd.match(/^!player(?:\s+(.+))?$/i);
   if (playerMatch) { const arg=(playerMatch[1]||'').trim();
-    if(!arg){ if(typeof ensurePlayerCard==='function')ensurePlayerCard(''); state.message='🧍 '+(typeof getPlayerCardText==='function'?getPlayerCardText():'Player card unavailable.'); }
+    if(!arg){ if(typeof ensurePlayerCard==='function')ensurePlayerCard('', 'command'); state.message='🧍 '+(typeof getPlayerCardText==='function'?getPlayerCardText():'Player card unavailable.'); }
     else { const m=arg.match(/^(name|pronouns|appearance|personality|goals|preferences|boundaries)\s*:\s*(.+)$/i);
       if(m&&typeof setPlayerField==='function')state.message='🧍 '+setPlayerField(m[1],m[2]);
       else state.message='Usage: !player | !player name: X | !player pronouns: she/her | !player appearance: ... | !player personality: ... | !player goals: ...'; }

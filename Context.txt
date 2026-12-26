@@ -1,4 +1,4 @@
-// Bond Portal v72
+// Bond Portal v73
 const modifier = (text) => {
   const settings = typeof getPortalSettings === "function"
     ? getPortalSettings()
@@ -22,7 +22,7 @@ const modifier = (text) => {
   contextText = `${contextText}\n\n${worldRules.join("\n")}`;
 
   if (typeof migrateBondScaleV72 === "function") migrateBondScaleV72();
-  if (typeof ensurePlayerCard === "function") ensurePlayerCard(contextText);
+  if (typeof ensurePlayerCard === "function") ensurePlayerCard(contextText, "context");
   if (typeof ensureCompanions === "function") ensureCompanions();
   if (typeof renderMemoryCard === "function") renderMemoryCard();
   if (typeof buildTimeMemoryNote === "function") contextText = `${contextText}\n\n${buildTimeMemoryNote()}`;

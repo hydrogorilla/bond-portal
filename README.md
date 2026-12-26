@@ -1,8 +1,12 @@
-# Bond/Portal v72 — compact rebuild
+# Bond/Portal v73 — compact rebuild
 
 Paste Library.txt into Library, Input.txt into Input, Context.txt into Context, Output.txt into Output. Keep `modifier(text);` as the last line of Input/Context/Output. All files must be the same version — mixing versions causes crashes.
 
 Set `PLAYER_NAME` in the System: Portal Settings card (created on first use) to customize the player character name in bonds — set it before summoning anyone. `!bond` accepts You/Player/Me as aliases.
+
+## What's new in v73
+- **Player-card detection fix:** second-person opening narration is now scanned (opening/history/context), e.g. "You are Lyra, [female, Jack of All Trades] ... You wear durable travel clothes and carry a multi-purpose tool kit. ... You seek information about this continent and a way to return to your home." Name, pronouns, role/skills, clothing/gear, and goals auto-fill explicit details only. Existing blank player cards update on the next turn; manual card edits are preserved, direct corrections overwrite, unknowns stay "not specified". Quoted dialogue, negation, dreams/memories, and hypotheticals do not fill the card.
+- Counts unchanged: **1049 characters**, **2223 canonical directed relationships**, 6 tied companions.
 
 ## What's new in v72
 - Roster grows to **1049 characters** with **2223 canonical directed relationships** across 12 pools. Added Yoruichi Shihouin and Yu Yu Hakusho cast: Yusuke Urameshi, Kazuma Kuwabara, Kurama, Hiei, Botan, Keiko Yukimura, Yukina, Genkai (alive elderly mentor), Younger Toguro, and Shinobu Sensui.
@@ -13,11 +17,14 @@ Set `PLAYER_NAME` in the System: Portal Settings card (created on first use) to 
 - **Player card:** auto-created on start, auto-fills explicit player details only (name/pronouns/appearance/personality/goals/preferences/boundaries), unknowns stay "not specified", corrections overwrite. Script updates injuries/relationships sections only. `!player` shows it; `!player appearance: ...` etc. edits fields.
 - **Timeskip fix:** bare morning/evening/night no longer prompts; 10-turn cooldown after accept/decline; no consecutive prompts; prompt shows exact from → to date/time.
 
+## Migration from v72
+- Replace all four script tabs together (Library, Input, Context, Output) with v73. Existing blank player cards fill from the opening on the next turn; manual edits are preserved.
+
 ## Migration from v71
-- Replace all four script tabs together (Library, Input, Context, Output) with v72. Roster.txt and this README are reference files.
+- Replace all four script tabs together (Library, Input, Context, Output) with v73. Roster.txt and this README are reference files.
 - Existing bond scores migrate once: doubled and clamped to −200..500, manual overrides preserved, relationship axes seeded from labels/scores. Do not downgrade after migration or scores will be out of scale.
 - Existing summoned character cards do not auto-update appearance/personality/voice. Recall and resummon to refresh. If Yusuke Urameshi is already summoned, Puu auto-adds once.
-- Player card auto-creates on first v72 turn; explicit details already in story/settings seed it, blanks stay unspecified until stated or set with `!player`.
+- Player card auto-creates on first turn; explicit opening/history/story details seed it, blanks stay unspecified until stated or set with `!player`.
 - Existing clock, events, settings, key moments carry over. New settings lines append automatically.
 
 ## Settings (System: Portal Settings card)

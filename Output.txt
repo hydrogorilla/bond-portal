@@ -1,4 +1,4 @@
-// Bond Portal v72
+// Bond Portal v73
 const modifier = (text) => {
   let out = text || "";
 

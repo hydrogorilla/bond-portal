@@ -1,7 +1,7 @@
-Bond Portal v68 — Character Roster
-821 characters, 613 canonical relationships, 12 pools
+Bond Portal v71 — Character Roster
+1038 characters, 2179 canonical relationships, 12 pools, 5 tied companions (listed under anchors, not counted)
 
-== Nintendo (105) ==
+== Nintendo (117) ==
 - Akari
 - Amelia
 - Annette
@@ -10,17 +10,21 @@ Bond Portal v68 — Character Roster
 - Beruka
 - Blue
 - Brock
+- Byleth
 - Candice
+- Captain Falcon
 - Carmine
 - Catria
 - Celica
 - Charlotte
 - Cherche
 - Clair
+- Claude von Riegan
 - Cordelia
 - Cynthia
 - Dawn
 - Delthea
+- Dimitri Alexandre Blaiddyd
 - Dorothea Arnault
 - Edelgard von Hresvelg
 - Eirika
@@ -33,12 +37,14 @@ Bond Portal v68 — Character Roster
 - Felicia
 - Flannery
 - Flora
+- Ganondorf
 - Griselle
 - Hana
 - Hilda
 - Hilda Valentine Goneril
 - Hinoka
 - Igrene
+- Ike
 - Ingrid Brandl Galatea
 - Irida
 - Jasmine
@@ -53,6 +59,7 @@ Bond Portal v68 — Character Roster
 - Lilith
 - Lillie
 - Linde
+- Link
 - Lisia
 - Lorelei
 - Lucina
@@ -65,6 +72,7 @@ Bond Portal v68 — Character Roster
 - Malva
 - Marisa
 - Marnie
+- Marth
 - May
 - Melony
 - Misty
@@ -73,6 +81,7 @@ Bond Portal v68 — Character Roster
 - Neimi
 - Nemona
 - Nessa
+- Nia (Xenoblade)
 - Nina
 - Olivia
 - Olivia (Pokémon)
@@ -83,7 +92,9 @@ Bond Portal v68 — Character Roster
 - Petra
 - Princess Zelda
 - Pyra
+- Rex (Xenoblade)
 - Rinkah
+- Robin (Fire Emblem)
 - Rosa
 - Roxanne
 - Sabrina
@@ -93,6 +104,7 @@ Bond Portal v68 — Character Roster
 - Setsuna
 - Severa
 - Shamir
+- Shulk
 - Skyla
 - Sonia
 - Sonya
@@ -108,23 +120,28 @@ Bond Portal v68 — Character Roster
 - Winona
 - Zinnia
 
-== Square Enix (96) ==
-- Adam Jensen
+== Square Enix (110) ==
 - Adelle Ein
 - Aerith Gainsborough
 - Agnès Oblige
 - Agrias Oaks
-- Alex Louis Armstrong
 - Angeal Hewley
 - Aranea Highwind
+- Ashelia B'nargin Dalmasca
+- Auron
+- Axel
 - Aya (Infinite Undiscovery)
 - Aya Brea
+- Balthier
 - Catiua Pavel
+- Cecil Harvey
+- Celes Chere
 - Cerya Phoraena
 - Cinque Izumi
 - Cissnei
 - Cloud Strife
 - Creysse
+- Crono
 - Crowe Altius
 - Cyrelle
 - Deah
@@ -135,6 +152,7 @@ Bond Portal v68 — Character Roster
 - Faina
 - Fina
 - Fiore Brunelli
+- Fran
 - Garnet Til Alexandros XVII
 - Genesis Rhapsodos
 - Glaciela Wezette
@@ -147,47 +165,50 @@ Bond Portal v68 — Character Roster
 - Jade
 - Jessica Albert
 - Jessie Rasberry
+- Kain Highwind
 - Kairi
+- Kefka Palazzo
 - Kilphe
 - Kitone
 - Komachi
 - Laguna Loire
-- Lan Fan
 - Learte
 - Lightning
 - Lilyth
 - Lu'cia
 - Luartha
+- Lucca Ashtear
 - Lunafreya Nox Fleuret
 - Macherie Hourne
-- Maes Hughes
 - Magnolia Arch
 - Marle
-- Mei Chang
 - Michelle
 - Miki Sauvester
 - Mont Leonis
+- Mustadio Bunansa
 - Naminé
 - Nasha
 - Noctis Lucis Caelum
 - Nyx Ulric
-- Olivier Mira Armstrong
 - Ophilia Clement
+- Ovelia Atkascha
 - Paine
 - Primrose Azelhart
 - Prompto Argentum
 - Queen
 - Quistis Trepe
 - Rafale
+- Ramza Beoulve
 - Rayches
 - Reimi Saionji
 - Reynn
 - Rikku
+- Riku
 - Ringabel
 - Rinoa Heartilly
 - Rivelka
-- Riza Hawkeye
-- Roy Mustang
+- Roxas
+- Rydia
 - Sazh Katzroy
 - Selphie Tilmitt
 - Sephiroth
@@ -196,17 +217,22 @@ Bond Portal v68 — Character Roster
 - Serena
 - Seth
 - Seven
+- Sora
 - Squall Leonhart
+- Terra Branford
+- Tidus
 - Tifa Lockhart
 - Tiz Arrior
+- Vaan
 - Vincent Valentine
 - Vinera Fennes
-- Winry Rockbell
+- Xion
 - Yew Geneolgia
 - Yuffie Kisaragi
+- Yuna
 - Zack Fair
 
-== Koei-Tecmo (70) ==
+== Koei Tecmo (89) ==
 - Aya (Samurai Warriors)
 - Ayane
 - Bao Sanniang
@@ -216,6 +242,7 @@ Bond Portal v68 — Character Roster
 - Chacha
 - Da Ji
 - Daqiao
+- Date Masamune
 - Diaochan
 - Dong Bai
 - Fu Xi
@@ -226,8 +253,12 @@ Bond Portal v68 — Character Roster
 - Guan Yu
 - Hatsuho
 - Hayakawa
+- Helena Douglas
+- Hitomi
 - Horou
+- Huang Zhong
 - Ina
+- Jiang Wei
 - Kai
 - Kasumi
 - Koshōshō
@@ -236,6 +267,10 @@ Bond Portal v68 — Character Roster
 - Liu Bei
 - Lu Bu
 - Lu Lingqi
+- Lu Xun
+- Ma Chao
+- Maeda Keiji
+- Marie Rose
 - Mitsuhide Akechi
 - Mitsuki
 - Mitsunari Ishida
@@ -250,15 +285,23 @@ Bond Portal v68 — Character Roster
 - Oka
 - Rachel
 - Reisalin Stout
+- Rorona Frixell
 - Ryu Hayabusa
 - Sakon Shima
 - Sena
 - Sima Yi
+- Sima Zhao
+- Sophie Neuenmuller
 - Sun Ce
+- Sun Quan
 - Sun Shangxiang
 - Susano'o
 - Tadakatsu Honda
+- Takeda Shingen
+- Tokugawa Ieyasu
 - Totooria Helmold
+- Toyotomi Hideyoshi
+- Uesugi Kenshin
 - Wang Yi
 - Wang Yuanji
 - Xiahou Dun
@@ -274,11 +317,13 @@ Bond Portal v68 — Character Roster
 - Zhang Liao
 - Zhao Yun
 - Zhenji
+- Zhong Hui
+- Zhou Yu
 - Zhuge Liang
 - Zhuhe
 - Zhurong
 
-== Sega & Atlus (77) ==
+== Sega & Atlus (82) ==
 - Ai Ebihara
 - Airi Ban
 - Alicia Melchiott
@@ -300,6 +345,7 @@ Bond Portal v68 — Character Roster
 - Fuuka
 - Fuuka Yamagishi
 - Giselle (Stella Glow)
+- Goro Akechi
 - Haru
 - Haru Okumura
 - Hifumi Togo
@@ -340,6 +386,7 @@ Bond Portal v68 — Character Roster
 - Rise Kujikawa
 - Rosie
 - Ryoko Shinonome
+- Ryuji Sakamoto
 - Sadayo Kawakami
 - Sakuya
 - Selvaria Bles
@@ -351,21 +398,26 @@ Bond Portal v68 — Character Roster
 - Veronica
 - Welkin Gunther
 - Yoko Tachibana
+- Yosuke Hanamura
+- Yu Narukami
 - Yukari Takeba
 - Yuki Takamiya
 - Yukiko Amagi
 - Yuko Nishiwaki
+- Yusuke Kitagawa
 - Yuzu Tanikawa
 
-== Konami (68) ==
+== Konami (81) ==
 - Akiza Izinski
 - Alexis Rhodes
+- Alucard
 - Aoi Zaizen
 - Apollousa, Bow of the Goddess
 - Apple
 - Artemis, the Magistus Moon Maiden
 - Aster Phoenix
 - Aussa the Earth Charmer
+- Big Boss
 - Blair Flannigan
 - Camille
 - Carly Carmine
@@ -380,6 +432,8 @@ Bond Portal v68 — Character Roster
 - Ecclesia, the Virtuous
 - Eilie
 - Eria the Water Charmer
+- Harry Mason
+- Heather Mason
 - Hiita the Fire Charmer
 - Hugin the Runick Wings
 - I:P Masquerena
@@ -387,6 +441,7 @@ Bond Portal v68 — Character Roster
 - Ishizu Ishtar
 - Jack Atlas
 - Jaden Yuki
+- James Sunderland
 - Jesse Anderson
 - Joey Wheeler
 - Kasumi (Suikoden)
@@ -395,11 +450,15 @@ Bond Portal v68 — Character Roster
 - Lotte
 - Lulu Obsidian
 - Mai Valentine
+- Meryl Silverburgh
 - Millie
 - Mina (Suikoden)
 - Minerva, the Exalted Lightsworn
 - Odessa Silverberg
+- Quiet
+- Raiden
 - Rebecca Hawkins
+- Richter Belmont
 - Rina
 - Ruin, Queen of Oblivion
 - S:P Little Knight
@@ -407,13 +466,17 @@ Bond Portal v68 — Character Roster
 - Seto Kaiba
 - Silent Magician
 - Silvy of the White Forest
+- Simon Belmont
 - Sky Striker Ace - Azalea
 - Sky Striker Ace - Raye
 - Sky Striker Ace - Roze
+- Solid Snake
+- Soma Cruz
 - Sylvina
 - Tengaar
 - Time Thief Perpetua
 - Tori Meadows
+- Tristan Taylor
 - Téa Gardner
 - Valeria
 - Vivian Wong
@@ -427,7 +490,7 @@ Bond Portal v68 — Character Roster
 - Zane Truesdale
 - Zuzu Boyle
 
-== Nexon / Blue Archive (65) ==
+== Blue Archive (65) ==
 - Akari Wanibuchi
 - Ako Amau
 - Aru Rikuhachima
@@ -494,14 +557,17 @@ Bond Portal v68 — Character Roster
 - Yukari Kadenokouji
 - Yuuka Hayase
 
-== Bandai Namco (40) ==
+== Bandai Namco (48) ==
 - Alisha Diphda
+- Alphen
 - Ami Aiba
 - Cassandra Alexandra
 - Cervantes de Leon
 - Chai Xianghua
 - Cheria Barnes
+- Colette Brunel
 - Estelle
+- Flynn Scifo
 - Heishiro Mitsurugi
 - Hildegard von Krone
 - Ines Lorenzen
@@ -512,6 +578,7 @@ Bond Portal v68 — Character Roster
 - Kyoko Kuremi
 - Lailah
 - Leia Rolando
+- Lloyd Irving
 - Makiko Date
 - Maxi
 - Milla Maxwell
@@ -523,7 +590,7 @@ Bond Portal v68 — Character Roster
 - Raphael Sorel
 - Reiko Tawa
 - Rina Shinomiya
-- Rinwell
+- Rinwell (+ Hootle, tied companion)
 - Rita Mordio
 - Rose
 - Seong Mi-na
@@ -531,31 +598,51 @@ Bond Portal v68 — Character Roster
 - Shionne Imeris
 - Siegfried Schtauffen
 - Sophitia Alexandra
+- Taki
 - Talim
 - Tear Grants
 - Velvet Crowe
+- Yoshimitsu
+- Yuri Lowell
 - Yuuko Kamishiro
+- Zasalamel
 
-== Japanese Studios (46) ==
+== Other Japanese Games (76) ==
+- 2B
+- 9S
+- A2
+- Abel "Strafe" Balt
 - Alice Elliot
 - Alisa Reinford
 - Aoi Asahina
+- Beatrice "Lilium" Anastasi
+- Byakuya Togami
 - Chiaki Nanami
 - Claire Rieveldt
 - Clorica
 - Dart Feld
+- Delta (Zero Escape)
+- Diana (Zero Escape)
 - Dolce
+- Edgar
 - Elise Schwarzer
 - Emma Millstein
+- Estelle Bright
+- Fie Claussell
 - Forte
+- Freia
 - Haschel
 - Ibuki Mioda
+- Jin Kisaragi
+- Joshua Bright
 - Jusis Albarea
 - Kaede Akamatsu
+- Kaine
 - Karin Koenig
 - Kat (Gravity Rush)
 - Keith Valentine
 - King Albert
+- Kongol
 - Koudelka Iasant
 - Kyoko Kirigiri
 - Laura S. Arseid
@@ -566,25 +653,39 @@ Bond Portal v68 — Character Roster
 - Maki Harukawa
 - Margaret (Rune Factory)
 - Margarete Zelle
+- Mattias "Leo" Bruno
 - Meru
+- Micah (Rune Factory 3)
 - Miranda
 - Miu Iruma
+- Natalia "9" Woo
 - Noel Vermillion
 - Odette
 - Phi (Zero Escape)
 - Priscilla
+- Ragna the Bloodedge
 - Raven
+- Raven (Gravity Rush)
+- Rean Schwarzer
 - Rose (Legend of Dragoon)
+- Sara Valestein
 - Sayaka Maizono
 - Shana
+- Shara (Rune Factory 3)
+- Sigma Klim (Zero Escape)
+- Sofia de Sainte-Coquille (Rune Factory 3)
 - Sonia Nevermind
+- Syd (Gravity Rush)
+- Sylvia Anastasi
 - Towa Herschel
+- Tsubutaki
+- Ubiquitous
 - Violet
 - Xiao Pai
 - Yuri Hyuga
 - Zhuzhen Liu
 
-== Gacha & Mobile (81) ==
+== Gacha & Mobile Games (84) ==
 - Acheron
 - Akekuri
 - Amber
@@ -596,7 +697,9 @@ Bond Portal v68 — Character Roster
 - Ardelia
 - Asherah
 - Asta
+- Aventurine
 - Avywenna
+- Black Swan
 - Bronya Rand
 - Canace
 - Caramel
@@ -662,151 +765,250 @@ Bond Portal v68 — Character Roster
 - Ullrid
 - Vera
 - Welrod
+- Welt Yang
 - Xaihi
 - Xueyi
 - Yoo Mina
 - Zwei
 
-== Capcom (15) ==
+== Capcom (35) ==
 - Ada Wong
 - Aile
+- Albert Wesker
+- Alcina Dimitrescu
+- Ashley Graham
+- Athena Cykes
+- Cammy White
+- Carlos Oliveira
 - Chris Redfield
+- Chun-Li
 - Claire Redfield
 - Dante
+- Ethan Winters
 - Jill Valentine
 - Jubei Yagyu
+- Kaede (Onimusha)
+- Karl Heisenberg
+- Ken Masters
+- Lady (Devil May Cry)
 - Leon S. Kennedy
+- Mega Man X
+- Mia Winters
 - Nero
+- Nico Goldstein
+- Oyu
+- Phoenix Wright
 - Rebecca Chambers
 - Regina
+- Ryu
+- Samanosuke Akechi
 - Sherry Birkin
 - Sheva Alomar
 - Trish
 - Vergil
+- Zero
 
-== Western & Indie Games (78) ==
+== Western & Indie Games (128) ==
+- Adam Jensen
 - Alan Wake
+- Alex Mason
 - Alexios
+- Alphanso Adams
 - Altair Ibn-La'Ahad
+- Amundsen Barrett
 - Andreja
 - Anna Grimsdottir
 - Arno Dorian
+- Arthur Morgan
+- Astarion
+- Atreus
 - Aveline de Grandpre
 - Axton
 - Bayek of Siwa
-- Beatrice "Lilium" Anastasi
+- Beth Wilder
 - Booker DeWitt
 - Cait
 - Cal Kestis
 - Captain John Price
 - Captain Martin Walker
 - Captain Scott Mitchell
+- Chell
+- Chloe Frazer
 - Cirilla Fiona Elen Riannon
 - Connor
 - Dante Alighieri
+- Dominique Baldwin
 - Duke Nukem
-- Edgar
 - Edward Buck
 - Edward Kenway
+- Elena Fisher
+- Elena Ivanova
 - Elise de la Serre
 - Elizabeth Comstock
-- Ezio Auditore
+- Ellie Langford
+- Ellie Williams
+- Elliott
+- Evie Frye
 - Ezio Auditore da Firenze
 - Faith Connors
 - Faridah Malik
 - Francis Pritchard
 - Frank Woods
+- Freya
+- Gale Dekarios
 - Garrus Vakarian
 - Geralt of Rivia
 - Gustave
+- Haley
 - Hank Anderson
+- Haskill
 - Hayden Tenno
 - Isaac Clarke
+- Isran
+- Jack (Mass Effect)
 - Jack Joyce
+- Jacob Frye
 - Jaheira
+- Jason Hudson
+- Joel Miller
+- Johannes
 - John "Soap" MacTavish
+- John Carver
+- John Konrad
+- John Marston
 - Johnny Gat
 - Johnny Silverhand
+- Jonah Maiava
 - Judy Alvarez
 - Jun-A266
+- Jyggalag
 - Kara
 - Karl Fairburne
-- Kassandra
+- Karlach
 - Kassandra
 - Kinzie Kensington
+- Kratos
+- Lae'zel
 - Lara Croft
 - Leah
 - Liara T'Soni
 - Lilith (Borderlands)
+- Lord Harkon
 - Lune
 - Maelle
 - Master Chief
 - Maya (Borderlands)
+- Megaera
 - Megan Reed
 - Michael Thorton
+- Miranda Lawson
 - Miriam
+- Mordin Solus
 - Morrigan
+- Nathan Drake
+- Nicole Brennan
 - Nomad
+- Nyx (Hades)
 - Panam Palmer
+- Paul Serene
 - Piper Wright
+- Raul Menendez
 - Roland
+- Sam Coe
 - Sam Fisher
 - Sam Gideon
+- Samantha Nishimura
+- Sarah Morgan
 - Serana
 - Sgt. Avery Johnson
 - Shadowheart
 - Shaundi
 - Sheogorath
 - Simon "Ghost" Riley
+- Tali'Zorah nar Rayya
+- Thanatos
 - Triss Merigold
 - Urdnot Wrex
+- Valerica
 - Veronica Dare
+- Victor Zaitsev
 - Vincent (V)
+- Will Joyce
 - Yennefer of Vengerberg
+- Zagreus
+- Zangetsu
 
-== Anime, Books & Film (80) ==
+== Anime, Books & Film (123) ==
+- Alex Louis Armstrong
+- Allucia Citrus
+- Alphonse Elric
 - Android 18
-- Arlo Xor'Drel
+- Arlo Xor'Drel (+ Grotto, tied companion)
+- Ashitaka
 - Asuka Langley Soryu
 - Asuka Tachibana
 - Ayase Terada
 - Beryl Gardenant
+- Bowery King
 - Bulma
-- Carl
+- Carl (+ Princess Donut, tied companion)
+- Charon
 - Chen Chao
 - Chi-Chi
-- Danny Kendrick
-- Discount Dan
+- Curr
+- Curuni Crueciel
+- Cyril Figgis
+- Danny Kendrick (+ Screenie, tied companion)
+- Discount Dan (+ Croc, tied companion)
+- Doric
 - Dot Barrett
 - Edgin Darvis
+- Edward Elric
+- Etja Nothosis
 - Faye Valentine
 - Finn Ames
 - Fiona Frost
+- Forge Fitzwilliam
 - Future Trunks
 - Fuu Kasumi
+- Garvis
 - Gen Asagiri
+- Genos
+- Goodie Temperance
 - Guo Hao
 - Hercule
 - Hina Farrow
 - Hinata Hyuga
+- Holga Kilgore
 - Homura Momiji
+- Ichigo Kurosaki
 - Ino Yamanaka
+- Jakob Greif
 - Jet Black
 - Jin
 - John Wick
 - Kagome Higurashi
+- Kakashi Hatake
 - Kanami Yuta
 - Kazuma Torisuna
 - Kohaku
 - Krillin
 - Kunihiko Kimishima
+- Lady Eboshi
+- Lan Fan
+- Lana Kane
 - Lance Crown
 - Lemon Irvine
 - Licht Bach
+- Lilla
 - Lin Xiaoyu
+- Loid Forger
 - Lyne Mei
+- Maes Hughes
+- Malory Archer
 - Mash Burnedead
 - Master Roshi
+- Mei Chang
 - Meryl Stryfe
 - Mimi Tasogare
 - Mimori Kiryu
@@ -816,31 +1018,46 @@ Bond Portal v68 — Character Roster
 - Naruto Uzumaki
 - Nicholas D. Wolfwood
 - Nikki Hanada
+- Nuralie Vyxmeldo'a
+- Olivier Mira Armstrong
+- Orihime Inoue
 - Piccolo
+- Ray Gillette
 - Rayne Ames
 - Rei Ayanami
 - Rin Tohsaka
+- Riza Hawkeye
+- Roy Mustang
+- Rukia Kuchiki
 - Ruri
 - Ryuho Ryu
+- Saitama
 - Sakura Haruno
 - San
 - Sango
 - Sasuke Uchiha
 - Scheris Adjani
 - Senku Ishigami
+- Shobu Kirifuda
+- Simon Aumar
 - Son Gohan
 - Son Goku
 - Spike Spiegel
 - Sterling Archer
 - Straight Cougar
 - Sun Rong
+- Surena Lysandra
 - Tuntian Ha
 - Ukyo Saionji
+- Varrin Ravvenblaq
 - Vash the Stampede
 - Vegeta
 - Videl
 - Wang Ling
 - Wang Zukang
+- Winry Rockbell
+- Winston Scott
+- Xim Xor'Drel
 - Yor Forger
 - Yoshiko Kyuumiya
 - Yuzuriha Ogawa

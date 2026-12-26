@@ -1,4 +1,4 @@
-// Bond Portal v68
+// Bond Portal v71
 const modifier = (text) => {
   const settings = typeof getPortalSettings === "function"
     ? getPortalSettings()
@@ -21,8 +21,12 @@ const modifier = (text) => {
 
   contextText = `${contextText}\n\n${worldRules.join("\n")}`;
 
+  if (typeof ensureCompanions === "function") ensureCompanions();
   if (typeof renderMemoryCard === "function") renderMemoryCard();
   if (typeof buildTimeMemoryNote === "function") contextText = `${contextText}\n\n${buildTimeMemoryNote()}`;
+
+  const castNote = typeof buildCastIdentityNote === "function" ? buildCastIdentityNote() : "";
+  if (castNote) contextText = `${contextText}\n\n${castNote}`;
 
   // Bond rules go LAST, closest to generation, so small-context models weight them most
   const bondNote = typeof buildBondContextNote === "function" ? buildBondContextNote() : "";

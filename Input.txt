@@ -1,4 +1,4 @@
-// Bond Portal v68
+// Bond Portal v71
 const modifier = (text) => {
   const settings = typeof getPortalSettings === "function"
     ? getPortalSettings()
@@ -16,10 +16,13 @@ const modifier = (text) => {
 
     const ties = seedNativeCanonicalBonds(char.name);
     seedPlayerBond(char.name);
+    if (typeof materializeCompanion === "function") materializeCompanion(char.name);
     renderBondsStoryCard();
     return ties;
   };
 
+
+  if (typeof ensureCompanions === 'function') ensureCompanions();
 
   // === Confirm-timeskip prompt reply (y/n) ===
   if (state.pendingTimeskip) {
@@ -64,6 +67,7 @@ const modifier = (text) => {
     if(ok)rememberEvent(`${nm}: ${momentMatch[2].trim()}`);
     return { text: '\u200b' }; }
 
+  if (/^!companions$/i.test(cleanCmd)) { state.message='🐾 Tied companions:\n'+getCompanionsList(); return { text: '\u200b' }; }
   if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
     const cmd=cleanCmd.slice(1).toLowerCase();
     if(cmd==='who')state.message='🌀 '+getSummonedList();
@@ -75,74 +79,14 @@ const modifier = (text) => {
     const party=rollParty();
     if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
     const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
+    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);const _cn=typeof companionNameFor==='function'?companionNameFor(res.character.name):null;if(_cn)summoned.push(_cn);}}
     state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
+    return { text: arrivalText(summoned,'party') };
   }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
 
   const relMatch = cleanCmd.match(/^!relationships\s+(.+)$/i);
   if (relMatch) { state.message='🤝 '+getRelationships(relMatch[1].trim()); return { text: '\u200b' }; }
@@ -156,174 +100,25 @@ const modifier = (text) => {
     if(mode==='duo'){ const party=rollParty(2);
       if(!party.length){state.message='⚠️ No connected duo left in the pool.';return { text: '\u200b' };}
       const summoned=[],allTies=[];
-      for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
+      for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);const _cn=typeof companionNameFor==='function'?companionNameFor(res.character.name):null;if(_cn)summoned.push(_cn);}}
       state.message=`✨ Duo summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-      return { text: `A dimensional rift tears open, depositing ${summoned.join(' and ')} into this unfamiliar world together, already bound by history.` }; }
+      return { text: arrivalText(summoned,'duo') }; }
     const name=rollConnected(mode);
     if(!name){state.message=mode==='rival'?'⚠️ No rival of the current cast found in the pool. Summon someone first, or their rivals may already be here.':'⚠️ Nobody tied to the current cast left in the pool. Summon someone first.';return { text: '\u200b' };}
     const res=rollSpecificCharacter(name);const ties=materializePulledCharacter(res);
     state.message=`✨ ${mode==='rival'?'Rival':'Reunion'} summon: ${res.character.name}!`+(ties.length?`\nCanonical ties linked: ${ties.join('; ')}.`:'');
-    return { text: mode==='rival'?`A dimensional portal tears open with a crackle of hostile energy, and ${res.character.name} steps through, eyes immediately finding a familiar face.`:`A dimensional portal opens in warm light, and ${res.character.name} steps through — straight into the arms of a familiar face.` }; }
+    const _rcn=typeof companionNameFor==='function'?companionNameFor(res.character.name):null;return { text: arrivalText(_rcn?[res.character.name,_rcn]:[res.character.name],mode) }; }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
 
-  if (/^!(who|bonds|undo)$/i.test(cleanCmd)) {
-    const cmd=cleanCmd.slice(1).toLowerCase();
-    if(cmd==='who')state.message='🌀 '+getSummonedList();
-    else if(cmd==='bonds')state.message='🤝 Bonds:\n'+getBondsList();
-    else {const t=undoLastBondTurn();state.message=t===null?'⚠️ Nothing to undo.':`↩️ Bond changes from turn ${t+1} undone.`;}
-    return { text: '\u200b' };
-  }
-  if (/^!portal\s+party$/i.test(cleanCmd)) {
-    const party=rollParty();
-    if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
-    const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);}}
-    state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
-    return { text: `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(', ')} into this unfamiliar world together, already bound by history as they take in their surroundings.` };
-  }
+
 
   // === 1. !BOND MANUAL OVERRIDE (e.g., !bond Cloud Strife + Tifa Lockhart | 220 | Soulbound) ===
   const bondMatch = cleanCmd.match(/^!bond\s+(.+)$/i);
@@ -369,9 +164,11 @@ const modifier = (text) => {
     }
 
     const res = recallCharacter(target);
-    if (res.status === "recalled") {
+    if (res.status === "tied_companion") {
+      state.message = `⚠️ ${res.name} is ${res.anchor}'s tied companion and cannot be recalled separately. Use !recall ${res.anchor} to recall them together.`;
+    } else if (res.status === "recalled") {
       renderBondsStoryCard();
-      state.message = `🌀 Recalled ${res.name}: Story Card removed, active bonds cleared, and returned to the portal pool.`;
+      state.message = `🌀 Recalled ${res.name}${res.companion ? ' and tied companion ' + res.companion : ''}: Story Card removed, active bonds cleared, and returned to the portal pool.`;
     } else {
       state.message = `⚠️ Could not find an active Story Card matching "${target}".`;
     }
@@ -415,13 +212,14 @@ const modifier = (text) => {
       for (const nm of names) {
         const res = rollSpecificCharacter(nm);
         if (res.status === "pulled") { allTies.push(...materializePulledCharacter(res)); summoned.push(res.character.name); }
+        else if (res.status === "tied_companion") problems.push(`${res.query} only arrives with ${res.anchor} — use !portal ${res.anchor}`);
         else if (res.status === "already_summoned") problems.push(`${nm} (already summoned)`);
         else problems.push(`${nm} (not found)`);
       }
       const tieNote = allTies.length ? `\nCanonical ties linked: ${[...new Set(allTies)].join("; ")}.` : "";
       state.message = (summoned.length ? `✨ Summoned ${summoned.join(", ")}!` : "⚠️ Nobody summoned.") +
         (problems.length ? `\nSkipped: ${problems.join(", ")}` : "") + tieNote;
-      return { text: summoned.length ? `A wide dimensional rift tears open in a surge of light, depositing ${summoned.join(", ")} into this unfamiliar world for the first time as they look around to get their bearings.` : '\u200b' };
+      return { text: summoned.length ? arrivalText(summoned,'summon') : '\u200b' };
     }
 
     const { franchise, gender, rest } = resolvePortalFilters(arg);
@@ -433,9 +231,12 @@ const modifier = (text) => {
         const ties = materializePulledCharacter(specific);
         const tieNote = ties.length > 0 ? `\nCanonical ties linked: ${ties.join("; ")}.` : "";
         state.message = `✨ Summoned ${specific.character.name} (${specific.franchise.toUpperCase()})! [${specific.remaining} left in pool]${tieNote}`;
-        return {
-          text: `A dimensional portal tears open in a flash of arcane light, and ${specific.character.name} steps through into this world for the very first time, taking in the unfamiliar surroundings.`
-        };
+        const _scn = typeof companionNameFor === 'function' ? companionNameFor(specific.character.name) : null;
+        return { text: arrivalText(_scn ? [specific.character.name, _scn] : [specific.character.name], 'summon') };
+      }
+      if (specific.status === "tied_companion") {
+        state.message = `⚠️ ${specific.query} only arrives with ${specific.anchor}. Use !portal ${specific.anchor} to summon them together.`;
+        return { text: '\u200b' };
       }
       if (specific.status === "already_summoned") {
         state.message = `⚠️ ${specific.query} (${specific.franchise.toUpperCase()}) has already been summoned! Use !recall ${specific.query} first if you want to re-summon them.`;
@@ -477,9 +278,9 @@ const modifier = (text) => {
     const tieNote = allTies.length > 0 ? `\nCanonical ties: ${allTies.join("; ")}.` : "";
     state.message = `✨ Portal Summon (${pulledList.length}):\n${summaryLines.join("\n")}\n[${lastRemaining} remaining in pool]${tieNote}`;
 
-    const arrivalNarrative = pulledList.length === 1
-      ? `A shimmering dimensional portal opens nearby, and ${pulledList[0].character.name} steps out into this unfamiliar world for the first time, alert and taking in their new surroundings.`
-      : `A wide dimensional rift tears open in a surge of light, depositing ${pulledList.map(p => p.character.name).join(", ")} into this unfamiliar world for the first time as they look around to get their bearings.`;
+    const _arrivalNames = [];
+    pulledList.forEach(p => { _arrivalNames.push(p.character.name); const _cn = typeof companionNameFor === 'function' ? companionNameFor(p.character.name) : null; if (_cn) _arrivalNames.push(_cn); });
+    const arrivalNarrative = arrivalText(_arrivalNames, pulledList.length === 1 ? 'summon' : 'party');
 
     return { text: arrivalNarrative };
   }

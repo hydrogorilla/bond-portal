@@ -1,4 +1,4 @@
-Bond Portal v74 — Character Roster
+Bond Portal v77 — Character Roster
 1049 characters, 2223 canonical relationships, 12 pools, 6 tied companions (listed under anchors, not counted)
 
 == Nintendo (117) ==
@@ -336,18 +336,18 @@ Bond Portal v74 — Character Roster
 - Chihiro Fushimi
 - Chlotilda
 - Claude Wallace
-- Elizabeth
+- Elizabeth (Persona)
 - Ellie
 - Emilia Percival
 - Feene
 - Fumi Kanno
 - Futaba Sakura
-- Fuuka
 - Fuuka Yamagishi
+- Fuuko Amicus
 - Giselle (Stella Glow)
 - Goro Akechi
-- Haru
 - Haru Okumura
+- Haru Sawa
 - Hifumi Togo
 - Hilda (Stella Glow)
 - Himeno Akatsuki
@@ -357,7 +357,6 @@ Bond Portal v74 — Character Roster
 - Iori Fuyusaka
 - Isara Gunther
 - Kai Schulen
-- Kasumi Yoshizawa
 - Katherine McBride
 - Klaus Walz
 - Kraz Muehler
@@ -368,7 +367,7 @@ Bond Portal v74 — Character Roster
 - Makoto Sako
 - Margaret (Persona)
 - Mari Mochizuki
-- Marie
+- Marie (Persona)
 - Marie (Stella Glow)
 - Marina Wulfstan
 - Megumi Yakushiji
@@ -391,6 +390,7 @@ Bond Portal v74 — Character Roster
 - Sakuya
 - Selvaria Bles
 - Serina (Conception II)
+- Sumire Yoshizawa
 - Tae Takemi
 - Tomi Kisaragi
 - Torri
@@ -513,6 +513,7 @@ Bond Portal v74 — Character Roster
 - Juri Ushimaki
 - Kaho Kuwakami
 - Karin Kakudate
+- Kayama Reijo
 - Kayoko Onikata
 - Kazusa Kyouyama
 - Kikyou Kiryuu
@@ -533,7 +534,6 @@ Bond Portal v74 — Character Roster
 - Nodoka Amami
 - Nonomi Izayoi
 - Pina Asahina
-- Reijo Kirifuji
 - Renge Fuwa
 - Rio Tsukatsuki
 - Rumi Akeshiro

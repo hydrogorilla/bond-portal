@@ -1,4 +1,4 @@
-// Bond Portal v74
+// Bond Portal v77
 const modifier = (text) => {
   const settings = typeof getPortalSettings === "function"
     ? getPortalSettings()
@@ -9,9 +9,12 @@ const modifier = (text) => {
 
   // Helper to create a Story Card for a pulled character and seed canonical relationships/bonds
   const materializePulledCharacter = (pulled) => {
-    const char = pulled.character;
+    const char = pulled && pulled.character;
+    // Duplicate guard: never re-materialize (and overwrite the card of) a
+    // character who is already here, whatever path produced the pull.
+    if (!char || (typeof _cardIdx === 'function' && _cardIdx(char.name) >= 0)) return [];
     const cardEntry = formatCharacterCardEntry(char);
-    const notes = `Summoned from ${pulled.franchise.toUpperCase()} pool`;
+    const notes = `Summoned from ${(pulled.franchise || "portal").toUpperCase()} pool`;
     _addCard(char.keys || char.name, cardEntry, "Character", char.name, notes);
 
     const ties = seedNativeCanonicalBonds(char.name);
@@ -118,7 +121,8 @@ const modifier = (text) => {
     const party=rollParty();
     if(!party.length){state.message='⚠️ No connected party left in the pool.';return { text: '\u200b' };}
     const summoned=[],allTies=[];
-    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);const _cn=typeof companionNameFor==='function'?companionNameFor(res.character.name):null;if(_cn)summoned.push(_cn);}}
+    for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);const _cn=typeof companionNameFor==='function'?companionNameFor(res.character.name):null;if(_cn&&!summoned.includes(_cn))summoned.push(_cn);}}
+    if(!summoned.length){state.message='⚠️ That party is already here — nobody new summoned.';return { text: '\u200b' };}
     state.message=`✨ Party summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
     return { text: arrivalText(summoned,'party') };
   }
@@ -139,12 +143,16 @@ const modifier = (text) => {
     if(mode==='duo'){ const party=rollParty(2);
       if(!party.length){state.message='⚠️ No connected duo left in the pool.';return { text: '\u200b' };}
       const summoned=[],allTies=[];
-      for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);const _cn=typeof companionNameFor==='function'?companionNameFor(res.character.name):null;if(_cn)summoned.push(_cn);}}
+      for(const nm of party){const res=rollSpecificCharacter(nm);if(res.status==='pulled'){allTies.push(...materializePulledCharacter(res));summoned.push(res.character.name);const _cn=typeof companionNameFor==='function'?companionNameFor(res.character.name):null;if(_cn&&!summoned.includes(_cn))summoned.push(_cn);}}
+      if(!summoned.length){state.message='⚠️ That duo is already here — nobody new summoned.';return { text: '\u200b' };}
       state.message=`✨ Duo summoned: ${summoned.join(', ')}!`+(allTies.length?`\nCanonical ties linked: ${[...new Set(allTies)].join('; ')}.`:'');
       return { text: arrivalText(summoned,'duo') }; }
     const name=rollConnected(mode);
     if(!name){state.message=mode==='rival'?'⚠️ No rival of the current cast found in the pool. Summon someone first, or their rivals may already be here.':'⚠️ Nobody tied to the current cast left in the pool. Summon someone first.';return { text: '\u200b' };}
-    const res=rollSpecificCharacter(name);const ties=materializePulledCharacter(res);
+    const res=rollSpecificCharacter(name);
+    if(res.status==='already_summoned'){state.message=`⚠️ ${res.query} is already here — nobody new summoned.`;return { text: '\u200b' };}
+    if(res.status!=='pulled'){state.message=`⚠️ Could not summon ${name} (${res.status==='tied_companion'?'tied companion of '+res.anchor:'not found'}).`;return { text: '\u200b' };}
+    const ties=materializePulledCharacter(res);
     state.message=`✨ ${mode==='rival'?'Rival':'Reunion'} summon: ${res.character.name}!`+(ties.length?`\nCanonical ties linked: ${ties.join('; ')}.`:'');
     const _rcn=typeof companionNameFor==='function'?companionNameFor(res.character.name):null;return { text: arrivalText(_rcn?[res.character.name,_rcn]:[res.character.name],mode) }; }
 
@@ -250,9 +258,14 @@ const modifier = (text) => {
       const summoned = [], allTies = [], problems = [];
       for (const nm of names) {
         const res = rollSpecificCharacter(nm);
-        if (res.status === "pulled") { allTies.push(...materializePulledCharacter(res)); summoned.push(res.character.name); }
-        else if (res.status === "tied_companion") problems.push(`${res.query} only arrives with ${res.anchor} — use !portal ${res.anchor}`);
-        else if (res.status === "already_summoned") problems.push(`${nm} (already summoned)`);
+        if (res.status === "pulled") { allTies.push(...materializePulledCharacter(res)); summoned.push(res.character.name);
+          const _cn = typeof companionNameFor === 'function' ? companionNameFor(res.character.name) : null;
+          if (_cn && !summoned.includes(_cn)) summoned.push(_cn); }
+        else if (res.status === "tied_companion") {
+          // Anchor also named in this list: companion arrives with them, no problem to report.
+          if (!names.some(x => x.toLowerCase() === res.anchor.toLowerCase()))
+            problems.push(`${res.query} only arrives with ${res.anchor} — use !portal ${res.anchor}`); }
+        else if (res.status === "already_summoned") problems.push(`${res.query || nm} (already summoned)`);
         else problems.push(`${nm} (not found)`);
       }
       const tieNote = allTies.length ? `\nCanonical ties linked: ${[...new Set(allTies)].join("; ")}.` : "";
@@ -269,16 +282,20 @@ const modifier = (text) => {
       if (specific.status === "pulled") {
         const ties = materializePulledCharacter(specific);
         const tieNote = ties.length > 0 ? `\nCanonical ties linked: ${ties.join("; ")}.` : "";
-        state.message = `✨ Summoned ${specific.character.name} (${specific.franchise.toUpperCase()})! [${specific.remaining} left in pool]${tieNote}`;
+        state.message = `✨ Summoned ${specific.character.name} (${(specific.franchise || "portal").toUpperCase()})! [${specific.remaining} left in pool]${tieNote}`;
         const _scn = typeof companionNameFor === 'function' ? companionNameFor(specific.character.name) : null;
         return { text: arrivalText(_scn ? [specific.character.name, _scn] : [specific.character.name], 'summon') };
       }
       if (specific.status === "tied_companion") {
-        state.message = `⚠️ ${specific.query} only arrives with ${specific.anchor}. Use !portal ${specific.anchor} to summon them together.`;
+        state.message = specific.anchorSummoned
+          ? `⚠️ ${specific.query} arrives with ${specific.anchor}, who is already here.`
+          : `⚠️ ${specific.query} only arrives with ${specific.anchor}. Use !portal ${specific.anchor} to summon them together.`;
         return { text: '\u200b' };
       }
       if (specific.status === "already_summoned") {
-        state.message = `⚠️ ${specific.query} (${specific.franchise.toUpperCase()}) has already been summoned! Use !recall ${specific.query} first if you want to re-summon them.`;
+        state.message = specific.companion
+          ? `⚠️ ${specific.query} is already here with ${specific.anchor}.`
+          : `⚠️ ${specific.query} (${(specific.franchise || "portal").toUpperCase()}) has already been summoned! Use !recall ${specific.query} first if you want to re-summon them.`;
         return { text: '\u200b' };
       }
       state.message = `⚠️ Could not find character or franchise matching "${rest}".`;
@@ -311,14 +328,14 @@ const modifier = (text) => {
     }
 
     const summaryLines = pulledList.map(
-      p => `• ${p.character.name} (${p.franchise.toUpperCase()})`
+      p => `• ${p.character.name} (${(p.franchise || "portal").toUpperCase()})`
     );
     const lastRemaining = pulledList[pulledList.length - 1].remaining;
     const tieNote = allTies.length > 0 ? `\nCanonical ties: ${allTies.join("; ")}.` : "";
     state.message = `✨ Portal Summon (${pulledList.length}):\n${summaryLines.join("\n")}\n[${lastRemaining} remaining in pool]${tieNote}`;
 
     const _arrivalNames = [];
-    pulledList.forEach(p => { _arrivalNames.push(p.character.name); const _cn = typeof companionNameFor === 'function' ? companionNameFor(p.character.name) : null; if (_cn) _arrivalNames.push(_cn); });
+    pulledList.forEach(p => { _arrivalNames.push(p.character.name); const _cn = typeof companionNameFor === 'function' ? companionNameFor(p.character.name) : null; if (_cn && !_arrivalNames.includes(_cn)) _arrivalNames.push(_cn); });
     const arrivalNarrative = arrivalText(_arrivalNames, pulledList.length === 1 ? 'summon' : 'party');
 
     return { text: arrivalNarrative };

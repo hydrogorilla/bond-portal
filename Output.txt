@@ -1,4 +1,4 @@
-// Bond Portal v74
+// Bond Portal v77
 const modifier = (text) => {
   let out = text || "";
 
@@ -16,8 +16,14 @@ const modifier = (text) => {
   }
 
   // Strip bracketed system tags and any old injected system blocks
+  // (fallback also removes the exact leaked arrival instruction sentence
+  // when it stands as its own sentence outside dialogue quotes).
   out = typeof stripInjectedBlocks === "function" ? stripInjectedBlocks(out)
-    : out.replace(/\[(?:bond|recall)[^\]]*\]/gi, "").replace(/\n{3,}/g, "\n\n").trim();
+    : out.replace(/\[(?:bond|recall)[^\]]*\]/gi, "")
+        .replace(/(^|[.!?]\s+|\n\s*)They are (?:\d+|two|three|four|five|six|seven|eight|nine|ten) separate, distinct people\s*[—–-]\s*never blend, merge, or swap their genders, pronouns, hair, eyes, outfits, or personalities; describe and voice each one only as themselves\./g, "$1")
+        .replace(/(^|[.!?]\s+|\n\s*)Each arrival stands apart in their own body and bearing\s*[—–-]\s*separate genders, pronouns, hair, eyes, outfits, voices, and personalities, none of them bleeding into another\./g, "$1")
+        .replace(/(^|[.!?]\s+|\n\s*)(?:COMPANION FORM\/VOICE|Form\/Voice|Known Tie)\s*[—–-]\s*MANDATORY:\s*/g, "$1")
+        .replace(/\n{3,}/g, "\n\n").trim();
 
   // 2. Automatically update bond scores & tier labels (-200 to 500) from this turn's story output
   if (typeof updateNativeBondsFromOutput === "function" && out.length > 0) {

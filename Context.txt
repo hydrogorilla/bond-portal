@@ -1,4 +1,4 @@
-// Bond Portal v77
+// Bond Portal v79
 const modifier = (text) => {
   // Strip internal bracket commands and any old pre-v74 injected system
   // blocks. Nothing is appended: world rules, time/season/weather, cast

@@ -1,126 +1,70 @@
-Bond Portal v77 — Character Roster
-1049 characters, 2223 canonical relationships, 12 pools, 6 tied companions (listed under anchors, not counted)
+Bond Portal v79 — Character Roster
+1301 characters, 3095 canonical relationships, 13 pools, 14 tied companions (listed under anchors, not counted)
 
-== Nintendo (117) ==
+== Nintendo (61) ==
 - Akari
-- Amelia
-- Annette
 - Arezu
 - Bea
-- Beruka
 - Blue
 - Brock
-- Byleth
 - Candice
 - Captain Falcon
 - Carmine
-- Catria
-- Celica
-- Charlotte
-- Cherche
 - Clair
-- Claude von Riegan
-- Cordelia
 - Cynthia
 - Dawn
-- Delthea
-- Dimitri Alexandre Blaiddyd
-- Dorothea Arnault
-- Edelgard von Hresvelg
-- Eirika
 - Elesa
 - Emma
-- Ephraim
 - Erika
-- Est
-- Faye (Fire Emblem)
-- Felicia
 - Flannery
-- Flora
 - Ganondorf
 - Griselle
-- Hana
 - Hilda
-- Hilda Valentine Goneril
-- Hinoka
-- Igrene
-- Ike
-- Ingrid Brandl Galatea
 - Irida
 - Jasmine
-- Kagero
 - Kahili
-- L'Arachel
 - Lacey
 - Leaf
 - Leon
-- Leonie
 - Lida
-- Lilith
 - Lillie
-- Linde
 - Link
 - Lisia
 - Lorelei
-- Lucina
 - Lucy (Pokémon)
 - Lusamine
-- Lute
-- Lyn
-- Lysithea von Ordelia
 - Mai (Pokémon)
 - Malva
-- Marisa
 - Marnie
-- Marth
 - May
 - Melony
 - Misty
 - Mythra
-- Natasha
-- Neimi
 - Nemona
 - Nessa
 - Nia (Xenoblade)
-- Nina
-- Olivia
 - Olivia (Pokémon)
 - Palina
-- Palla
 - Peonia
 - Perrin
-- Petra
 - Princess Zelda
 - Pyra
 - Rex (Xenoblade)
-- Rinkah
-- Robin (Fire Emblem)
 - Rosa
 - Roxanne
 - Sabrina
 - Samus Aran
 - Serena (Pokémon)
-- Seth (Fire Emblem)
-- Setsuna
-- Severa
-- Shamir
 - Shulk
 - Skyla
 - Sonia
-- Sonya
 - Steven Stone
-- Syrene
-- Tana
-- Tatiana
-- Tharja
-- Ursula
-- Vanessa
 - Viola
 - Wicke
 - Winona
 - Zinnia
 
-== Square Enix (110) ==
+== Square Enix (115) ==
 - Adelle Ein
 - Aerith Gainsborough
 - Agnès Oblige
@@ -145,10 +89,12 @@ Bond Portal v77 — Character Roster
 - Crowe Altius
 - Cyrelle
 - Deah
+- Denam Pavel
 - Deuce
 - Dominica
 - Edea Lee
 - Elvis Lazlow
+- Erik (DQXI)
 - Faina
 - Fina
 - Fiore Brunelli
@@ -172,6 +118,7 @@ Bond Portal v77 — Character Roster
 - Kitone
 - Komachi
 - Laguna Loire
+- Lasswell
 - Learte
 - Lightning
 - Lilyth
@@ -182,6 +129,7 @@ Bond Portal v77 — Character Roster
 - Macherie Hourne
 - Magnolia Arch
 - Marle
+- Mia (DQXI)
 - Michelle
 - Miki Sauvester
 - Mont Leonis
@@ -198,6 +146,7 @@ Bond Portal v77 — Character Roster
 - Queen
 - Quistis Trepe
 - Rafale
+- Rain
 - Ramza Beoulve
 - Rayches
 - Reimi Saionji
@@ -323,9 +272,10 @@ Bond Portal v77 — Character Roster
 - Zhuhe
 - Zhurong
 
-== Sega & Atlus (82) ==
+== Sega & Atlus (106) ==
 - Ai Ebihara
 - Airi Ban
+- Alice (Growlanser)
 - Alicia Melchiott
 - Amane Kuzuryu
 - Ann Takamaki
@@ -334,12 +284,18 @@ Bond Portal v77 — Character Roster
 - Chiara Rocino
 - Chie Satonaka
 - Chihiro Fushimi
-- Chlotilda
+- Chloe Genus
 - Claude Wallace
+- Crevaniel (+ D-TP, tied companion)
+- Cynthia (Growlanser)
+- Diana Silverneil
+- Dixon (Growlanser)
+- Eliza Mayfield
 - Elizabeth (Persona)
 - Ellie
 - Emilia Percival
 - Feene
+- Frayne Ribbons
 - Fumi Kanno
 - Futaba Sakura
 - Fuuka Yamagishi
@@ -347,7 +303,6 @@ Bond Portal v77 — Character Roster
 - Giselle (Stella Glow)
 - Goro Akechi
 - Haru Okumura
-- Haru Sawa
 - Hifumi Togo
 - Hilda (Stella Glow)
 - Himeno Akatsuki
@@ -355,14 +310,19 @@ Bond Portal v77 — Character Roster
 - Imca
 - Io Nitta
 - Iori Fuyusaka
+- Isabeau
 - Isara Gunther
 - Kai Schulen
 - Katherine McBride
+- Kayo Tomiyama
 - Klaus Walz
+- Kotone Montagne
 - Kraz Muehler
 - Largo Potter
 - Lisette
 - Lumia Waber
+- Lumis Lichtmann
+- Maggie (Growlanser)
 - Makoto Niijima
 - Makoto Sako
 - Margaret (Persona)
@@ -371,16 +331,24 @@ Bond Portal v77 — Character Roster
 - Marie (Stella Glow)
 - Marina Wulfstan
 - Megumi Yakushiji
+- Meleene
+- Minami Miyashita
 - Minerva Victor
 - Mitsuru Kirijo
 - Mordimort
+- Motoha Arai
 - Naoto Shirogane
 - Narika
 - Natsuno Minami
+- Nemissa
 - Nikola Graf
 - Otome Yanagiya
+- Pamela (Growlanser)
 - Popo
+- Raidou Kuzunoha
+- Remus (Growlanser)
 - Riela Marcellis
+- Riko Tanemura
 - Riley Miller
 - Rise Kujikawa
 - Rosie
@@ -391,13 +359,18 @@ Bond Portal v77 — Character Roster
 - Selvaria Bles
 - Serina (Conception II)
 - Sumire Yoshizawa
+- Sydney (Growlanser)
 - Tae Takemi
 - Tomi Kisaragi
+- Tomoko Noge
 - Torri
+- Tricia (Growlanser)
 - Ursula Laurent
 - Veronica
 - Welkin Gunther
+- Yaoling Li
 - Yoko Tachibana
+- Yoshino Harusawa
 - Yosuke Hanamura
 - Yu Narukami
 - Yukari Takeba
@@ -407,10 +380,11 @@ Bond Portal v77 — Character Roster
 - Yusuke Kitagawa
 - Yuzu Tanikawa
 
-== Konami (81) ==
+== Konami (94) ==
 - Akiza Izinski
 - Alexis Rhodes
 - Alucard
+- Anita
 - Aoi Zaizen
 - Apollousa, Bow of the Goddess
 - Apple
@@ -419,6 +393,7 @@ Bond Portal v77 — Character Roster
 - Aussa the Earth Charmer
 - Big Boss
 - Blair Flannigan
+- Bolgan
 - Camille
 - Carly Carmine
 - Celina
@@ -432,9 +407,11 @@ Bond Portal v77 — Character Roster
 - Ecclesia, the Virtuous
 - Eilie
 - Eria the Water Charmer
+- Flik
 - Harry Mason
 - Heather Mason
 - Hiita the Fire Charmer
+- Hix
 - Hugin the Runick Wings
 - I:P Masquerena
 - Iris Swordsoul
@@ -444,14 +421,19 @@ Bond Portal v77 — Character Roster
 - James Sunderland
 - Jesse Anderson
 - Joey Wheeler
+- Karen
 - Kasumi (Suikoden)
-- Kinnison
+- Killey
+- Kinnison (+ Shiro, tied companion)
+- Kirkis
 - Lorelai
 - Lotte
 - Lulu Obsidian
 - Mai Valentine
+- Mathiu Silverberg
+- Meg
 - Meryl Silverburgh
-- Millie
+- Millie (+ Bonaparte, tied companion)
 - Mina (Suikoden)
 - Minerva, the Exalted Lightsworn
 - Odessa Silverberg
@@ -460,10 +442,12 @@ Bond Portal v77 — Character Roster
 - Rebecca Hawkins
 - Richter Belmont
 - Rina
+- Riou
 - Ruin, Queen of Oblivion
 - S:P Little Knight
 - Serenity Wheeler
 - Seto Kaiba
+- Shu
 - Silent Magician
 - Silvy of the White Forest
 - Simon Belmont
@@ -475,10 +459,12 @@ Bond Portal v77 — Character Roster
 - Sylvina
 - Tengaar
 - Time Thief Perpetua
+- Tir McDohl
 - Tori Meadows
 - Tristan Taylor
 - Téa Gardner
 - Valeria
+- Viktor
 - Vivian Wong
 - Witchcrafter Genni
 - Witchcrafter Haine
@@ -607,16 +593,20 @@ Bond Portal v77 — Character Roster
 - Yuuko Kamishiro
 - Zasalamel
 
-== Other Japanese Games (76) ==
+== Other Japanese Games (95) ==
 - 2B
 - 9S
 - A2
 - Abel "Strafe" Balt
+- Aden
+- Akane Kurashiki
 - Alice Elliot
 - Alisa Reinford
+- Anastasia Romanov
 - Aoi Asahina
 - Beatrice "Lilium" Anastasi
 - Byakuya Togami
+- Carlos (Freedom Wars)
 - Chiaki Nanami
 - Claire Rieveldt
 - Clorica
@@ -632,30 +622,41 @@ Bond Portal v77 — Character Roster
 - Forte
 - Freia
 - Haschel
+- Hilda Valentine
 - Ibuki Mioda
 - Jin Kisaragi
+- Joachim Valentine
 - Joshua Bright
+- Julien Sadat
+- Junpei Tenmyouji
 - Jusis Albarea
 - Kaede Akamatsu
 - Kaine
 - Karin Koenig
-- Kat (Gravity Rush)
+- Kat (Gravity Rush) (+ Dusty, tied companion)
 - Keith Valentine
 - King Albert
 - Kongol
 - Koudelka Iasant
+- Kurando Inugami
 - Kyoko Kirigiri
 - Laura S. Arseid
 - Lavitz Slambert
+- Lily (Rune Factory)
+- Lloyd (Legend of Dragoon)
 - Lucia
 - Lucy
+- Luna (Zero Escape)
 - Machias Regnitz
 - Maki Harukawa
 - Margaret (Rune Factory)
 - Margarete Zelle
 - Mattias "Leo" Bruno
+- Meister
 - Meru
 - Micah (Rune Factory 3)
+- Mikan
+- Millium Orion
 - Miranda
 - Miu Iruma
 - Natalia "9" Woo
@@ -667,16 +668,20 @@ Bond Portal v77 — Character Roster
 - Raven
 - Raven (Gravity Rush)
 - Rean Schwarzer
+- Renne Bright
 - Rose (Legend of Dragoon)
 - Sara Valestein
 - Sayaka Maizono
 - Shana
 - Shara (Rune Factory 3)
+- Sharon Kreuger
 - Sigma Klim (Zero Escape)
 - Sofia de Sainte-Coquille (Rune Factory 3)
 - Sonia Nevermind
+- Sonja
 - Syd (Gravity Rush)
 - Sylvia Anastasi
+- Tita Russell
 - Towa Herschel
 - Tsubutaki
 - Ubiquitous
@@ -685,9 +690,11 @@ Bond Portal v77 — Character Roster
 - Yuri Hyuga
 - Zhuzhen Liu
 
-== Gacha & Mobile Games (84) ==
+== Gacha & Mobile Games (92) ==
 - Acheron
+- Adelheid
 - Akekuri
+- Alcea
 - Amber
 - Amir
 - Amora
@@ -713,6 +720,7 @@ Bond Portal v77 — Character Roster
 - Crow
 - Delta
 - Ein
+- Emilie
 - Epindel
 - Estella
 - Faye
@@ -721,6 +729,7 @@ Bond Portal v77 — Character Roster
 - Groza
 - Harpsy
 - Iris (Stella Sora)
+- Itsuku
 - Justia
 - Kasimira
 - Koleda
@@ -742,6 +751,7 @@ Bond Portal v77 — Character Roster
 - Noya
 - Olga
 - Olivier
+- Owen
 - Pela
 - Perlica
 - Qingque
@@ -752,11 +762,13 @@ Bond Portal v77 — Character Roster
 - Rossweisse
 - Rouge
 - Ruan Mei
+- Ruixiang
 - Rumani
 - Seele
 - Serval Landau
 - Sharkry
 - Shimiao
+- Sig
 - Snowshine
 - Soppo
 - Teresa
@@ -769,46 +781,75 @@ Bond Portal v77 — Character Roster
 - Xaihi
 - Xueyi
 - Yoo Mina
+- Yuki
 - Zwei
 
-== Capcom (35) ==
+== Capcom (61) ==
 - Ada Wong
 - Aile
 - Albert Wesker
 - Alcina Dimitrescu
+- Alia
+- Apollo Justice
 - Ashley Graham
 - Athena Cykes
 - Cammy White
 - Carlos Oliveira
+- Chaud Blaze
 - Chris Redfield
 - Chun-Li
+- Ciel
+- Cinnamon
 - Claire Redfield
 - Dante
 - Ethan Winters
+- Handler (Monster Hunter) (+ Palico, tied companion)
+- Hinoa
+- Iris (Mega Man X)
 - Jill Valentine
 - Jubei Yagyu
 - Kaede (Onimusha)
 - Karl Heisenberg
 - Ken Masters
 - Lady (Devil May Cry)
+- Lan Hikari
 - Leon S. Kennedy
+- Leviathan (Mega Man Zero)
+- Marino (Mega Man X)
+- Maya Fey
+- Mayl Sakurai
+- Mega Man Volnutt
 - Mega Man X
+- MegaMan.EXE
 - Mia Winters
+- Minoto
+- Nana (Mega Man X)
+- Neige
 - Nero
 - Nico Goldstein
+- Nina (Breath of Fire III)
 - Oyu
 - Phoenix Wright
+- ProtoMan.EXE
 - Rebecca Chambers
 - Regina
+- RiCO
+- Roll Caskett (+ Data, tied companion)
+- Roll.EXE
 - Ryu
 - Samanosuke Akechi
 - Sherry Birkin
 - Sheva Alomar
+- Simon Blackquill
 - Trish
 - Vergil
+- Wayne Holden
+- Yuri Solotov
 - Zero
 
-== Western & Indie Games (128) ==
+== Western & Indie Games (186) ==
+- Abby Anderson
+- Achilles
 - Adam Jensen
 - Alan Wake
 - Alex Mason
@@ -817,6 +858,7 @@ Bond Portal v77 — Character Roster
 - Altair Ibn-La'Ahad
 - Amundsen Barrett
 - Andreja
+- Angrboda
 - Anna Grimsdottir
 - Arno Dorian
 - Arthur Morgan
@@ -827,18 +869,27 @@ Bond Portal v77 — Character Roster
 - Bayek of Siwa
 - Beth Wilder
 - Booker DeWitt
+- Brok
+- Burns
 - Cait
-- Cal Kestis
+- Cal Kestis (+ BD-1, tied companion)
+- Candide
 - Captain John Price
 - Captain Martin Walker
 - Captain Scott Mitchell
+- Cere Junda
+- Charles Smith
 - Chell
 - Chloe Frazer
 - Cirilla Fiona Elen Riannon
 - Connor
+- Conrad Marburg
 - Dante Alighieri
+- David Mason
+- Dina
 - Dominique Baldwin
 - Duke Nukem
+- Dutch van der Linde
 - Edward Buck
 - Edward Kenway
 - Elena Fisher
@@ -848,6 +899,8 @@ Bond Portal v77 — Character Roster
 - Ellie Langford
 - Ellie Williams
 - Elliott
+- Emily (Stardew Valley)
+- Esquie
 - Evie Frye
 - Ezio Auditore da Firenze
 - Faith Connors
@@ -855,18 +908,31 @@ Bond Portal v77 — Character Roster
 - Francis Pritchard
 - Frank Woods
 - Freya
+- GLaDOS
 - Gale Dekarios
 - Garrus Vakarian
+- Gebel
 - Geralt of Rivia
+- Goro Takemura
+- Greez Dritus
+- Grigori Weaver
 - Gustave
+- Hades
 - Haley
+- Halsin
 - Hank Anderson
 - Haskill
 - Hayden Tenno
+- Henry Green
+- Holt
+- Hosea Matthews
+- Irving Lambert
+- Isaac Briggs
 - Isaac Clarke
 - Isran
 - Jack (Mass Effect)
 - Jack Joyce
+- Jackie Welles
 - Jacob Frye
 - Jaheira
 - Jason Hudson
@@ -886,59 +952,90 @@ Bond Portal v77 — Character Roster
 - Karl Fairburne
 - Karlach
 - Kassandra
+- Kasumi Goto
 - Kinzie Kensington
 - Kratos
 - Lae'zel
 - Lara Croft
 - Leah
+- Legion
 - Liara T'Soni
 - Lilith (Borderlands)
 - Lord Harkon
+- Lugo
 - Lune
 - Maelle
 - Master Chief
 - Maya (Borderlands)
 - Megaera
 - Megan Reed
+- Merrin
 - Michael Thorton
+- Midas
+- Mimir
+- Mina Tang
 - Miranda Lawson
 - Miriam
+- Misty Olszewski
 - Mordin Solus
 - Morrigan
+- Nadine Ross
 - Nathan Drake
 - Nicole Brennan
 - Nomad
 - Nyx (Hades)
 - Panam Palmer
 - Paul Serene
+- Persephone
+- Pierce Washington
 - Piper Wright
 - Raul Menendez
+- Reyes
+- Robert Lutece
 - Roland
+- Rosalind Lutece
+- Roth
+- SIE
+- Sadie Adler
 - Sam Coe
+- Sam Drake
 - Sam Fisher
 - Sam Gideon
 - Samantha Nishimura
 - Sarah Morgan
+- Sciel
 - Serana
 - Sgt. Avery Johnson
 - Shadowheart
 - Shaundi
 - Sheogorath
 - Simon "Ghost" Riley
+- Sindri
+- Songbird
 - Tali'Zorah nar Rayya
+- Tess
 - Thanatos
+- Thane Krios
+- Tommy Miller
 - Triss Merigold
 - Urdnot Wrex
 - Valerica
+- Vasco
 - Veronica Dare
+- Victor Sullivan
 - Victor Zaitsev
+- Viktor Vektor
 - Vincent (V)
+- Walker (Ghost Recon)
+- Weaver (Ghost Recon)
+- Wheatley
 - Will Joyce
+- Wyll
 - Yennefer of Vengerberg
-- Zagreus
+- Zagreus (+ Cerberus, tied companion)
 - Zangetsu
 
-== Anime, Books & Film (134) ==
+== Anime, Books & Film (137) ==
 - Alex Louis Armstrong
 - Allucia Citrus
 - Alphonse Elric
@@ -959,6 +1056,7 @@ Bond Portal v77 — Character Roster
 - Curr
 - Curuni Crueciel
 - Cyril Figgis
+- Dancer Myria
 - Danny Kendrick (+ Screenie, tied companion)
 - Discount Dan (+ Croc, tied companion)
 - Doric
@@ -967,6 +1065,7 @@ Bond Portal v77 — Character Roster
 - Edward Elric
 - Etja Nothosis
 - Faye Valentine
+- Ficelle Harbeller
 - Finn Ames
 - Fiona Frost
 - Forge Fitzwilliam
@@ -977,6 +1076,7 @@ Bond Portal v77 — Character Roster
 - Genkai
 - Genos
 - Goodie Temperance
+- Guardian Lito
 - Guo Hao
 - Hercule
 - Hiei
@@ -1073,3 +1173,157 @@ Bond Portal v77 — Character Roster
 - Yusuke Urameshi (+ Puu, tied companion)
 - Yuzuriha Ogawa
 - Zhuo Yi
+
+== Fire Emblem (152) ==
+- Alm
+- Amelia
+- Anna (Fates)
+- Annette
+- Ashe Ubert
+- Aversa
+- Ayra
+- Azura
+- Bernadetta von Varley
+- Beruka
+- Byleth
+- Caeda
+- Caeldori
+- Camilla
+- Catherine (Fire Emblem)
+- Catria
+- Cecilia
+- Celica
+- Charlotte
+- Cherche
+- Chrom
+- Clair (Fire Emblem)
+- Claude von Riegan
+- Constance von Nuvelle
+- Cordelia
+- Dedue Molinaro
+- Delthea
+- Dimitri Alexandre Blaiddyd
+- Dorothea Arnault
+- Edelgard von Hresvelg
+- Eir
+- Eirika
+- Elincia
+- Eliwood
+- Emmeryn
+- Ephraim
+- Est
+- Ethlyn
+- Fado
+- Faye (Fire Emblem)
+- Felicia
+- Felix Hugo Fraldarius
+- Ferdinand von Aegir
+- Fir
+- Fjorm
+- Fleche von Bergliez
+- Flora
+- Forde
+- Franz
+- Garcia
+- Gerik
+- Gilliam
+- Hana
+- Hapi
+- Hayden
+- Hector
+- Hilda Valentine Goneril
+- Hinoka
+- Hisame
+- Igrene
+- Ike
+- Ingrid Brandl Galatea
+- Inigo
+- Innes
+- Ismaire
+- Jeralt Reus Eisner
+- Joshua
+- Judith von Daphnel
+- Kagero
+- Karla
+- L'Arachel
+- Laegjarn
+- Laevatein
+- Larcei
+- Lena
+- Leon (Fire Emblem)
+- Leonie
+- Lilina
+- Lilith
+- Linde
+- Lucina
+- Lukas
+- Lute
+- Lyn
+- Lyon
+- Lysithea von Ordelia
+- Marianne von Edmund
+- Maribelle
+- Marisa
+- Marth
+- Mathilda
+- Mercedes von Martritz
+- Mia
+- Micaiah
+- Mikoto
+- Monica von Ochs
+- Mozu
+- Nagi (Fire Emblem)
+- Nanna
+- Natasha
+- Navarre
+- Neimi
+- Nina
+- Noire
+- Norne
+- Oboro
+- Olivia
+- Ophelia
+- Orochi
+- Orson
+- Palla
+- Peri
+- Petra
+- Plumeria
+- Priam
+- Priscilla (Fire Emblem)
+- Python
+- Reginn
+- Reina
+- Rhajat
+- Rhea
+- Rinkah
+- Robin (Fire Emblem)
+- Rodrigue Achille Fraldarius
+- Ross
+- Roy
+- Ryoma
+- Sakura
+- Saleh
+- Say'ri
+- Selena
+- Seth (Fire Emblem)
+- Setsuna
+- Severa
+- Shamir
+- Shanna
+- Sharena
+- Shiro
+- Soleil
+- Sonya
+- Sophie
+- Sumia
+- Syrene
+- Tailtiu
+- Takumi
+- Tana
+- Tatiana
+- Tethys
+- Tharja
+- Titania
+- Ursula
+- Vanessa

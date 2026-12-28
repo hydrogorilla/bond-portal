@@ -1,4 +1,4 @@
-// Bond Portal v77
+// Bond Portal v79
 const modifier = (text) => {
   const settings = typeof getPortalSettings === "function"
     ? getPortalSettings()

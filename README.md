@@ -1,10 +1,10 @@
-# Bond/Portal v79 — compact rebuild
+# Bond Portal v80
 
 Paste Library.txt into Library, Input.txt into Input, Context.txt into Context, Output.txt into Output. Keep `modifier(text);` as the last line of Input/Context/Output. All files must be the same version — mixing versions causes crashes.
 
 Set `PLAYER_NAME` in the System: Portal Settings card (created on first use) to customize the player character name in bonds — set it before summoning anyone. `!bond` accepts You/Player/Me as aliases.
 
-## What's new in v79
+Download `bond-portal-v80.zip` from the v80 release for the full v80 file set (Library.txt, Context.txt, Output.txt, Input.txt, Roster.txt, README.md).  ## What's new in v80 - Counts: **1,303 characters**, **3,131 relationships**, **21 tied companions**. - Present-cast line. - Accent/apostrophe folding. - Shiro split. - Joker/Barret adds. - Navi, Morgana, Red XIII, Cait Sith, Dogmeat, Roach, and Cortana companions. - Summon cap 6, sweet spot 3. - Player bonds preserved across recalls.  ## What's new in v79
 - **Pool-by-pool review (Johnny ground truth, Dec 28, 2026):** every pool reviewed franchise by franchise — Capcom, Nintendo, Bandai Namco, Koei Tecmo, Blue Archive (exact halo + firearm per character), Sega & Atlus, Anime/Books/Film, Square Enix, Gacha & Mobile (art-locked appearances), Konami/Suikoden, Other Japanese, Western & Indie. Corrections include Chloe Genus (was Chlotilda), Yoshino Harusawa (was Haru Sawa), Marie/Emilia canon fixes, Mage Tank / An Unexpected Hero / Freedom Wars / Phantom Dust retags, Yoo Mina tagged Star Savior, and a skin-tone audit so canon tones are stated on cards.
 - **Roster growth:** ~250 approved adds across Chaos Zero, Suikoden, Shadow Hearts/Rune Factory/Trails/Dragoon/Zero Escape/Gravity Rush key bonds, Western key bonds, Mega Man Battle Network/Legends/X/Zero, Monster Hunter (Handler/Hinoa/Minoto), Ace Attorney, Breath of Fire III Nina, Lost Planet, Growlanser: Wayfarer of Time, Nemissa, Isabeau, Raidou, Persona 5: The Phantom X, and Fire Emblem. New tied companions: Shiro, Bonaparte, Dusty, BD-1, Cerberus, Data, Palico, D-TP — 14 total, each with authored form/voice lines.
 - **Fire Emblem is its own pool** (13 pools), with per-game franchise tags: `!portal fire emblem` pulls the pool, `!portal sacred stones` / `three houses` / `fates` etc. pull one game. Summon keys `selena fe`, `catherine fe`, `judith fe`.
